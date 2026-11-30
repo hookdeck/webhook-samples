@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "taxResidence.update",
+    "object_payload": {
+      "taxResidences": [
+        {
+          "id": 199519,
+          "userId": 100642533,
+          "country": "FR",
+          "taxPayerId": "67890",
+          "liabilityWaiver": false,
+          "createdDate": "2026-08-14 09:22:11",
+          "lastUpdate": "2026-09-03 11:45:22",
+          "deletedDate": "",
+          "isDeleted": false
+        }
+      ]
+    },
+    "object_id": "199519",
+    "object": "taxResidence",
+    "webhook_created_at": 17914180067890,
+    "webhook_id": "b8e2f4a1-7c3d-4e60-a195-f34c78901234",
+    "object_payload_signature": "YXmD/5xBilrJPhIAccIUlAR84aq8RNCAD6BQVU6pAxv="
+  },
+  "topic": "taxResidence.update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/users/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

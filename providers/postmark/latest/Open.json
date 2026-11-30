@@ -7,40 +7,42 @@
     "MessageStream": "outbound",
     "FirstOpen": true,
     "Client": {
-      "Name": "Chrome 35.0.1916.153",
+      "Name": "Chrome 140.0.7339.80",
       "Company": "Google",
       "Family": "Chrome"
     },
     "OS": {
-      "Name": "OS X 10.7 Lion",
+      "Name": "macOS 26 Tahoe",
       "Company": "Apple Computer, Inc.",
-      "Family": "OS X 10"
+      "Family": "macOS"
     },
     "Platform": "WebMail",
-    "UserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_7_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/35.0.1916.153 Safari/537.36",
+    "UserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 15_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.7339.80 Safari/537.36",
+    "ReadSeconds": 5,
     "Geo": {
-      "CountryISOCode": "RS",
-      "Country": "Serbia",
-      "RegionISOCode": "VO",
-      "Region": "Autonomna Pokrajina Vojvodina",
-      "City": "Novi Sad",
-      "Zip": "21000",
-      "Coords": "45.2517,19.8369",
-      "IP": "203.0.113.2"
+      "CountryISOCode": "US",
+      "Country": "United States",
+      "RegionISOCode": "TX",
+      "Region": "Texas",
+      "City": "Houston",
+      "Zip": "77058",
+      "Coords": "29.5502,-95.0973",
+      "IP": "203.0.113.42"
     },
     "MessageID": "883953f4-6105-42a2-a16a-77a8eac79483",
     "Metadata": {
-      "a_key": "a_value",
-      "b_key": "b_value"
+      "PropA": "some value",
+      "PropB": "some value"
     },
-    "ReceivedAt": "2019-11-05T16:33:54.9070259Z",
+    "ReceivedAt": "2026-11-05T16:33:54.9070259Z",
     "Tag": "welcome-email",
-    "Recipient": "john@example.com"
+    "Recipient": "user1@example.com"
   },
   "topic": "Open",
   "source": {
     "type": "vendor-documentation",
     "url": "https://postmarkapp.com/developer/webhooks/open-tracking-webhook",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "Personal-looking email addresses in the vendor's example replaced with reserved placeholders; every other value as printed."
   }
 }

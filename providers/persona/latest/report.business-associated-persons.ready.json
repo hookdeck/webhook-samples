@@ -1,0 +1,98 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_96aBhUdmKWMmokZn2GQkbUKt",
+      "attributes": {
+        "name": "report/business-associated-persons.ready",
+        "payload": {
+          "data": {
+            "type": "report/business-associated-persons",
+            "id": "rep_x9Y4ngASdZsHLa467yWx6kRk",
+            "attributes": {
+              "status": "ready",
+              "created-at": "2024-02-15T23:48:11.000Z",
+              "completed-at": "2024-02-15T23:48:17.000Z",
+              "redacted-at": null,
+              "report-template-version-name": "v1",
+              "has-match": false,
+              "is-continuous": false,
+              "is-recurring": false,
+              "tags": [],
+              "query": {
+                "address-country-code": "US"
+              },
+              "associated-persons": [],
+              "ownership-information": {
+                "owners": [
+                  {
+                    "type": "person",
+                    "name": "Jane Doe",
+                    "birthdate": "1980-05",
+                    "address": {
+                      "street-1": "123 Main St",
+                      "street-2": null,
+                      "city": "San Francisco",
+                      "subdivision": "CA",
+                      "postal-code": "94105",
+                      "country-code": "US"
+                    },
+                    "roles": [
+                      {
+                        "description": "Ownership of 75-100% shares",
+                        "data": {
+                          "key": "ownership-of-shares-75-to-100-percent",
+                          "lower-bound": 75,
+                          "upper-bound": 100
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            "relationships": {
+              "inquiry": {
+                "data": null
+              },
+              "account": {
+                "data": {
+                  "type": "account",
+                  "id": "act_XukzDq5RGJJsoGDtLdq34Kd3"
+                }
+              },
+              "accounts": {
+                "data": [
+                  {
+                    "type": "account",
+                    "id": "act_XukzDq5RGJJsoGDtLdq34Kd3"
+                  }
+                ]
+              },
+              "transaction": {
+                "data": null
+              },
+              "report-template": {
+                "data": {
+                  "type": "report-template/business-associated-persons",
+                  "id": "rptp_DrbN9qfLxJmqAjhGXA3nxpcL"
+                }
+              }
+            }
+          }
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "report/business-associated-persons.ready",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/report-events/webhook-report-business-associated-persons-ready",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `report/business-associated-persons.ready` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

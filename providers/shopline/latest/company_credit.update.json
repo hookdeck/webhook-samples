@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "company_credit/update"
+  },
+  "body": {
+    "available_credit_amount": "999999.99",
+    "company_id": "12323213123",
+    "consumed_credit_amount": "999999.99",
+    "credit_limit_amount": "999999.99",
+    "currency_code": "USD",
+    "enable": true,
+    "store_id": "23123123"
+  },
+  "topic": "company_credit/update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/transactions/company-credit-line-update",
+    "retrieved": "2026-11-30"
+  }
+}

@@ -5,31 +5,31 @@
   "body": {
     "data": {
       "event_type": "fax.queued",
-      "id": "3691d047-d22a-424d-80ed-fe871981aa6d",
-      "occurred_at": "2020-04-22T19:32:12.538002Z",
-      "record_type": "event",
+      "id": "95479a2e-b947-470a-a88f-2da6dd07ae0f",
+      "occurred_at": "2020-05-05T13:08:22.039204Z",
       "payload": {
-        "call_duration_secs": 50,
-        "connection_id": "7267xxxxxxxxxxxxxx",
+        "connection_id": "234423",
         "direction": "outbound",
-        "fax_id": "b679398e-8b4c-46bd-8630-6797f1ab5228",
-        "from": "+35555555010",
-        "original_media_url": "https://www.telnyx.com/telnyx-fax/1.pdf",
-        "partial_content": true,
+        "fax_id": "f8338808-3dc6-4f2b-942a-5d1f39255784",
+        "from": "+15555550100",
+        "original_media_url": "http://www.example.com/fax.pdf",
         "status": "queued",
-        "to": "+15555550100",
-        "user_id": "a5b1dfa3-fd2e-4e02-8ea4-xxxxxxxxxxxx"
-      }
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "to": "+15555550101",
+        "user_id": "19a75cea-02c6-4b9a-84fa-c9bc8341feb8"
+      },
+      "record_type": "event"
     },
     "meta": {
       "attempt": 1,
-      "delivered_to": "http://example.com/webhooks"
+      "delivered_to": "https://www.example.com/webhooks"
     }
   },
   "topic": "fax.queued",
   "source": {
     "type": "vendor-documentation",
-    "url": "https://developers.telnyx.com/docs/programmable-fax/receiving-webhooks",
-    "retrieved": "2026-07-29"
+    "url": "https://developers.telnyx.com/data/webhook-events.json#fax.queued",
+    "retrieved": "2026-11-30",
+    "note": "Request payload example for the fax.queued webhook. Replaced phone numbers with placeholders; every other value is as Telnyx prints it."
   }
 }

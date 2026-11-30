@@ -1,0 +1,176 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_4TmLwQxK8dRfYpN2vJhBs6cA",
+      "attributes": {
+        "name": "document.extracted",
+        "payload": {
+          "data": {
+            "type": "document/government-id",
+            "id": "doc_vXwNeVfVCcgedQ2Sg4R5F9VD",
+            "attributes": {
+              "status": "processed",
+              "created-at": "2024-01-23T20:54:08.000Z",
+              "processed-at": "2024-01-23T20:54:14.000Z",
+              "processed-at-ts": 1706043254,
+              "front-photo": {
+                "filename": "persona_camera_1706043245796.jpg",
+                "url": "https://files.withpersona.com/persona_camera_1706043245796.jpg?access_token=ACCESS_TOKEN",
+                "byte-size": 298279
+              },
+              "back-photo": null,
+              "selfie-photo": {
+                "filename": "selfie_photo.jpg",
+                "url": "https://files.withpersona.com/selfie_photo.jpg?access_token=ACCESS_TOKEN",
+                "byte-size": 11686
+              },
+              "id-class": "dl",
+              "name-first": "Jane",
+              "name-middle": "Marie",
+              "name-last": "Doe",
+              "name-suffix": null,
+              "birthdate": "1994-12-30",
+              "address-street-1": "123 Main St",
+              "address-street-2": null,
+              "address-city": "San Francisco",
+              "address-subdivision": "CA",
+              "address-postal-code": "94111",
+              "issuing-authority": null,
+              "issuing-subdivision": "CA",
+              "nationality": null,
+              "document-number": null,
+              "visa-status": null,
+              "issue-date": "2021-04-29",
+              "expiration-date": "2029-05-11",
+              "designations": [],
+              "birthplace": null,
+              "height": null,
+              "sex": null,
+              "endorsements": null,
+              "restrictions": null,
+              "vehicle-class": null,
+              "identification-number": "25995844"
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_5noeVrHSRUWeFMv5T6wLA8qt"
+                }
+              },
+              "template": {
+                "data": null
+              },
+              "inquiry-template-version": {
+                "data": null
+              },
+              "inquiry-template": {
+                "data": {
+                  "type": "inquiry-template",
+                  "id": "itmpl_jGTjQgGMyei68sdf8NyCeDMh"
+                }
+              },
+              "transaction": {
+                "data": null
+              },
+              "document-files": {
+                "data": []
+              }
+            }
+          },
+          "included": [
+            {
+              "type": "inquiry",
+              "id": "inq_5noeVrHSRUWeFMv5T6wLA8qt",
+              "attributes": {
+                "status": "pending",
+                "reference-id": null,
+                "note": null,
+                "behaviors": {},
+                "tags": [],
+                "creator": "jane@example.com",
+                "reviewer-comment": null,
+                "created-at": "2024-01-23T20:54:08.000Z",
+                "updated-at": "2024-01-23T20:54:14.000Z",
+                "started-at": null,
+                "expires-at": null,
+                "completed-at": null,
+                "failed-at": null,
+                "marked-for-review-at": null,
+                "decisioned-at": null,
+                "expired-at": null,
+                "redacted-at": null,
+                "previous-step-name": "start",
+                "next-step-name": "verification_government_id",
+                "fields": {}
+              },
+              "relationships": {
+                "account": {
+                  "data": {
+                    "type": "account",
+                    "id": "act_n2uq9eKMboaCQzu9ALWYcVdN"
+                  }
+                },
+                "template": {
+                  "data": null
+                },
+                "inquiry-template": {
+                  "data": {
+                    "type": "inquiry-template",
+                    "id": "itmpl_jGTjQgGMyei68sdf8NyCeDMh"
+                  }
+                },
+                "inquiry-template-version": {
+                  "data": null
+                },
+                "reviewer": {
+                  "data": {}
+                },
+                "reports": {
+                  "data": []
+                },
+                "verifications": {
+                  "data": []
+                },
+                "sessions": {
+                  "data": []
+                },
+                "documents": {
+                  "data": [
+                    {
+                      "type": "document/government-id",
+                      "id": "doc_vXwNeVfVCcgedQ2Sg4R5F9VD"
+                    }
+                  ]
+                },
+                "selfies": {
+                  "data": []
+                }
+              }
+            },
+            {
+              "type": "inquiry-template",
+              "id": "itmpl_jGTjQgGMyei68sdf8NyCeDMh",
+              "attributes": {
+                "status": "active",
+                "name": "Government ID Front and Back"
+              }
+            }
+          ]
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "document.extracted",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/document-events/webhook-document-extracted",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `document.extracted` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page. Personal-looking values replaced with placeholders: 1 email, IP or phone value(s)."
+  }
+}

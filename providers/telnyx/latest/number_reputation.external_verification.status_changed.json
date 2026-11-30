@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "record_type": "event",
+      "id": "0ccc7b54-4df3-4bca-a65a-3da1ecc777f0",
+      "occurred_at": "2026-10-05T07:00:12.521992Z",
+      "event_type": "number_reputation.external_verification.status_changed",
+      "payload": {
+        "record_type": "reputation_external_verification",
+        "enterprise_id": "4a6192a4-573d-446d-b3ce-aff9117272a6",
+        "status": "approved",
+        "rejection_reason": null,
+        "reviewed_at": "2026-10-06T14:03:10+00:00"
+      }
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/webhooks/telnyx"
+    }
+  },
+  "topic": "number_reputation.external_verification.status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/data/webhook-events.json#numberReputationExternalVerificationStatusChanged",
+    "retrieved": "2026-11-30",
+    "note": "Request payload example for the numberReputationExternalVerificationStatusChanged webhook."
+  }
+}

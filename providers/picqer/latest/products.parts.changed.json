@@ -1,0 +1,42 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "idhook": 228,
+    "name": "Your name for this hook",
+    "event": "products.parts.changed",
+    "event_triggered_at": "2023-05-07 10:17:48",
+    "data": {
+      "idproduct": 2,
+      "productcode": "EKJ9828",
+      "name": "Sony Multi Pack",
+      "type": "virtual_composition",
+      "parts": [
+        {
+          "idproduct_part": 3,
+          "idproduct": 64,
+          "amount": 1,
+          "productcode": "AA388046",
+          "name": "Sony Standard Tripple",
+          "type": "normal"
+        },
+        {
+          "idproduct_part": 4,
+          "idproduct": 228,
+          "amount": 1,
+          "productcode": "abl006",
+          "name": "Classic Hardshell Suitcase 21 inch",
+          "type": "virtual_composition"
+        }
+      ]
+    }
+  },
+  "topic": "products.parts.changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://picqer.com/en/api/webhook-examples",
+    "retrieved": "2026-11-30",
+    "note": "Picqer's example wraps the product's fields in square brackets, which doesn't parse; they are replaced with braces, as the page's prose describes an object. Every value is as printed."
+  }
+}

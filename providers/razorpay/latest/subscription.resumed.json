@@ -1,0 +1,55 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_Fe3fPCmiStazv3",
+    "event": "subscription.resumed",
+    "contains": [
+      "subscription"
+    ],
+    "payload": {
+      "subscription": {
+        "entity": {
+          "id": "sub_FeQ9WWOjGUZMpG",
+          "entity": "subscription",
+          "plan_id": "plan_FeMmuaVVa1HR0W",
+          "customer_id": "cust_FeOEa4PPa0by07",
+          "status": "active",
+          "type": 1,
+          "current_start": 1600416437,
+          "current_end": 1602959400,
+          "ended_at": null,
+          "quantity": 1,
+          "notes": [],
+          "charge_at": 1602959400,
+          "start_at": 1600416437,
+          "end_at": 1610908200,
+          "auth_attempts": 0,
+          "total_count": 5,
+          "paid_count": 1,
+          "customer_notify": true,
+          "created_at": 1600416405,
+          "expire_by": null,
+          "short_url": null,
+          "has_scheduled_changes": false,
+          "change_scheduled_at": null,
+          "source": "api",
+          "offer_id": "offer_JHD834hjbxzhd38d",
+          "payment_method": "card",
+          "remaining_count": 4,
+          "pause_initiated_by": null,
+          "cancel_initiated_by": null
+        }
+      }
+    },
+    "created_at": 1600416481
+  },
+  "topic": "subscription.resumed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/subscriptions",
+    "retrieved": "2026-11-30"
+  }
+}

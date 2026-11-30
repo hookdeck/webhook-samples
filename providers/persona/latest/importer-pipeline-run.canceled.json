@@ -1,0 +1,81 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_ABC123DEF456GHI789JKL012MNO345",
+      "attributes": {
+        "name": "importer-pipeline-run.canceled",
+        "payload": {
+          "data": {
+            "type": "importer-pipeline-run",
+            "id": "mprtpr_ABC123DEF456",
+            "attributes": {
+              "reference-id": "import-batch-003",
+              "status": "canceled",
+              "run-count": 1,
+              "started-at": "2024-01-15T12:00:00.000Z",
+              "ended-at": "2024-01-15T12:02:30.000Z",
+              "created-at": "2024-01-15T11:59:45.000Z",
+              "updated-at": "2024-01-15T12:02:30.000Z",
+              "redacted-at": null,
+              "run-data": {
+                "column-names": [
+                  "name",
+                  "email",
+                  "phone"
+                ],
+                "error-count": 0,
+                "rows-read": 50,
+                "row-count": 50,
+                "success-count": 50,
+                "created-count": 25,
+                "updated-count": 25,
+                "estimated-total-count": 1000
+              }
+            },
+            "relationships": {
+              "importer-pipeline": {
+                "data": {
+                  "type": "importer-pipeline",
+                  "id": "mprtp_XYZ789ABC123"
+                }
+              }
+            }
+          },
+          "included": [
+            {
+              "type": "importer-pipeline",
+              "id": "mprtp_XYZ789ABC123",
+              "attributes": {
+                "name": "Customer Data Import",
+                "status": "active",
+                "run-type": "manual",
+                "destination": "account",
+                "next-run-at": null,
+                "created-at": "2024-01-01T12:00:00.000Z",
+                "updated-at": "2024-01-15T12:02:30.000Z",
+                "archived-at": null,
+                "pipeline-config": {
+                  "destination": "account",
+                  "sync-mode": "upsert",
+                  "archive-after-completion": false
+                }
+              }
+            }
+          ]
+        },
+        "created-at": "2024-01-15T12:02:30.732Z"
+      }
+    }
+  },
+  "topic": "importer-pipeline-run.canceled",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/importer-pipeline-run-events/webhook-importer-pipeline-run-canceled",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `importer-pipeline-run.canceled` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

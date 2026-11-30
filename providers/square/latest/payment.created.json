@@ -12,43 +12,7 @@
       "id": "KkAkhdMsgzn59SM8A89WgKwekxLZY",
       "object": {
         "payment": {
-          "id": "hYy9pRFVxpDsO1FB05SunFWUe9JZY",
-          "created_at": "2020-11-22T21:16:51.086Z",
-          "updated_at": "2020-11-22T21:16:51.198Z",
           "amount_money": {
-            "amount": 100,
-            "currency": "USD"
-          },
-          "status": "APPROVED",
-          "delay_duration": "PT168H",
-          "source_type": "CARD",
-          "card_details": {
-            "status": "AUTHORIZED",
-            "card": {
-              "card_brand": "MASTERCARD",
-              "last_4": "9029",
-              "exp_month": 11,
-              "exp_year": 2022,
-              "fingerprint": "sq-1-Tvruf3vPQxlvI6n0IcKYfBukrcv6IqWr8UyBdViWXU2yzGn5VMJvrsHMKpINMhPmVg",
-              "card_type": "CREDIT",
-              "prepaid_type": "NOT_PREPAID",
-              "bin": "540988"
-            },
-            "entry_method": "KEYED",
-            "cvv_status": "CVV_ACCEPTED",
-            "avs_status": "AVS_ACCEPTED",
-            "statement_description": "SQ *DEFAULT TEST ACCOUNT",
-            "card_payment_timeline": {
-              "authorized_at": "2020-11-22T21:16:51.198Z"
-            }
-          },
-          "location_id": "S8GWD5R9QB376",
-          "order_id": "03O3USaPaAaFnI6kkwB1JxGgBsUZY",
-          "risk_evaluation": {
-            "created_at": "2020-11-22T21:16:51.198Z",
-            "risk_level": "NORMAL"
-          },
-          "total_money": {
             "amount": 100,
             "currency": "USD"
           },
@@ -61,9 +25,45 @@
             "EDIT_TIP_AMOUNT_UP",
             "EDIT_TIP_AMOUNT_DOWN"
           ],
-          "receipt_number": "hYy9",
+          "card_details": {
+            "avs_status": "AVS_ACCEPTED",
+            "card": {
+              "bin": "540988",
+              "card_brand": "MASTERCARD",
+              "card_type": "CREDIT",
+              "exp_month": 11,
+              "exp_year": 2022,
+              "fingerprint": "sq-1-Tvruf3vPQxlvI6n0IcKYfBukrcv6IqWr8UyBdViWXU2yzGn5VMJvrsHMKpINMhPmVg",
+              "last_4": "9029",
+              "prepaid_type": "NOT_PREPAID"
+            },
+            "card_payment_timeline": {
+              "authorized_at": "2020-11-22T21:16:51.198Z"
+            },
+            "cvv_status": "CVV_ACCEPTED",
+            "entry_method": "KEYED",
+            "statement_description": "SQ *DEFAULT TEST ACCOUNT",
+            "status": "AUTHORIZED"
+          },
+          "created_at": "2020-11-22T21:16:51.086Z",
           "delay_action": "CANCEL",
+          "delay_duration": "PT168H",
           "delayed_until": "2020-11-29T21:16:51.086Z",
+          "id": "hYy9pRFVxpDsO1FB05SunFWUe9JZY",
+          "location_id": "S8GWD5R9QB376",
+          "order_id": "03O3USaPaAaFnI6kkwB1JxGgBsUZY",
+          "receipt_number": "hYy9",
+          "risk_evaluation": {
+            "created_at": "2020-11-22T21:16:51.198Z",
+            "risk_level": "NORMAL"
+          },
+          "source_type": "CARD",
+          "status": "APPROVED",
+          "total_money": {
+            "amount": 100,
+            "currency": "USD"
+          },
+          "updated_at": "2020-11-22T21:16:51.198Z",
           "version_token": "FfQhQJf9r3VSQIgyWBk1oqhIwiznLwVwJbVVA0bdyEv6o"
         }
       }
@@ -73,6 +73,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/payment.created",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

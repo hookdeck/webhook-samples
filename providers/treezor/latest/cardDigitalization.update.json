@@ -1,0 +1,32 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "cardDigitalization.update",
+    "webhook_id": "4ff7bb10-807c-4bb7-b14d-xxxxx",
+    "object": "cardDigitalization",
+    "object_id": "c7f303ae-d28b-4c70-9cf8-3c1dcxxx5c52",
+    "object_payload": {
+      "deviceType": "M",
+      "deviceName": "Oak's iPhone",
+      "tokenRequestor": "APPLE",
+      "tokenServiceProvider": "Mastercard",
+      "cardDigitalizationExternalId": "95699221",
+      "status": "S",
+      "creationDate": "2025-09-08",
+      "modifiedDate": "2025-09-08",
+      "updateType": "Status change",
+      "cardId": 101553138,
+      "correlationId": 0
+    },
+    "webhook_created_at": 17573296306123,
+    "object_payload_signature": "Mws1V8zH22a+7evlxdqTmJ4oPkoCfgxxx8xMCDhoEI0="
+  },
+  "topic": "cardDigitalization.update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/cards/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

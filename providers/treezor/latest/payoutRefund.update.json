@@ -1,0 +1,41 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "payoutRefund.update",
+    "object": "payoutRefund",
+    "object_id": "59760",
+    "object_payload": {
+      "payoutRefunds": [
+        {
+          "id": "59760",
+          "payoutRefundTag": "",
+          "codeStatus": 790003,
+          "informationStatus": "VALIDATED",
+          "payoutId": "19686689",
+          "requestAmount": "20.00",
+          "requestCurrency": "EUR",
+          "requestComment": "",
+          "reasonCode": "MD06",
+          "refundAmount": "20",
+          "refundCurrency": "EUR",
+          "refundDate": "2024-10-01",
+          "refundComment": "",
+          "negativeResponseReasonCode": "",
+          "createdDate": "2024-10-01 13:17:47",
+          "modifiedDate": "2024-10-01 17:15:16"
+        }
+      ]
+    },
+    "webhook_created_at": 17278029168100,
+    "webhook_id": "c3d4e5f6-g7h8-4i9j-0k1l-m2n3o4p5q6r7",
+    "object_payload_signature": "nDESXRVXi9VuUXqF9+FsPbDXcs5ND322ODtAN54D/04="
+  },
+  "topic": "payoutRefund.update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/transfers/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

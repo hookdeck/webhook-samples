@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "record_type": "event",
+      "event_type": "call.refer.started",
+      "id": "fbeb70e0-54eb-4e26-8d19-56b43e66f754",
+      "occurred_at": "2020-03-30T13:29:42.130013Z",
+      "payload": {
+        "call_control_id": "v2:OycMASgvIjsGIAVEx8x3n9rYeKnUJx6a3V8VGhs5futnr17KZhujZA",
+        "call_leg_id": "817f7de8-728a-11ea-9ce6-02420a0f8969",
+        "call_session_id": "817f8c2a-728a-11ea-9cbe-02420a0f8969",
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "connection_id": "1289082222292239760",
+        "from": "+15555550100",
+        "sip_notify_response": 100,
+        "to": "+15555550101"
+      }
+    }
+  },
+  "topic": "call.refer.started",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/data/webhook-events.json#callReferStarted",
+    "retrieved": "2026-11-30",
+    "note": "Request payload example for the callReferStarted webhook. Replaced phone numbers with placeholders; every other value is as Telnyx prints it."
+  }
+}

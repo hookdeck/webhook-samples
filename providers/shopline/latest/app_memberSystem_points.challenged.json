@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "app_memberSystem_points/challenged"
+  },
+  "body": {
+    "buyer_id": "2404721679",
+    "points_balance": 20,
+    "points_expiry_time": 1721829526566,
+    "store_id": "1718263946864",
+    "update_type": "DECREASE",
+    "updated_at": 1721829526566,
+    "updated_scene": "SUCCESSFUL_REGISTRATION",
+    "updated_value": 20
+  },
+  "topic": "app_memberSystem_points/challenged",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/member-system/points-updated",
+    "retrieved": "2026-11-30"
+  }
+}

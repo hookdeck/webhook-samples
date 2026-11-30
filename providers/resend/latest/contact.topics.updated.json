@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "contact.topics.updated",
+    "created_at": "2026-02-12T10:00:00.000Z",
+    "data": {
+      "email": "user1@example.com",
+      "topics": [
+        {
+          "id": "b6d24b8e-af0b-4c3c-be0c-359bbd97381e",
+          "subscription": "opt_in"
+        },
+        {
+          "id": "07d84122-7224-4881-9c31-1c048e204602",
+          "subscription": "opt_out"
+        }
+      ]
+    }
+  },
+  "topic": "contact.topics.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://resend.com/docs/webhooks/contacts/topics-updated",
+    "retrieved": "2026-11-30",
+    "note": "Example from Resend's docs page for this event. Email addresses replaced with placeholders; every other value is as printed."
+  }
+}

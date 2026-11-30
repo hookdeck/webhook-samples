@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "customers/delete"
+  },
+  "body": {
+    "email": "user1@example.com",
+    "first_name": "Jane",
+    "id": "200463274",
+    "last_name": "Doe",
+    "nick_name": "Jane Doe",
+    "phone": "+15555550102",
+    "updated_at": "2022-05-31T15:32:46+08:00"
+  },
+  "topic": "customers/delete",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/customers/customer-delete",
+    "retrieved": "2026-11-30",
+    "note": "Example body from the topic's reference page, with emails, names, phone numbers replaced by placeholders."
+  }
+}

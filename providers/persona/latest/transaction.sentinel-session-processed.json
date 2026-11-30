@@ -1,0 +1,119 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_6kuj7RkZgdP26wUfNNK6Ze7q",
+      "attributes": {
+        "name": "transaction.sentinel-session-processed",
+        "payload": {
+          "data": {
+            "type": "transaction",
+            "id": "txn_26wUfNNK6Ze7qkwyK6kuj7RkZgdP",
+            "attributes": {
+              "status": "approved",
+              "reference-id": "order-490020245",
+              "fields": {
+                "name_first": {
+                  "type": "string",
+                  "value": "Daniel"
+                },
+                "name_last": {
+                  "type": "string",
+                  "value": "Webster"
+                },
+                "account_id": {
+                  "type": "string",
+                  "value": "act_9yGqWZ8jK4pN2dR7sVxL3bTm"
+                }
+              },
+              "tags": [],
+              "created-at": "2024-02-15T23:48:17.732Z",
+              "updated-at": "2024-02-16T09:12:04.118Z"
+            },
+            "relationships": {
+              "reviewer": {
+                "data": null
+              },
+              "transaction-label": {
+                "data": null
+              },
+              "transaction-type": {
+                "data": {
+                  "type": "transaction-type",
+                  "id": "txntp_N1687FCwgERcW3M88M5U4mAt"
+                }
+              },
+              "related-objects": {
+                "data": [
+                  {
+                    "type": "account",
+                    "id": "act_9yGqWZ8jK4pN2dR7sVxL3bTm"
+                  }
+                ]
+              },
+              "sentinel-sessions": {
+                "data": [
+                  {
+                    "type": "sentinel-session",
+                    "id": "snts_26wUfNNK6Ze7qkwyK6kuj7Rk"
+                  }
+                ]
+              }
+            }
+          },
+          "included": [
+            {
+              "type": "transaction-type",
+              "id": "txntp_N1687FCwgERcW3M88M5U4mAt",
+              "attributes": {
+                "name": "Payment",
+                "created-at": "2023-06-29T23:54:35.293Z",
+                "updated-at": "2023-06-29T23:54:35.293Z",
+                "field-schemas": []
+              }
+            },
+            {
+              "type": "sentinel-session",
+              "id": "snts_26wUfNNK6Ze7qkwyK6kuj7Rk",
+              "attributes": {
+                "status": "processed",
+                "created-at": "2024-02-16T09:12:50.118Z",
+                "updated-at": "2024-02-16T09:13:10.552Z",
+                "ip-address": "203.0.113.10",
+                "device-token": "dev_9yGqWZ8jK4pN2dR7sVxL3bTm",
+                "device-fingerprint": "a1b2c3d4e5f6",
+                "browser-fingerprint": "a1b2c3d4e5f6",
+                "bot-score": 0.02,
+                "threat-level": "low",
+                "proxy": false,
+                "tor": false,
+                "datacenter": false,
+                "vpn": false,
+                "ip-connection-type": "residential",
+                "ip-isp": "Comcast",
+                "country-code": "US",
+                "country-name": "United States",
+                "region-code": "CA",
+                "region-name": "California",
+                "latitude": 37.7749,
+                "longitude": -122.4194,
+                "account-reference-id": null
+              }
+            }
+          ]
+        },
+        "created-at": "2024-02-16T09:13:10.552Z"
+      }
+    }
+  },
+  "topic": "transaction.sentinel-session-processed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/transaction-events/webhook-transaction-sentinel-session-processed",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `transaction.sentinel-session-processed` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page. Personal-looking values replaced with placeholders: 1 email, IP or phone value(s)."
+  }
+}

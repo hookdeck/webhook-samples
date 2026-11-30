@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "resource_url": "https://api.shipstation.com/v2/batches/se-1234567890",
+    "resource_type": "BATCH_PROCESSED_V2"
+  },
+  "topic": "BATCH_PROCESSED_V2",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.shipstation.com/apis/docs/guides/webhooks-schemas",
+    "retrieved": "2026-11-30"
+  }
+}

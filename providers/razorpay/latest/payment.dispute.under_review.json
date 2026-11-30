@@ -1,0 +1,103 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_CFvOKjkTwf3GQy",
+    "event": "payment.dispute.under_review",
+    "contains": [
+      "payment",
+      "dispute"
+    ],
+    "payload": {
+      "payment": {
+        "entity": {
+          "id": "pay_EsIStomuIwFQ6U",
+          "entity": "payment",
+          "amount": 1000000,
+          "currency": "INR",
+          "base_amount": 1000000,
+          "status": "authorized",
+          "order_id": null,
+          "invoice_id": null,
+          "international": false,
+          "method": "card",
+          "amount_refunded": 0,
+          "amount_transferred": 0,
+          "refund_status": null,
+          "captured": false,
+          "description": null,
+          "card_id": "card_EFEmBYkUF2ZzYw",
+          "bank": null,
+          "wallet": null,
+          "vpa": null,
+          "email": "user1@example.com",
+          "contact": "+919000000000",
+          "notes": [],
+          "fee": null,
+          "tax": null,
+          "error_code": null,
+          "error_description": null,
+          "error_source": null,
+          "error_step": null,
+          "error_reason": null,
+          "created_at": 1589909038
+        }
+      },
+      "dispute": {
+        "entity": {
+          "id": "disp_EsIUyp8XlaZOUt",
+          "entity": "dispute",
+          "payment_id": "pay_EsIStomuIwFQ6U",
+          "amount": 130000,
+          "currency": "INR",
+          "amount_deducted": 0,
+          "reason_code": "non_matching_account_number",
+          "respond_by": 1590431400,
+          "status": "under_review",
+          "phase": "chargeback",
+          "created_at": 1589909126,
+          "evidence": {
+            "amount": 100000,
+            "summary": "goods delivered",
+            "shipping_proof": [
+              "doc_EFtmUsbwpXwBH9",
+              "doc_EFtmUsbwpXwBH8"
+            ],
+            "billing_proof": [
+              "doc_EFtmUsbwpXwBG9",
+              "doc_EFtmUsbwpXwBG8"
+            ],
+            "cancellation_proof": null,
+            "customer_communication": null,
+            "proof_of_service": null,
+            "explanation_letter": null,
+            "refund_confirmation": null,
+            "access_activity_log": null,
+            "refund_cancellation_policy": null,
+            "term_and_conditions": null,
+            "others": [
+              {
+                "type": "receipt_signed_by_customer",
+                "document_ids": [
+                  "doc_EFtmUsbwpXwBH1",
+                  "doc_EFtmUsbwpXwBH7"
+                ]
+              }
+            ],
+            "submitted_at": 1589909726
+          }
+        }
+      }
+    },
+    "created_at": 1589909172
+  },
+  "topic": "payment.dispute.under_review",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/disputes",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: contact, email."
+  }
+}

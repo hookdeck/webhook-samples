@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "transfer_started",
+    "call": {
+      "call_id": "Jabr9TXYYJHfvl6Syypi88rdAHYHmcq6"
+    },
+    "transfer_destination": {
+      "number": "+15555550101",
+      "extension": "1234"
+    },
+    "transfer_option": {
+      "type": "warm_transfer",
+      "showTransfereeAsCaller": true,
+      "publicHandoffOption": {
+        "type": "static_message",
+        "message": "Hi, I am transferring the caller now."
+      },
+      "agentDetectionTimeoutMs": 15000,
+      "onHoldMusic": {
+        "type": "default"
+      },
+      "enableBridgeAudioCue": true
+    }
+  },
+  "topic": "transfer_started",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.retellai.com/features/webhook-overview",
+    "retrieved": "2026-11-30",
+    "note": "Retell's compact transfer example, which it says varies by transfer type; real deliveries carry the full call object. The destination number is replaced with a reserved placeholder; other values are as printed."
+  }
+}

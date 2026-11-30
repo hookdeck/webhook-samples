@@ -1,0 +1,41 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "resource_url": "https://api.shipstation.com/v2/freight/shipments/se-98765432",
+    "resource_type": "FREIGHT_TRACK_EVENT_V2",
+    "data": {
+      "event_id": "5b0e7f3a-2c1d-4e8a-9a64-3f1d2b7c9e10",
+      "freight_shipment_id": "se-98765432",
+      "shipment_id": "se-4455667",
+      "shipment_number": "ORDER-1001",
+      "freight_provider_account_id": "se-4821",
+      "freight_provider_code": "UNISHIPPERS",
+      "bol_number": "BOL-20260417-4821",
+      "pro_number": "072-51293847",
+      "pickup_number": "PU-5530021",
+      "carrier_name": "FedEx Freight",
+      "carrier_scac": "FXFE",
+      "status": "in_transit",
+      "tracking_status": "in_transit",
+      "tracking_url": "https://www.fedex.com/fedextrack/?trknbr=07251293847",
+      "estimated_delivery_date": "2026-04-22",
+      "updated_at": "2026-04-20T14:05:00Z",
+      "events": [
+        {
+          "occurred_at": "2026-04-20T14:05:00Z",
+          "status": "in_transit",
+          "carrier_code": "AF",
+          "description": "Departed terminal in Grand Rapids, MI"
+        }
+      ]
+    }
+  },
+  "topic": "FREIGHT_TRACK_EVENT_V2",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.shipstation.com/apis/docs/guides/webhooks-schemas",
+    "retrieved": "2026-11-30"
+  }
+}

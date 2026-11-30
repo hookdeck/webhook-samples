@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "fulfillment_order/location_changed"
+  },
+  "body": {
+    "moved_fulfillment_order": {
+      "assigned_location_id": "\"5327026538935748524\"",
+      "id": "\"4005740193290131085320\"",
+      "status": "\"open\""
+    },
+    "original_fulfillment_order": {
+      "assigned_location_id": "\"5327026538935748524\"",
+      "id": "\"4005740193290131085320\"",
+      "status": "\"open\""
+    }
+  },
+  "topic": "fulfillment_order/location_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/order/fulfillment-location-update",
+    "retrieved": "2026-11-30"
+  }
+}

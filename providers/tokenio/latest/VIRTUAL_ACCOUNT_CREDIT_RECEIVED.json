@@ -16,10 +16,10 @@
       "providerAccountId": "A2100CJ9WT",
       "locaInstrument": "SEPA",
       "debtorInformation": {
-        "name": "John James"
+        "name": "Example Debtor"
       },
       "creditorInformation": {
-        "name": "Jane James"
+        "name": "Example Creditor"
       },
       "memberId": "m:4EyG54JjJecbDt8xrwSXpDPq5feq:5zKtXEAq"
     }
@@ -28,6 +28,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://docs.token.io/products/tpp/integration-considerations/webhooks",
-    "retrieved": "2026-08-28"
+    "retrieved": "2026-11-30",
+    "note": "Person names replaced with obvious placeholders in: virtualAccountCreditReceived.debtorInformation.name, virtualAccountCreditReceived.creditorInformation.name. Other values are as documented."
   }
 }

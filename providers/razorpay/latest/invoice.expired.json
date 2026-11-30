@@ -19,16 +19,16 @@
           "customer_id": "cust_BtQNqzmBlAXyTY",
           "customer_details": {
             "id": "cust_BtQNqzmBlAXyTY",
-            "name": "Gaurav Kumar",
-            "email": "gaurav.kumar@example.com",
-            "contact": "9000090000",
-            "gstin": "24AABCJ1087G1ZT",
+            "name": "Example Customer",
+            "email": "user1@example.com",
+            "contact": "9000000000",
+            "gstin": "00AAAAA0000A0Z0",
             "billing_address": {
               "id": "addr_DEVxnrfJblan6u",
               "type": "billing_address",
               "primary": true,
-              "line1": "84th Floor, Millennium Tower, ",
-              "line2": "Corner of 1st and 1st",
+              "line1": "Address line 1",
+              "line2": "Address line 2",
               "zipcode": "560096",
               "city": "Bangalore",
               "state": "Karnataka",
@@ -38,16 +38,16 @@
               "id": "addr_DEVzXQePDJFIQJ",
               "type": "billing_address",
               "primary": true,
-              "line1": "Warehouse 1194, Warehouse Lane",
-              "line2": "Warehouse District",
+              "line1": "Address line 1",
+              "line2": "Address line 2",
               "zipcode": "560128",
               "city": "Bangalore",
               "state": "Karnataka",
               "country": "in"
             },
-            "customer_name": "Gaurav Kumar",
-            "customer_email": "gaurav.kumar@example.com",
-            "customer_contact": "9000090000"
+            "customer_name": "Example Customer",
+            "customer_email": "user1@example.com",
+            "customer_contact": "9000000000"
           },
           "order_id": "order_DEWZrMr2yNJek4",
           "payment_id": null,
@@ -73,7 +73,7 @@
           "description": "Test Invoice for Webhooks",
           "notes": [],
           "comment": "Customer Notes for Webhooks",
-          "short_url": "https: //rzp.io/i/ZF7Ljqp",
+          "short_url": "https: //rzp.io/i/XXXXXXX",
           "view_less": true,
           "billing_start": null,
           "billing_end": null,
@@ -92,7 +92,8 @@
   "topic": "invoice.expired",
   "source": {
     "type": "vendor-documentation",
-    "url": "https://razorpay.com/docs/webhooks/payloads/invoices/",
-    "retrieved": "2026-07-29"
+    "url": "https://razorpay.com/docs/webhooks/invoices",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: contact, customer_contact, customer_email, customer_name, email, gstin, line1, line2, name, short_url."
   }
 }

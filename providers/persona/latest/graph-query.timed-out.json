@@ -1,0 +1,66 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_s6aCTDfN1kjTy4Mu5hGfajPzOtYf",
+      "attributes": {
+        "name": "graph-query.timed-out",
+        "payload": {
+          "data": {
+            "type": "graph-query",
+            "id": "grphq_prM3gdSL6ciwGjSjj4aXgKJT",
+            "attributes": {
+              "status": "timed_out",
+              "params": {
+                "type": "by_cluster",
+                "node_limit": 500,
+                "num_hops": 4,
+                "variables": [],
+                "known_node_ids": [],
+                "traversal_conditionals": [],
+                "conditionals": [
+                  {
+                    "left": "cluster",
+                    "operator": "equals",
+                    "right": [
+                      {
+                        "type": "text",
+                        "raw_value": "42",
+                        "value": "42"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "created-at": "2026-05-26T19:06:45.000Z",
+              "updated-at": "2026-05-26T19:08:45.000Z",
+              "errored-at": null,
+              "completed-at": null,
+              "redacted-at": null,
+              "stats": {},
+              "explorer-url": "https://withpersona.com/dashboard/explorer?queryId=grphq_prM3gdSL6ciwGjSjj4aXgKJT",
+              "node-limit-reached": null,
+              "nodes": []
+            },
+            "relationships": {
+              "accounts": {
+                "data": []
+              }
+            }
+          }
+        },
+        "created-at": "2026-05-26T19:08:45.732Z"
+      }
+    }
+  },
+  "topic": "graph-query.timed-out",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/graph-query-events/webhook-graph-query-timed-out",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `graph-query.timed-out` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_4hkfgSU1FwfacVL2QWZyo8r5",
+      "attributes": {
+        "name": "report/adverse-media.ready",
+        "payload": {
+          "data": {
+            "type": "report/adverse-media",
+            "id": "rep_Vrv8tKKkFuwUxG2nXtCKKKjL",
+            "attributes": {
+              "status": "ready",
+              "created-at": "2024-02-15T23:48:11.000Z",
+              "completed-at": "2024-02-15T23:48:17.000Z",
+              "redacted-at": null,
+              "report-template-version-name": "v1",
+              "has-match": false,
+              "is-continuous": false,
+              "is-recurring": true,
+              "tags": [],
+              "name-first": "Joe",
+              "name-middle": "N",
+              "name-last": "Doe",
+              "term": "Joe N Doe",
+              "birthdate-year": 1992,
+              "birthdate": "1991-10-07",
+              "country-code": "US"
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_UcpryBGDdN1ZK4FTRWzJM8UG"
+                }
+              },
+              "account": {
+                "data": {
+                  "type": "account",
+                  "id": "act_mED8V8EMpKtfqRpuWznwh2iF"
+                }
+              },
+              "accounts": {
+                "data": [
+                  {
+                    "type": "account",
+                    "id": "act_mED8V8EMpKtfqRpuWznwh2iF"
+                  }
+                ]
+              },
+              "transaction": {
+                "data": null
+              },
+              "report-template": {
+                "data": {
+                  "type": "report-template/adverse-media",
+                  "id": "rptp_VaJACjVM367z6cPpKfdcEAzh"
+                }
+              }
+            }
+          }
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "report/adverse-media.ready",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/report-events/webhook-report-adverse-media-ready",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `report/adverse-media.ready` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

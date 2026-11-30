@@ -1,0 +1,169 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_uuid": "-3577827201104920132",
+      "created_at": "2026-10-07T19:17:36.304Z",
+      "filter": {
+        "user_id": "1111111111111111111"
+      },
+      "event_type": "dm.sent",
+      "tag": "dm-outbound",
+      "payload": {
+        "direct_message_events": [
+          {
+            "type": "message_create",
+            "id": "2080763914820927863",
+            "created_timestamp": "1784927750704",
+            "message_create": {
+              "target": {
+                "recipient_id": "2244994945"
+              },
+              "sender_id": "1111111111111111111",
+              "message_data": {
+                "text": "Thanks for the update!",
+                "entities": {
+                  "hashtags": [],
+                  "symbols": [],
+                  "user_mentions": [],
+                  "urls": []
+                }
+              }
+            }
+          }
+        ],
+        "users": {
+          "1111111111111111111": {
+            "data": {
+              "profile_banner_url": "https://pbs.twimg.com/profile_banners/1111111111111111111/1600000000",
+              "username": "ExampleUser",
+              "affiliation": {
+                "description": "X",
+                "badge_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg",
+                "url": "https://x.com/X"
+              },
+              "name": "Example User",
+              "verified_type": "blue",
+              "description": "Building with the X AnotherUser @XDevelopers",
+              "location": "San Francisco, CA",
+              "public_metrics": {
+                "followers_count": 5502,
+                "followers_count_str": "5502",
+                "following_count": 651,
+                "following_count_str": "651",
+                "tweet_count": 789,
+                "tweet_count_str": "789",
+                "listed_count": 47,
+                "listed_count_str": "47",
+                "like_count": 8010,
+                "like_count_str": "8010",
+                "media_count": 79,
+                "media_count_str": "79"
+              },
+              "id": "1111111111111111111",
+              "url": "https://t.co/xxxxxxxx",
+              "protected": false,
+              "created_at": "2023-10-23T13:44:53.000Z",
+              "is_identity_verified": true,
+              "verified": true,
+              "entities": {
+                "url": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "start_str": "0",
+                      "end": 23,
+                      "end_str": "23",
+                      "url": "https://t.co/xxxxxxxx",
+                      "expanded_url": "https://example.com",
+                      "display_url": "https://example.com"
+                    }
+                  ]
+                },
+                "description": {
+                  "mentions": [
+                    {
+                      "start": 49,
+                      "start_str": "49",
+                      "end": 51,
+                      "end_str": "51",
+                      "username": "X"
+                    },
+                    {
+                      "start": 52,
+                      "start_str": "52",
+                      "end": 64,
+                      "end_str": "64",
+                      "username": "XDevelopers"
+                    }
+                  ]
+                }
+              },
+              "profile_image_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg"
+            }
+          },
+          "2244994945": {
+            "data": {
+              "profile_banner_url": "https://pbs.twimg.com/profile_banners/2244994945/1690213128",
+              "username": "XDevelopers",
+              "affiliation": {
+                "description": "X",
+                "badge_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg",
+                "url": "https://x.com/X"
+              },
+              "name": "X Developers",
+              "verified_type": "business",
+              "description": "The voice of the X Dev team and your official source for updates, news, and events, related to the X AnotherUser.",
+              "location": "127.0.0.1",
+              "public_metrics": {
+                "followers_count": 694887,
+                "followers_count_str": "694887",
+                "following_count": 762,
+                "following_count_str": "762",
+                "tweet_count": 4309,
+                "tweet_count_str": "4309",
+                "listed_count": 2978,
+                "listed_count_str": "2978",
+                "like_count": 2626,
+                "like_count_str": "2626",
+                "media_count": 829,
+                "media_count_str": "829"
+              },
+              "id": "2244994945",
+              "url": "https://t.co/NIwHVIVyrN",
+              "protected": false,
+              "created_at": "2013-12-14T04:35:55.000Z",
+              "is_identity_verified": false,
+              "verified": true,
+              "entities": {
+                "url": {
+                  "urls": [
+                    {
+                      "start": 0,
+                      "start_str": "0",
+                      "end": 23,
+                      "end_str": "23",
+                      "url": "https://t.co/NIwHVIVyrN",
+                      "expanded_url": "https://docs.x.com/",
+                      "display_url": "docs.x.com"
+                    }
+                  ]
+                }
+              },
+              "profile_image_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg"
+            }
+          }
+        }
+      }
+    }
+  },
+  "topic": "dm.sent",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.x.com/x-api/activity/event-payloads",
+    "retrieved": "2026-11-30",
+    "note": "From X's Event payloads page, exported as printed."
+  }
+}

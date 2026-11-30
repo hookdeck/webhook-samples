@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_YjGjV8nU8GV2ULqZ5VHURTJt",
+      "attributes": {
+        "name": "transaction-type.deleted-field",
+        "payload": {
+          "data": {
+            "type": "transaction-type",
+            "id": "txntp_N1687FCwgERcW3M88M5U4mAt",
+            "attributes": {
+              "name": "Payment",
+              "created-at": "2023-06-29T23:54:35.293Z",
+              "updated-at": "2024-02-20T17:03:55.118Z",
+              "field-schemas": []
+            }
+          }
+        },
+        "created-at": "2024-02-20T17:03:55.118Z"
+      }
+    }
+  },
+  "topic": "transaction-type.deleted-field",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/transaction-type-events/webhook-transaction-type-deleted-field",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `transaction-type.deleted-field` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

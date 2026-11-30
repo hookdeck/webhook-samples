@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "appsubscription/expiration"
+  },
+  "body": {
+    "appkey": "56978e0b3f33365396d7786a62ed0a03727e3212",
+    "expirationTime": 1735689600,
+    "expirationType": 0,
+    "handle": "smartstore",
+    "secondChannelId": "4567223323",
+    "spuKey": "premium_email",
+    "subId": "6578332207010012345",
+    "subPackage": {
+      "endAt": 1735689600,
+      "startAt": 1706810461
+    }
+  },
+  "topic": "appsubscription/expiration",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/application/app-plan-expired",
+    "retrieved": "2026-11-30"
+  }
+}

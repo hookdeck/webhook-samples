@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_uuid": "3497989179769309099",
+      "created_at": "2026-10-07T19:17:36.304Z",
+      "filter": {
+        "user_id": "1111111111111111111"
+      },
+      "event_type": "profile.update.profile_picture",
+      "tag": "profile-picture",
+      "payload": {
+        "before": "https://pbs.twimg.com/profile_images/0000000000000000001/old_normal.jpg",
+        "after": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg"
+      }
+    }
+  },
+  "topic": "profile.update.profile_picture",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.x.com/x-api/activity/event-payloads",
+    "retrieved": "2026-11-30",
+    "note": "From X's Event payloads page, exported as printed."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "sepa_sddr.reception",
+    "object": "sepa_sddr",
+    "object_id": "8311386",
+    "object_payload": {
+      "sepaSddr": {
+        "wallet_id": 123456789,
+        "virtual_iban_id": null,
+        "beneficiary_id": 445566,
+        "transaction_id": "00950N2202482123456796",
+        "interbank_settlement_amount": "98.77",
+        "requested_collection_date": {
+          "date": "2024-11-21 00:00:00",
+          "timesone_type": 3,
+          "timezone": "UTC"
+        },
+        "local_instrument": "CORE",
+        "mandate_id": "XXXXXX",
+        "creditor_scheme_id": "FR11ZZZ12346",
+        "debitor_name": "TREE CIE",
+        "debitor_address": "",
+        "debitor_country": "",
+        "creditor_name": "CREDITOR NAME",
+        "creditor_address": "CREDITOR ADDRESS 75006 PARIS FR",
+        "creditor_country": "FR",
+        "creditor_bic": "SOGEFRPPXXX",
+        "creditor_iban": "FR7630003009500006711111111",
+        "unstructured_field": "XXXX",
+        "created_date": {
+          "date": "2024-11-20 15:15:27",
+          "timesone_type": 3,
+          "timezone": "UTC"
+        }
+      }
+    },
+    "webhook_created_at": 17321555274116,
+    "webhook_id": "36a6ab15-62ca-4f98-b783-8656ee555556",
+    "object_payload_signature": "ecIAA53k4nWGVtG97g4hDBEOxxxVUUx9cKUQDNejl5M="
+  },
+  "topic": "sepa_sddr.reception",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/transfers/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

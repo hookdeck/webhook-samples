@@ -1,0 +1,104 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_7nTdNuQ9cYBSfEzQ4uWjI7lO",
+      "attributes": {
+        "name": "verification.skipped",
+        "payload": {
+          "data": {
+            "type": "verification/database",
+            "id": "ver_uHDiwtcx3htjajvEaeMjPQcE",
+            "attributes": {
+              "status": "skipped",
+              "created-at": "2024-02-15T23:45:01.000Z",
+              "created-at-ts": 1708040701,
+              "submitted-at": null,
+              "submitted-at-ts": null,
+              "completed-at": "2024-02-15T23:45:10.000Z",
+              "completed-at-ts": 1708040710,
+              "redacted-at": null,
+              "country-code": null,
+              "tags": [],
+              "checks": [],
+              "name-first": null,
+              "name-middle": null,
+              "name-last": null,
+              "birthdate": null,
+              "phone-number": null,
+              "email-address": null,
+              "address-street-1": null,
+              "address-street-2": null,
+              "address-city": null,
+              "address-subdivision": null,
+              "address-postal-code": null,
+              "normalized-address-street-1": null,
+              "normalized-address-street-2": null,
+              "normalized-address-city": null,
+              "normalized-address-subdivision": null,
+              "normalized-address-postal-code": null,
+              "identification-number": null,
+              "document-number": null,
+              "document-issuing-date": null,
+              "document-expiry-date": null,
+              "document-issuing-subdivision": null
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_zEx4jL84ShbUyuwX6AzPSqt6"
+                }
+              },
+              "template": {
+                "data": null
+              },
+              "inquiry-template": {
+                "data": {
+                  "type": "inquiry-template",
+                  "id": "itmpl_p8ANAJy9iqadm2buF2xcVgqH"
+                }
+              },
+              "inquiry-template-version": {
+                "data": {
+                  "type": "inquiry-template-version",
+                  "id": "itmplv_iXhqfNWqwYLAWs9G8Fm8hPfo"
+                }
+              },
+              "transaction": {
+                "data": null
+              },
+              "verification-template": {
+                "data": {
+                  "type": "verification-template/database",
+                  "id": "vtmpl_ABC123"
+                }
+              },
+              "verification-template-version": {
+                "data": {
+                  "type": "verification-template-version/database",
+                  "id": "vtmplv_ABC123"
+                }
+              },
+              "accounts": {
+                "data": []
+              }
+            }
+          },
+          "included": []
+        },
+        "created-at": "2024-02-15T23:45:11.732Z"
+      }
+    }
+  },
+  "topic": "verification.skipped",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/verification-events/webhook-verification-skipped",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `verification.skipped` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

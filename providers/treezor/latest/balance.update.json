@@ -1,0 +1,32 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "balance.update",
+    "webhook_id": "382069610",
+    "object": "balance",
+    "object_id": "2xxxxx7",
+    "object_payload": {
+      "balances": [
+        {
+          "walletId": "2xxxxx7",
+          "currentBalance": "4819188.18",
+          "authorizations": "407973.44",
+          "authorizedBalance": "4411214.74",
+          "currency": "EUR",
+          "calculationDate": "2020-07-03 11:14:38"
+        }
+      ]
+    },
+    "webhook_created_at": 15939288780000,
+    "object_payload_signature": "Rd8sLKMet9oPVYiEMLR5p5idGcOTBLhbZ7xnKvTOr3o="
+  },
+  "topic": "balance.update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/wallets/events.html",
+    "retrieved": "2026-11-30",
+    "note": "Comment lines in the docs' example removed."
+  }
+}

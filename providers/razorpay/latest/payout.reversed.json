@@ -1,0 +1,53 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_BfVUrG6tDiL7H0",
+    "event": "payout.reversed",
+    "contains": [
+      "payout"
+    ],
+    "payload": {
+      "payout": {
+        "entity": {
+          "id": "pout_1Aa00000000001",
+          "entity": "payout",
+          "fund_account_id": "fa_1Aa00000000001",
+          "amount": 212,
+          "currency": "INR",
+          "notes": {
+            "note_key 1": "Tea. Earl Gray. Hot.",
+            "note_key 2": "Tea. Earl Gray. Decaf."
+          },
+          "fees": 9,
+          "tax": 2,
+          "status": "reversed",
+          "purpose": "payout",
+          "utr": "qwer12uijaaasssd",
+          "mode": "IMPS",
+          "reference_id": null,
+          "narration": "Acme Fund Transfer",
+          "debit_account_number": "00001234567890",
+          "batch_id": null,
+          "status_details": {
+            "description": "Beneficiary bank systems are offline, please retry after 30 min",
+            "source": "beneficiary_bank",
+            "reason": "beneficiary_bank_offline"
+          },
+          "created_at": 1580118057,
+          "fee_type": ""
+        }
+      }
+    },
+    "created_at": 1580118468
+  },
+  "topic": "payout.reversed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/payouts",
+    "retrieved": "2026-11-30",
+    "note": "Syntax only: restored a missing comma / dropped a trailing comma. No value changed. Personal data and identifiers replaced with placeholders in: debit_account_number."
+  }
+}

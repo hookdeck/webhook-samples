@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "ufawqhfynnddngldkgtslldrkq",
+    "version": "5c7d5dc6dd8bf75c1acaa8565735e7986bc5b66206b55cca93cb72c9bf15ccaa",
+    "created_at": "2022-04-26T22:13:06.224088Z",
+    "started_at": null,
+    "completed_at": null,
+    "status": "starting",
+    "input": {
+      "text": "Alice"
+    },
+    "output": null,
+    "error": null,
+    "logs": null,
+    "metrics": {}
+  },
+  "topic": "start",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://replicate.com/docs/topics/webhooks/receive-webhook",
+    "retrieved": "2026-11-30",
+    "note": "The receive-webhook page's example of an unfinished prediction, as printed. Replicate sends no event type; this body is attributed to `start` because its status is `starting` and output and logs are null."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_3KqH4xVnR2bPmYwL9sTgD3cE",
+      "attributes": {
+        "name": "account.status-updated",
+        "payload": {
+          "data": {
+            "type": "account",
+            "id": "act_7sVxL3bTm9yGqWZ8jK4pN2dR",
+            "attributes": {
+              "reference-id": "customer-4821",
+              "account-type-name": "User",
+              "created-at": "2024-02-01T10:15:30.000Z",
+              "updated-at": "2024-02-15T23:48:10.000Z",
+              "redacted-at": null,
+              "fields": {
+                "name": {
+                  "type": "hash",
+                  "value": {
+                    "first": {
+                      "type": "string",
+                      "value": "Jordan"
+                    },
+                    "middle": {
+                      "type": "string",
+                      "value": null
+                    },
+                    "last": {
+                      "type": "string",
+                      "value": "Rivera"
+                    }
+                  }
+                },
+                "email_address": {
+                  "type": "string",
+                  "value": "jordan.rivera@example.com"
+                }
+              },
+              "tags": [
+                "vip"
+              ],
+              "account-status": "Approved"
+            }
+          }
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "account.status-updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/account-events/webhook-account-status-updated",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `account.status-updated` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "app_memberSystem_paidMembership/challenged"
+  },
+  "body": {
+    "buyer_id": "2404721679",
+    "level_code": "MLC6568224957444662294",
+    "level_code_before": "MLC6568224957444662292",
+    "level_expiry_time": 1769270399000,
+    "level_name": "LEVEL_2",
+    "level_name_before": "LEVEL_1",
+    "level_updated_time": 1721750465000,
+    "remark": "remark",
+    "store_id": "1718263946864",
+    "updated_source": "SWITCH",
+    "updated_type": "UPDATE"
+  },
+  "topic": "app_memberSystem_paidMembership/challenged",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/member-system/paid-membership-updates",
+    "retrieved": "2026-11-30"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "uuid": "3007219717146626347",
+    "event": "/team-messaging/v1/chats",
+    "timestamp": "2021-03-26T09:21:34.548Z",
+    "subscriptionId": "de38e1ee-2497-41ed-8662-7fb3a1cfba8d",
+    "ownerId": "62534323",
+    "body": {
+      "id": "1055879168002",
+      "name": null,
+      "description": null,
+      "type": "Group",
+      "status": "Active",
+      "members": [
+        "62534323",
+        "2093617004",
+        "2071417012"
+      ],
+      "isPublic": null,
+      "creationTime": "2021-03-26T09:21:33.168Z",
+      "lastModifiedTime": "2021-03-26T09:21:33.168Z",
+      "eventType": "GroupJoined"
+    }
+  },
+  "topic": "/team-messaging/v1/chats",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://github.com/ringcentral/ringcentral-api-docs/tree/main/code-samples/events/chat-1.json",
+    "retrieved": "2026-11-30"
+  }
+}

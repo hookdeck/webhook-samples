@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "inbox.draft.created",
+    "created_at": "2026-09-29T12:00:00.000Z",
+    "data": {
+      "source": "api",
+      "inbox_id": "b3e2b2b6-3f0e-4c8e-9ad3-2f43a1e2c7f1",
+      "thread_id": "7c1f0a2e-5d3b-4e8a-9f61-2b8d4c6e1a90",
+      "draft_id": "9a2b7c4d-1e3f-4a5b-8c6d-0e1f2a3b4c5d",
+      "thread": {
+        "object": "inbox_thread",
+        "id": "7c1f0a2e-5d3b-4e8a-9f61-2b8d4c6e1a90",
+        "subject": "Question about my invoice",
+        "folder": "inbox",
+        "labels": [],
+        "read": false
+      },
+      "draft": {
+        "object": "inbox_draft",
+        "id": "9a2b7c4d-1e3f-4a5b-8c6d-0e1f2a3b4c5d",
+        "type": "reply",
+        "to": [
+          "user1@example.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Re: Question about my invoice",
+        "thread_id": "7c1f0a2e-5d3b-4e8a-9f61-2b8d4c6e1a90",
+        "reply_to_email_id": "4ef9a417-02e9-4d39-ad75-9611e0fcc33c",
+        "email_id": null,
+        "created_at": "2026-09-29T11:58:00.000Z",
+        "updated_at": "2026-09-29T12:00:00.000Z",
+        "attachments": []
+      }
+    }
+  },
+  "topic": "inbox.draft.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://resend.com/docs/webhooks/inboxes/draft-created",
+    "retrieved": "2026-11-30",
+    "note": "Example from Resend's docs page for this event. Email addresses replaced with placeholders; every other value is as printed."
+  }
+}

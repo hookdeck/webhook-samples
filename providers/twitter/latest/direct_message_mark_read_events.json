@@ -18,31 +18,31 @@
       "199566737": {
         "id": "199566737",
         "created_timestamp": "1286429788000",
-        "name": "Le Braat",
-        "screen_name": "LeBraat",
-        "location": "Denver, CO",
-        "description": "data by day @X, design by dusk",
+        "name": "Example User 1",
+        "screen_name": "exampleuser1",
+        "location": "Example City",
+        "description": "Example description",
         "protected": false,
         "verified": false,
         "followers_count": 299,
         "friends_count": 336,
         "statuses_count": 752,
-        "profile_image_url_https": "https://pbs.twimg.com/profile_images/936652894371119105/YHEozVAg_normal.jpg"
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/123456789/example_normal.jpg"
       },
       "3001969357": {
         "id": "3001969357",
         "created_timestamp": "1422556069340",
-        "name": "Jordan Brinks",
-        "screen_name": "furiouscamper",
-        "location": "Boulder, CO",
-        "description": "Alter Ego - X PE opinions-are-my-own",
-        "url": "https://t.co/SnxaA15ZuY",
+        "name": "Example User 2",
+        "screen_name": "exampleuser2",
+        "location": "Example City",
+        "description": "Example description",
+        "url": "https://t.co/example",
         "protected": false,
         "verified": false,
         "followers_count": 23,
         "friends_count": 48,
         "statuses_count": 510,
-        "profile_image_url_https": "https://pbs.twimg.com/profile_images/851526626785480705/cW4WTi7C_normal.jpg"
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/123456789/example_normal.jpg"
       }
     }
   },
@@ -50,6 +50,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://docs.x.com/x-api/account-activity/introduction",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "From X's Account Activity API payload example. The user and app objects name real accounts, so `name`, `screen_name`, `location`, `description`, `url` and `profile_image_url_https` (and the app's `name` and `url`) are replaced with placeholders; IDs, counts and timestamps are as printed."
   }
 }

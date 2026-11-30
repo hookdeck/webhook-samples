@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "alert_triggered",
+    "alert": {
+      "alert_incident_id": "alert_incident_0b1c2d3e4f5g6h7i8j9k0l1m",
+      "org_id": "org_abc123",
+      "alert_rule_id": "alert_rule_xyz789abcdef012345678901",
+      "name": "High call volume",
+      "metric_type": "call_count",
+      "filter": {
+        "agent": [
+          {
+            "agent_id": "agent_abc123",
+            "version": [
+              3
+            ]
+          }
+        ]
+      },
+      "threshold_type": "absolute",
+      "threshold_value": 100,
+      "comparator": "gt",
+      "frequency": "5m",
+      "window": "1h",
+      "emails": [
+        "user1@example.com"
+      ],
+      "webhook_urls": [
+        "https://example.com/hooks/retell-alerts"
+      ],
+      "current_value": 148,
+      "previous_value": null,
+      "triggered_timestamp": 1714608475945,
+      "resolved_timestamp": null
+    }
+  },
+  "topic": "alert_triggered",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.retellai.com/features/alerting-overview",
+    "retrieved": "2026-11-30",
+    "note": "Retell's alert webhook example. The rule's email address and webhook URL are replaced with reserved placeholders; other values are as printed."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "document.cancel",
+    "webhook_id": "1XXXXXX",
+    "object": "document",
+    "object_id": "8XXXX",
+    "object_payload": {
+      "documents": [
+        {
+          "documentId": "8XXXX",
+          "documentTag": "0000000",
+          "clientId": "1XXXXX",
+          "userId": "0000000",
+          "userFirstname": "Alex",
+          "userLastname": "Oak",
+          "name": "XXXXXX_doc",
+          "documentStatus": "CANCELED",
+          "documentTypeId": "21",
+          "documentType": "PAYSLIP",
+          "fileName": "AAAAA.jpg",
+          "thumbFileName": "",
+          "createdDate": "2020-05-18 22:55:13",
+          "modifiedDate": "2020-05-18 20:55:24",
+          "codeStatus": "600004",
+          "informationStatus": "",
+          "residenceId": "0"
+        }
+      ]
+    },
+    "webhook_created_at": 15898921240000,
+    "object_payload_signature": "OfyL8/fpm1FX33ubIWdPqG+bNsQlhCFm4yN0Zl8XXXXX"
+  },
+  "topic": "document.cancel",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/user-verification/events.html",
+    "retrieved": "2026-11-30",
+    "note": "Comment lines in the docs' example removed. Personal data and tokens replaced with placeholders in: userFirstname, userLastname."
+  }
+}

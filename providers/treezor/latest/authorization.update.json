@@ -25,7 +25,7 @@
           "codeStatus": "150175",
           "informationStatus": "Authorization Cancellation Requested",
           "payinDate": "0000-00-00 00:00:00",
-          "additionalData": "{\"card\":{\"externalProvider\":{\"state\":\"completed\",\"mid\":\"00001340255\",\"authorizationCode\":\"1088210723\",\"transactionReference\":\"800418637087\",\"dateCreated\":\"2026-03-10 09:27:01\",\"dateUpdated\":\"2026-03-10 09:27:16\",\"status\":118,\"message\":\"Captured\",\"authorizedAmount\":1234.56,\"capturedAmount\":1234.56,\"refundedAmount\":0,\"currency\":\"EUR\",\"ipAddress\":\"0.0.0.0\",\"ipCountry\":\"\",\"cdata1\":\"212707\",\"cdata2\":\"878744\",\"cdata3\":\"1656177\",\"cdata4\":\"\",\"cdata5\":\"\",\"cdata6\":\"\",\"cdata7\":\"\",\"cdata8\":\"\",\"cdata9\":\"\",\"cdata10\":\"\",\"eci\":\"9\",\"paymentProduct\":\"visa\",\"paymentMethod\":{\"pan\":\"424242******4242\",\"cardHolder\":\"TOM PES\",\"token\":\"34fae65371f2098f8957394849bbe653e6380e9a719f1f55c5cbed24acc50beb\",\"issuer\":\"STRIPE PAYMENTS UK LIMITED\",\"brand\":\"VISA\",\"country\":\"GB\",\"cardExpiryMonth\":\"12\",\"cardExpiryYear\":\"2027\"},\"order\":{\"id\":\"test_1773131219\"},\"fraudScreening\":{\"scoring\":\"0\",\"result\":\"not_launched\",\"review\":\"\"}}}}"
+          "additionalData": "{\"card\":{\"externalProvider\":{\"state\":\"completed\",\"mid\":\"00001340255\",\"authorizationCode\":\"1088210723\",\"transactionReference\":\"800418637087\",\"dateCreated\":\"2026-03-10 09:27:01\",\"dateUpdated\":\"2026-03-10 09:27:16\",\"status\":118,\"message\":\"Captured\",\"authorizedAmount\":1234.56,\"capturedAmount\":1234.56,\"refundedAmount\":0,\"currency\":\"EUR\",\"ipAddress\":\"0.0.0.0\",\"ipCountry\":\"\",\"cdata1\":\"212707\",\"cdata2\":\"878744\",\"cdata3\":\"1656177\",\"cdata4\":\"\",\"cdata5\":\"\",\"cdata6\":\"\",\"cdata7\":\"\",\"cdata8\":\"\",\"cdata9\":\"\",\"cdata10\":\"\",\"eci\":\"9\",\"paymentProduct\":\"visa\",\"paymentMethod\":{\"pan\":\"424242******4242\",\"cardHolder\":\"ALEX OAK\",\"token\":\"token-placeholder\",\"issuer\":\"STRIPE PAYMENTS UK LIMITED\",\"brand\":\"VISA\",\"country\":\"GB\",\"cardExpiryMonth\":\"12\",\"cardExpiryYear\":\"2027\"},\"order\":{\"id\":\"test_1773131219\"},\"fraudScreening\":{\"scoring\":\"0\",\"result\":\"not_launched\",\"review\":\"\"}}}}"
         }
       ]
     },
@@ -37,6 +37,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://docs.treezor.com/guide/acquiring/events.html",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "Personal data and tokens replaced with placeholders in: additionalData (JSON string), cardHolder, token."
   }
 }

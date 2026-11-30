@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "10dlc.phone_number.update",
+      "id": "123abc67-7a9d-4ebf-86b9-3df81e862d49",
+      "occurred_at": "2024-08-07T17:22:37.328+00:00",
+      "payload": {
+        "campaignId": "751c6a5c-907b-43a9-8ada-ba1dc8335b07",
+        "phoneNumber": "+15555550100",
+        "status": "success",
+        "type": "ASSIGNMENT",
+        "reasons": []
+      },
+      "record_type": "event"
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/webhooks/telnyx"
+    }
+  },
+  "topic": "10dlc.phone_number.update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/messaging/10dlc/event-notifications",
+    "retrieved": "2026-11-30",
+    "note": "Replaced a request-bin or tunnel URL and phone numbers with placeholders; every other value is as Telnyx prints it."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "internationalBeneficiary.create",
+    "object": "internationalBeneficiary",
+    "object_id": "bee14713-de42-40d3-8e39-acaf723f732c",
+    "webhook_id": "38034544-ee35-4936-924c-ee0918c7eb75",
+    "webhook_created_at": 17748731710292,
+    "object_payload_signature": "8g5XKdpL6g5L4GIaty7Eqmh7/dtwLmkpSxXZhX+bDkA=",
+    "object_payload": {
+      "internationalBeneficiaries": [
+        {
+          "id": "bee14713-de42-40d3-8e39-acaf723x332c",
+          "userId": 104749148,
+          "name": "Alex Oak",
+          "nickName": "A Oak",
+          "type": "aba",
+          "status": "ACTIVE",
+          "currency": "USD",
+          "address": {
+            "buildingNumber": "1",
+            "streetName": "Liberty Island",
+            "city": "New York",
+            "state": "NY",
+            "postalCode": "10004",
+            "country": "US"
+          },
+          "details": {
+            "abartn": "255072935",
+            "accountNumber": "1130722552",
+            "accountType": "CHECKING",
+            "legalType": "PRIVATE"
+          },
+          "createdDate": "2026-03-30T12:19:30Z",
+          "modifiedDate": "0001-01-01T00:00:00Z"
+        }
+      ]
+    }
+  },
+  "topic": "internationalBeneficiary.create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/transfers/events.html",
+    "retrieved": "2026-11-30",
+    "note": "The docs' example is missing its final closing brace; added. Every value is as printed."
+  }
+}

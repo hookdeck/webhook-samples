@@ -1,0 +1,59 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_BFQ7uQEaa7j2z7",
+    "event": "virtual_account.created",
+    "contains": [
+      "virtual_account"
+    ],
+    "payload": {
+      "virtual_account": {
+        "entity": {
+          "id": "va_DET8z3wBxfPB5L",
+          "name": "Acme Corp",
+          "entity": "virtual_account",
+          "status": "active",
+          "description": "Virtual Account to test webhook",
+          "amount_expected": null,
+          "notes": {
+            "Important": "Notes for Internal Reference"
+          },
+          "amount_paid": 0,
+          "customer_id": "cust_BtQNqzmBlAXyTY",
+          "receivers": [
+            {
+              "id": "ba_DET8z5Z5ghv4hW",
+              "entity": "bank_account",
+              "ifsc": "RATN0VAAPIS",
+              "bank_name": "RBL Bank",
+              "name": "Acme Corp",
+              "notes": [],
+              "account_number": "00001234567890"
+            },
+            {
+              "id": "vpa_DzZcAjcRevv5JO",
+              "entity": "vpa",
+              "username": "rpy.payto00000468657501",
+              "handle": "icici",
+              "address": "rpy.payto00000468657501@icici"
+            }
+          ],
+          "close_by": null,
+          "closed_at": null,
+          "created_at": 1567675923
+        }
+      }
+    },
+    "created_at": 1567675923
+  },
+  "topic": "virtual_account.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/smart-collect",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: account_number."
+  }
+}

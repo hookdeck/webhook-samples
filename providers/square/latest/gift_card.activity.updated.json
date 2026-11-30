@@ -12,22 +12,22 @@
       "id": "gcact_c8f8cbf1f24b448d8ecf39ed03f97864",
       "object": {
         "gift_card_activity": {
-          "id": "gcact_c8f8cbf1f24b448d8ecf39ed03f97864",
-          "gift_card_id": "gftc:00113070ba5745f0b2377c1b9570cb03",
-          "gift_card_gan": "7783320007480908",
-          "type": "IMPORT",
+          "created_at": "2020-12-17T01:41:35.157Z",
           "gift_card_balance_money": {
             "amount": 1500,
             "currency": "USD"
           },
-          "location_id": "81FN9BNFZTKS4",
+          "gift_card_gan": "7783320007480908",
+          "gift_card_id": "gftc:00113070ba5745f0b2377c1b9570cb03",
+          "id": "gcact_c8f8cbf1f24b448d8ecf39ed03f97864",
           "import_activity_details": {
             "amount_money": {
               "amount": 1500,
               "currency": "USD"
             }
           },
-          "created_at": "2020-12-17T01:41:35.157Z"
+          "location_id": "81FN9BNFZTKS4",
+          "type": "IMPORT"
         }
       }
     }
@@ -36,6 +36,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/gift_card.activity.updated",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

@@ -1,0 +1,89 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_CFvOKjkTwf3GQy",
+    "event": "payment.dispute.closed",
+    "contains": [
+      "payment",
+      "dispute"
+    ],
+    "payload": {
+      "payment": {
+        "entity": {
+          "id": "pay_EsIKS2bpFiWghA",
+          "entity": "payment",
+          "amount": 10000,
+          "currency": "INR",
+          "base_amount": 10000,
+          "status": "captured",
+          "order_id": null,
+          "invoice_id": null,
+          "international": false,
+          "method": "card",
+          "amount_refunded": 0,
+          "amount_transferred": 0,
+          "refund_status": null,
+          "captured": true,
+          "description": null,
+          "card_id": "card_ECijxX3uDiBYJ4",
+          "bank": null,
+          "wallet": null,
+          "vpa": null,
+          "email": "user1@example.com",
+          "contact": "+919000000000",
+          "notes": [],
+          "fee": 100,
+          "tax": 0,
+          "error_code": null,
+          "error_description": null,
+          "error_source": null,
+          "error_step": null,
+          "error_reason": null,
+          "created_at": 1589908559
+        }
+      },
+      "dispute": {
+        "entity": {
+          "id": "disp_EsIMubKldQtcu5",
+          "entity": "dispute",
+          "payment_id": "pay_EsIKS2bpFiWghA",
+          "amount": 10000,
+          "currency": "INR",
+          "amount_deducted": 0,
+          "reason_code": "goods_or_services_not_received_or_partially_received",
+          "respond_by": 1590431400,
+          "status": "closed",
+          "phase": "fraud",
+          "evidence": {
+            "amount": 10000,
+            "summary": null,
+            "shipping_proof": null,
+            "billing_proof": null,
+            "cancellation_proof": null,
+            "customer_communication": null,
+            "proof_of_service": null,
+            "explanation_letter": null,
+            "refund_confirmation": null,
+            "access_activity_log": null,
+            "refund_cancellation_policy": null,
+            "term_and_conditions": null,
+            "others": null,
+            "submitted_at": null
+          },
+          "created_at": 1589908667
+        }
+      }
+    },
+    "created_at": 1589908856
+  },
+  "topic": "payment.dispute.closed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/disputes",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: contact, email."
+  }
+}

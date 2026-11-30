@@ -1,0 +1,66 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_q4yARBdL9ihRw2Ks3fEdyHnxMrWd",
+      "attributes": {
+        "name": "graph-query.errored",
+        "payload": {
+          "data": {
+            "type": "graph-query",
+            "id": "grphq_prM3gdSL6ciwGjSjj4aXgKJT",
+            "attributes": {
+              "status": "errored",
+              "params": {
+                "type": "n_hops_from_account",
+                "node_limit": 100,
+                "num_hops": 6,
+                "variables": [],
+                "known_node_ids": [],
+                "traversal_conditionals": [],
+                "conditionals": [
+                  {
+                    "left": "account",
+                    "operator": "equals",
+                    "right": [
+                      {
+                        "type": "text",
+                        "raw_value": "act_n2uq9eKMboaCQzu9ALWYcVdN",
+                        "value": "act_n2uq9eKMboaCQzu9ALWYcVdN"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "created-at": "2026-05-26T19:06:45.000Z",
+              "updated-at": "2026-05-26T19:06:58.000Z",
+              "errored-at": "2026-05-26T19:06:58.000Z",
+              "completed-at": null,
+              "redacted-at": null,
+              "stats": {},
+              "explorer-url": "https://withpersona.com/dashboard/explorer?queryId=grphq_prM3gdSL6ciwGjSjj4aXgKJT",
+              "node-limit-reached": null,
+              "nodes": []
+            },
+            "relationships": {
+              "accounts": {
+                "data": []
+              }
+            }
+          }
+        },
+        "created-at": "2026-05-26T19:06:58.732Z"
+      }
+    }
+  },
+  "topic": "graph-query.errored",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/graph-query-events/webhook-graph-query-errored",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `graph-query.errored` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "cardDigitalization.activation",
+    "webhook_id": "3788548",
+    "object": "cardDigitalization",
+    "object_id": "11",
+    "object_payload": {
+      "deviceType": "UNDEFINED",
+      "deviceName": "",
+      "tokenRequestor": "APPLE",
+      "tokenServiceProvider": "Visa",
+      "cardDigitizationExternalId": "21498",
+      "activationCode": "123456",
+      "activationCodeExpiry": "Dec 31 2016 11:11AM",
+      "activationMethod": "EMAIL_TO_CARDHOLDER_ADDRESS",
+      "cardId": 6127
+    },
+    "webhook_created_at": 17573296306123,
+    "object_payload_signature": "++++++++++++++++++++++++++++++++++++++++++++"
+  },
+  "topic": "cardDigitalization.activation",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/cards/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

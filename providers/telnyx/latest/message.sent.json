@@ -34,7 +34,7 @@
         "subject": "From Telnyx!",
         "media": [
           {
-            "url": "https://pbs.twimg.com/profile_images/1142168442042118144/AW3F4fFD_400x400.png",
+            "url": "https://www.example.com/profile-photo.png",
             "content_type": null,
             "sha256": null,
             "size": null
@@ -79,7 +79,8 @@
   "topic": "message.sent",
   "source": {
     "type": "vendor-documentation",
-    "url": "https://developers.telnyx.com/api-reference/callbacks/delivery-update",
-    "retrieved": "2026-07-29"
+    "url": "https://developers.telnyx.com/data/webhook-events.json#deliveryUpdate",
+    "retrieved": "2026-11-30",
+    "note": "Request payload example for the deliveryUpdate webhook. Replaced a social profile image URL with placeholders; every other value is as Telnyx prints it."
   }
 }

@@ -1,0 +1,19 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "fulfillment_order/accepted"
+  },
+  "body": {
+    "fulfillment_order": {
+      "id": "\"83234231_8234234\"",
+      "request_status": "\"accepted\"",
+      "status": "\"open\""
+    }
+  },
+  "topic": "fulfillment_order/accepted",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/order/request-for-fulfillment",
+    "retrieved": "2026-11-30"
+  }
+}

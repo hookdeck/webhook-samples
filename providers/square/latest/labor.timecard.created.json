@@ -12,29 +12,29 @@
       "id": "PY4YSMVKXFY9E",
       "object": {
         "timecard": {
-          "id": "PY4YSMVKXFY9E",
-          "team_member_id": "AnuhZhsN95oT8f-eCn9D",
-          "location_id": "NAQ1FHV6ZJ8YV",
-          "timezone": "Etc/UTC",
-          "start_at": "2019-01-25T08:11:00Z",
+          "created_at": "2019-11-06T19:14:55Z",
+          "declared_cash_tip_money": {
+            "amount": 500,
+            "currency": "USD"
+          },
           "end_at": "2019-01-25T18:11:00Z",
+          "id": "PY4YSMVKXFY9E",
+          "location_id": "NAQ1FHV6ZJ8YV",
+          "start_at": "2019-01-25T08:11:00Z",
+          "status": "OPEN",
+          "team_member_id": "AnuhZhsN95oT8f-eCn9D",
+          "timezone": "Etc/UTC",
+          "updated_at": "2019-11-06T19:14:55Z",
+          "version": 1,
           "wage": {
-            "title": "Barista",
             "hourly_rate": {
               "amount": 1100,
               "currency": "USD"
             },
             "job_id": "FzbJAtt9qEWncK1BWgVCxQ6M",
-            "tip_eligible": true
-          },
-          "declared_cash_tip_money": {
-            "amount": 500,
-            "currency": "USD"
-          },
-          "status": "OPEN",
-          "version": 1,
-          "created_at": "2019-11-06T19:14:55Z",
-          "updated_at": "2019-11-06T19:14:55Z"
+            "tip_eligible": true,
+            "title": "Barista"
+          }
         }
       }
     }
@@ -43,6 +43,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/labor.timecard.created",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

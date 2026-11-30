@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "sepa.return_sddr",
+    "object": "sepa_sddr",
+    "object_id": "123",
+    "object_payload": {
+      "sepaSddrs": [
+        {
+          "wallet_id": 123456,
+          "virtual_iban_id": null,
+          "transaction_id": "REPSDD241XXXX1FR45549720562",
+          "sequence_type": "RCUR",
+          "reject_reason_code": null,
+          "reason_code": "AM04",
+          "interbank_settlement_amount": "46.72",
+          "requested_collection_date": "2024-11-19 00:00:00",
+          "mandate_id": "00S017745232",
+          "sepa_creditor_identifier": "FRXXXXXX",
+          "date_of_signature": "2022-05-31 00:00:00",
+          "debitor_name": "Debitor Name",
+          "debitor_address": "14 ROSEWOOD LANE",
+          "debitor_country": "FR",
+          "creditor_name": "BLUE TREE S.A.",
+          "creditor_address": "FR",
+          "creditor_country": "FR",
+          "unstructured_field": "",
+          "bankaccount_id": null,
+          "beneficiary_id": 123456
+        }
+      ]
+    },
+    "webhook_created_at": 17320365151141,
+    "webhook_id": "b2b23d28-1111-xxxx-11111-d5c649955ea0",
+    "object_payload_signature": "JVCCqpKBps/6atnn0o2Rsdv/2b+xxxxc/qOuNjSlu8o="
+  },
+  "topic": "sepa.return_sddr",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/transfers/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

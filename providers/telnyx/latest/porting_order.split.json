@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "porting_order.split",
+      "id": "a98be460-2d1e-42b7-8c0d-d516c352efd2",
+      "occurred_at": "2021-11-15T19:37:37.131727Z",
+      "payload": {
+        "from": {
+          "id": "a6efe074-0a3a-4522-8512-d0e004cf6c7d"
+        },
+        "to": {
+          "id": "ef245340-da3d-4212-8769-1fa7672a675f"
+        }
+      },
+      "record_type": "event"
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/porting_webhooks"
+    }
+  },
+  "topic": "porting_order.split",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/numbers/porting/port-in-notifications",
+    "retrieved": "2026-11-30"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "fax.received",
+      "id": "4844b70c-3c6c-4c3a-ba2e-e4c785f02d24",
+      "occurred_at": "2020-08-27T16:33:36.843054Z",
+      "payload": {
+        "call_duration_secs": 50,
+        "connection_id": "1447842681660114324",
+        "direction": "inbound",
+        "fax_id": "f72eebbe-f9b6-4f0f-b652-03e742e110d5",
+        "from": "+15555550100",
+        "media_url": "https://www.example.com/fax.pdf",
+        "page_count": 2,
+        "partial_content": false,
+        "status": "received",
+        "to": "+15555550101",
+        "user_id": "19a75cea-02c6-4b9a-84fa-c9bc8341feb8",
+        "caller_id": "+15555550102"
+      },
+      "record_type": "event"
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/webhooks/telnyx"
+    }
+  },
+  "topic": "fax.received",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/programmable-fax/receive-a-fax-api",
+    "retrieved": "2026-11-30",
+    "note": "Replaced a request-bin or tunnel URL and a signed download URL and phone numbers with placeholders; every other value is as Telnyx prints it."
+  }
+}

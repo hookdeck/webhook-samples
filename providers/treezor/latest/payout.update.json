@@ -1,0 +1,57 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "payout.update",
+    "object": "payout",
+    "object_id": "19673123",
+    "object_payload": {
+      "payouts": [
+        {
+          "payoutId": "1234567",
+          "payoutTag": "",
+          "payoutStatus": "PENDING",
+          "payoutTypeId": "1",
+          "payoutType": "Credit Transfer",
+          "walletId": "54321",
+          "payoutDate": "2024-09-30",
+          "walletEventName": "Wallet 319158",
+          "walletAlias": "wallet-319158-59f0d43680747",
+          "userLastname": "",
+          "userFirstname": "",
+          "userId": "987654",
+          "bankaccountId": "0",
+          "beneficiaryId": "456789",
+          "uniqueMandateReference": "",
+          "bankaccountIBAN": "FR3140031000010000393123456",
+          "label": "",
+          "amount": "10.69",
+          "currency": "EUR",
+          "partnerFee": "0",
+          "createdDate": "2024-09-30 10:36:57",
+          "modifiedDate": "2024-11-01 10:34:12",
+          "virtualIbanId": null,
+          "virtualIbanReference": null,
+          "codeStatus": "160014",
+          "informationStatus": "Virement sortant envoyé en compensation, en attente de l'accusé de réception",
+          "supportingFileLink": "",
+          "endToEndId": null,
+          "reasonCode": null,
+          "reasonDescription": null,
+          "metadata": null,
+          "totalRows": 1
+        }
+      ]
+    },
+    "webhook_created_at": 17304536521193,
+    "webhook_id": "9cd4163f-xxxx-xxxx-xxxx-61206810c8ce",
+    "object_payload_signature": "9/LLDq1yrJCvjm4QyP0F4vA6XXBKFT9QSvoAUoA1IBs="
+  },
+  "topic": "payout.update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/transfers/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

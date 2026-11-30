@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "verify.delivered",
+      "id": "3bb6321b-abd5-4d60-8cf8-1e6026bb1c41",
+      "occurred_at": "2025-10-08T17:16:09.602+00:00",
+      "payload": {
+        "created_at": "2025-10-08T17:16:08.436941",
+        "custom_code": "25565",
+        "delivery_status": "delivered",
+        "extension": null,
+        "failed_attempts": 0,
+        "id": "010d9dee-d86d-47d0-8d6c-20c0f95a79ec",
+        "mccmnc": null,
+        "phone_number": "+15555550100",
+        "profile_id": "49000192-1bdb-c56f-3de7-e008ef6da16b",
+        "record_type": "verification",
+        "status": "pending",
+        "timeout_secs": null,
+        "type": "sms",
+        "updated_at": "2025-10-08T17:16:09.592765"
+      },
+      "record_type": "event"
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/webhooks/telnyx"
+    }
+  },
+  "topic": "verify.delivered",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/identity/verify/receiving-webhooks",
+    "retrieved": "2026-11-30",
+    "note": "Replaced a request-bin or tunnel URL and phone numbers with placeholders; every other value is as Telnyx prints it."
+  }
+}

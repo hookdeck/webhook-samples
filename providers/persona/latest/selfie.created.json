@@ -1,0 +1,115 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_3KqH4xVnR2bPmYwL9sTgD7cE",
+      "attributes": {
+        "name": "selfie.created",
+        "payload": {
+          "data": {
+            "type": "selfie/profile-and-center",
+            "id": "self_C8dHpYxLm3Rq7NwTzKvBgF2s",
+            "attributes": {
+              "status": "initiated",
+              "created-at": "2024-02-15T23:45:01.000Z",
+              "processed-at": null
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_7HmRpYxLn4Qw9NvTzKdBgF3c"
+                }
+              }
+            }
+          },
+          "included": [
+            {
+              "type": "inquiry",
+              "id": "inq_7HmRpYxLn4Qw9NvTzKdBgF3c",
+              "attributes": {
+                "status": "pending",
+                "reference-id": null,
+                "note": null,
+                "behaviors": {},
+                "tags": [],
+                "creator": "jane@example.com",
+                "reviewer-comment": null,
+                "created-at": "2024-02-15T23:45:01.000Z",
+                "updated-at": "2024-02-15T23:45:01.000Z",
+                "started-at": "2024-02-15T23:45:01.000Z",
+                "expires-at": null,
+                "completed-at": null,
+                "failed-at": null,
+                "marked-for-review-at": null,
+                "decisioned-at": null,
+                "expired-at": null,
+                "redacted-at": null,
+                "previous-step-name": "start",
+                "next-step-name": "verification_selfie",
+                "fields": {}
+              },
+              "relationships": {
+                "account": {
+                  "data": {
+                    "type": "account",
+                    "id": "act_n2uq9eKMboaCQzu9ALWYcVdN"
+                  }
+                },
+                "template": {
+                  "data": null
+                },
+                "inquiry-template": {
+                  "data": {
+                    "type": "inquiry-template",
+                    "id": "itmpl_AbN9KvR4LmT2WqYxPdHsZgFc"
+                  }
+                },
+                "inquiry-template-version": {
+                  "data": {
+                    "type": "inquiry-template-version",
+                    "id": "itmplv_LqX3jYwK7HnRpZmCvBdF8RtA"
+                  }
+                },
+                "reviewer": {
+                  "data": {}
+                },
+                "reports": {
+                  "data": []
+                },
+                "verifications": {
+                  "data": []
+                },
+                "sessions": {
+                  "data": []
+                },
+                "documents": {
+                  "data": []
+                },
+                "selfies": {
+                  "data": [
+                    {
+                      "type": "selfie/profile-and-center",
+                      "id": "self_C8dHpYxLm3Rq7NwTzKvBgF2s"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "created-at": "2024-02-15T23:45:01.100Z"
+      }
+    }
+  },
+  "topic": "selfie.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/selfie-events/webhook-selfie-created",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `selfie.created` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page. Personal-looking values replaced with placeholders: 1 email, IP or phone value(s)."
+  }
+}

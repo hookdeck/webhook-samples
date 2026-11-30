@@ -1,0 +1,37 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "10dlc.campaign.update",
+      "id": "c3d4e567-8901-4bcd-ef23-456789012345",
+      "occurred_at": "2024-08-07T17:22:37.328+00:00",
+      "payload": {
+        "campaignId": "751c6a5c-907b-43a9-8ada-ba1dc8335b07",
+        "status": "failed",
+        "type": "REGISTRATION",
+        "reasons": [
+          {
+            "fields": [
+              "sample1"
+            ],
+            "description": "Sample message does not contain required opt-out language"
+          }
+        ]
+      },
+      "record_type": "event"
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/webhooks/telnyx"
+    }
+  },
+  "topic": "10dlc.campaign.update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/messaging/10dlc/event-notifications",
+    "retrieved": "2026-11-30",
+    "note": "Replaced a request-bin or tunnel URL with placeholders; every other value is as Telnyx prints it."
+  }
+}

@@ -4,34 +4,36 @@
   },
   "body": {
     "webhook": "payinrefund.cancel",
-    "webhook_id": "701629730",
     "object": "payinrefund",
-    "object_id": "7dd5d61b-22db-404f-9899-d473109a6aad",
+    "object_id": "49261",
     "object_payload": {
       "payinrefunds": [
         {
-          "payinrefundId": "7dd5d61b-22db-404f-9899-d473109a6aad",
+          "payinrefundId": "1234556",
           "payinrefundTag": null,
           "payinrefundStatus": "CANCELED",
-          "walletId": "366026",
-          "payinId": "6455658",
+          "walletId": "654321",
+          "payinId": "987654",
           "payinrefundDate": "0000-00-00",
-          "amount": "921.00",
+          "amount": "2900.00",
           "currency": "EUR",
-          "createdDate": "2021-05-10 09:20:07",
-          "modifiedDate": "2021-06-01 11:30:11",
+          "createdDate": "2024-11-18 11:22:09",
+          "modifiedDate": "2024-11-18 17:11:26",
           "codeStatus": "170003",
           "informationStatus": "",
-          "reasonTms": null
+          "reasonTms": null,
+          "totalRows": 1
         }
       ]
     },
-    "object_payload_signature": "pdbm9lmV2Q5ggl4EAugoT4/HWGScmS6umv251CsBn0A="
+    "webhook_created_at": 17319462865000,
+    "webhook_id": "a55090df-xxxx-xxxx-xxxx-ceb1f1db34dc",
+    "object_payload_signature": "yRo0000000000000000000000000000000000"
   },
   "topic": "payinrefund.cancel",
   "source": {
     "type": "vendor-documentation",
-    "url": "https://docs.treezor.com/guide/acquiring/events.html",
-    "retrieved": "2026-07-29"
+    "url": "https://docs.treezor.com/guide/transfers/events.html",
+    "retrieved": "2026-11-30"
   }
 }

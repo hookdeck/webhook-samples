@@ -5,10 +5,9 @@
   "body": {
     "eventId": "550e8400-e29b-41d4-a716-446655440000",
     "eventType": "VEHICLE_STATE",
-    "vehicleId": "9af13248-3b73-4c9d-9a4b-d937ce6bc8e2",
     "data": {
       "user": {
-        "id": "93b3ea96-...",
+        "id": "93b3ea96-ca37-43a9-9073-f4334719iok7",
         "externalId": "customer-user-abc123"
       },
       "vehicle": {
@@ -37,7 +36,32 @@
           },
           "meta": {
             "oemUpdatedAt": 1731940328000,
-            "fetchedAt": 1731940330000
+            "retrievedAt": 1731940330000
+          }
+        },
+        {
+          "code": "charge-ischarging",
+          "name": "IsCharging",
+          "group": "Charge",
+          "body": {
+            "value": true
+          },
+          "meta": {
+            "oemUpdatedAt": 1731940328000,
+            "retrievedAt": 1731940330000
+          }
+        },
+        {
+          "code": "charge-voltage",
+          "name": "Voltage",
+          "group": "Charge",
+          "body": {
+            "unit": "volts",
+            "value": 240
+          },
+          "meta": {
+            "oemUpdatedAt": 1731940328000,
+            "retrievedAt": 1731940330000
           }
         }
       ]
@@ -56,7 +80,7 @@
   "topic": "VEHICLE_STATE",
   "source": {
     "type": "vendor-documentation",
-    "url": "https://smartcar.com/docs/api-reference/webhooks/events/overview.md",
-    "retrieved": "2026-07-29"
+    "url": "https://smartcar.com/docs/api-reference/webhooks/events/vehicle-state",
+    "retrieved": "2026-11-30"
   }
 }

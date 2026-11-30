@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "gm3qorzdhgbfurvjtvhg6dckhu",
+    "model": "replicate/hello-world",
+    "version": "5c7d5dc6dd8bf75c1acaa8565735e7986bc5b66206b55cca93cb72c9bf15ccaa",
+    "input": {
+      "text": "Alice"
+    },
+    "logs": "",
+    "output": "hello Alice",
+    "error": null,
+    "status": "succeeded",
+    "created_at": "2023-09-08T16:19:34.765994Z",
+    "source": "api",
+    "data_removed": false,
+    "started_at": "2023-09-08T16:19:34.779176Z",
+    "completed_at": "2023-09-08T16:19:34.791859Z",
+    "metrics": {
+      "predict_time": 0.012683
+    },
+    "urls": {
+      "web": "https://replicate.com/p/gm3qorzdhgbfurvjtvhg6dckhu",
+      "get": "https://api.replicate.com/v1/predictions/gm3qorzdhgbfurvjtvhg6dckhu",
+      "cancel": "https://api.replicate.com/v1/predictions/gm3qorzdhgbfurvjtvhg6dckhu/cancel"
+    }
+  },
+  "topic": "completed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://api.replicate.com/openapi.json",
+    "retrieved": "2026-11-30",
+    "note": "The predictions.get example from Replicate's OpenAPI spec, as printed. The docs say the webhook body has the same structure as that response; this one has a terminal status, so it is the `completed` state. Replicate sends no event type.",
+    "provenance": "vendor-source"
+  }
+}

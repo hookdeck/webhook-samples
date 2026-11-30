@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "eventName": "order.refund.created",
+    "mode": "Live",
+    "createdOn": "2026-01-01T00:00:00Z",
+    "content": {
+      "orderToken": "62b31459-919e-4e6a-9c5d-764f5739cb9f",
+      "amount": 29.75,
+      "comment": "Requested by customer.",
+      "notifiedCustomerByEmail": true,
+      "currency": "CAD"
+    }
+  },
+  "topic": "order.refund.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.snipcart.com/v3/webhooks/order-events",
+    "retrieved": "2026-09-28",
+    "provenance": "vendor-source",
+    "note": "the page prints this event's content object alone; wrapped in the order-event envelope the same page documents, with the mode and createdOn values its per-event examples print. Not an observed request"
+  }
+}

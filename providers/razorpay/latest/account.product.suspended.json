@@ -1,0 +1,74 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "evt_Hb4Qs7Rn2YtM9k",
+    "entity": "event",
+    "event": "account.product.suspended",
+    "mode": "live",
+    "account_id": "acc_TcdGEzmfKQzEl1",
+    "product": "payment_gateway",
+    "payload": {
+      "account": {
+        "id": "acc_TcdGEzmfKQzEl1",
+        "products": {
+          "payment_gateway": {
+            "type": "payment_gateway",
+            "status": "suspended",
+            "status_reason": {
+              "code": "website_review_failed",
+              "description": "Your website didn't pass the yearly check. Fix what's listed to start taking payments again."
+            },
+            "created_at": 1792433135,
+            "updated_at": 1823971200,
+            "requirements": [
+              {
+                "id": "req_N0fo3L9LVzHpZQ",
+                "requirement_code": "website_url",
+                "requirement_level": "mandatory",
+                "requirement_type": "input",
+                "description": "Your website's address.",
+                "requirement_reason": "Your website did not pass the yearly check.",
+                "field_path": "products.payment_gateway.payment_channels.website.primary",
+                "value_type": "text",
+                "status": "created"
+              }
+            ],
+            "terms_of_service_acceptance": {
+              "ip": "203.0.113.42",
+              "device_fingerprint_id": "df_9Hq4Lt2Vb5Ks8Zp",
+              "metadata": {},
+              "accepted_at": 1792435100
+            },
+            "payment_channels": {
+              "website": {
+                "primary": "https://www.example.com",
+                "additional": [],
+                "verification": {
+                  "status": "rejected",
+                  "error_code": "website_unreachable",
+                  "error_description": "We couldn't open your website. Check that it's live, or share another one.",
+                  "verified_at": null,
+                  "metadata": {},
+                  "created_at": 1823970600
+                }
+              },
+              "app_android": null,
+              "app_ios": null
+            },
+            "clarification_responses": {}
+          }
+        },
+        "updated_at": 1823971200
+      }
+    },
+    "created_at": 1823971201
+  },
+  "topic": "account.product.suspended",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/partners/onboarding-apis",
+    "retrieved": "2026-11-30"
+  }
+}

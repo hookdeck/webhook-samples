@@ -13,19 +13,19 @@
       "id": "bact:cgvL1yv43VFjexample",
       "object": {
         "bank_account": {
-          "id": "bact:cgvL1yv43VFjexample",
           "account_number_suffix": "526",
-          "country": "US",
-          "currency": "USD",
           "account_type": "CHECKING",
-          "holder_name": "John Doe",
-          "primary_bank_identification_number": "101211111",
-          "location_id": "S8GWD5DBJ3HF3",
-          "status": "VERIFICATION_IN_PROGRESS",
+          "bank_name": "Bank Name",
+          "country": "US",
           "creditable": true,
+          "currency": "USD",
           "debitable": true,
-          "version": 1,
-          "bank_name": "Bank Name"
+          "holder_name": "John Doe",
+          "id": "bact:cgvL1yv43VFjexample",
+          "location_id": "S8GWD5DBJ3HF3",
+          "primary_bank_identification_number": "101211111",
+          "status": "VERIFICATION_IN_PROGRESS",
+          "version": 1
         }
       }
     }
@@ -34,6 +34,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/bank_account.created",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

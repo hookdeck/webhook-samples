@@ -3,23 +3,24 @@
     "content-type": "application/json"
   },
   "body": {
-    "MessageID": "883953f4-6105-42a2-a16a-77a8eac79483",
-    "Recipient": "john@example.com",
-    "DeliveredAt": "2019-11-05T16:33:54.9070259Z",
-    "Details": "Test delivery webhook details",
-    "Tag": "welcome-email",
-    "ServerID": 23,
-    "Metadata": {
-      "a_key": "a_value",
-      "b_key": "b_value"
-    },
     "RecordType": "Delivery",
-    "MessageStream": "outbound"
+    "MessageStream": "outbound",
+    "ServerID": 23,
+    "MessageID": "883953f4-6105-42a2-a16a-77a8eac79483",
+    "Recipient": "user1@example.com",
+    "Tag": "welcome-email",
+    "DeliveredAt": "2026-11-05T16:33:54.9070259Z",
+    "Details": "250 2.0.0 OK  1762360434 x12-20020a05 - gsmtp",
+    "Metadata": {
+      "PropA": "some value",
+      "PropB": "some value"
+    }
   },
   "topic": "Delivery",
   "source": {
     "type": "vendor-documentation",
     "url": "https://postmarkapp.com/developer/webhooks/delivery-webhook",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "Personal-looking email addresses in the vendor's example replaced with reserved placeholders; every other value as printed."
   }
 }

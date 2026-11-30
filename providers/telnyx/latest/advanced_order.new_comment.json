@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "advanced_order.new_comment",
+      "id": "236a47ea-ac71-4df0-aa3e-55f249c72818",
+      "occurred_at": "2025-09-23T20:38:07.990291Z",
+      "payload": {
+        "advanced_order_id": "a6d6633e-824b-4042-a2b7-5ac0cccd799b",
+        "comment": "This is an admin comment"
+      },
+      "record_type": "event"
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/webhooks/telnyx"
+    }
+  },
+  "topic": "advanced_order.new_comment",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/numbers/phone-numbers/advanced-orders",
+    "retrieved": "2026-11-30",
+    "note": "Replaced a request-bin or tunnel URL with placeholders; every other value is as Telnyx prints it."
+  }
+}

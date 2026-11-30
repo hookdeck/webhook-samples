@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "user.relationship.cancel",
+    "object_payload": {
+      "relationships": [
+        {
+          "relationshipId": 990,
+          "targetUserId": 202,
+          "sourceUserId": 101,
+          "relationshipTypeId": 3,
+          "relationshipTypeName": "EFFECTIVE_BENEFICIARY_SHARES",
+          "value": "45.75"
+        }
+      ]
+    },
+    "object_id": "990",
+    "object": "relationship",
+    "webhook_created_at": "<timestamp>",
+    "webhook_id": "123",
+    "object_payload_signature": "XWvC/4wAhkqIOgHAccHTkZQ73zp7QMBZC5APTU5oZww="
+  },
+  "topic": "user.relationship.cancel",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/users/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

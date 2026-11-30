@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "inventory_levels/disconnect"
+  },
+  "body": {
+    "inventory_item_id": "5703943240925324252",
+    "location_id": "5421704248135526901",
+    "variant_id": "18057039432358082693350282"
+  },
+  "topic": "inventory_levels/disconnect",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/product/inventory-horizontal-break",
+    "retrieved": "2026-11-30"
+  }
+}

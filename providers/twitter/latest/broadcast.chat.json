@@ -1,0 +1,92 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_uuid": "7365873565827875221",
+      "created_at": "2026-10-07T19:17:36.304Z",
+      "filter": {
+        "user_id": "1111111111111111111"
+      },
+      "event_type": "broadcast.chat",
+      "tag": "my stream chats",
+      "payload": {
+        "broadcast_id": "1mGPaZaAdNqJN",
+        "message_id": "2090000000000000004",
+        "message": "test",
+        "is_subscriber": false,
+        "is_moderator": false,
+        "reply_to": "1791387165736000000",
+        "author": {
+          "data": {
+            "affiliation": {
+              "url": "https://x.com/X",
+              "badge_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg",
+              "description": "X"
+            },
+            "created_at": "2024-08-31T23:23:51.000Z",
+            "is_identity_verified": false,
+            "id": "1111111111111111111",
+            "username": "ExampleUser",
+            "profile_image_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg",
+            "verified_type": "blue",
+            "public_metrics": {
+              "followers_count": 2774,
+              "followers_count_str": "2774",
+              "following_count": 268,
+              "following_count_str": "268",
+              "tweet_count": 705,
+              "tweet_count_str": "705",
+              "listed_count": 42,
+              "listed_count_str": "42",
+              "like_count": 983,
+              "like_count_str": "983",
+              "media_count": 93,
+              "media_count_str": "93"
+            },
+            "profile_banner_url": "https://pbs.twimg.com/profile_banners/1111111111111111111/1600000000",
+            "name": "Example User",
+            "entities": {
+              "url": {
+                "urls": [
+                  {
+                    "start": 0,
+                    "start_str": "0",
+                    "end": 23,
+                    "end_str": "23",
+                    "url": "https://t.co/xxxxxxxx",
+                    "expanded_url": "https://example.com",
+                    "display_url": "example.com"
+                  }
+                ]
+              },
+              "description": {
+                "mentions": [
+                  {
+                    "start": 19,
+                    "start_str": "19",
+                    "end": 21,
+                    "end_str": "21",
+                    "username": "X"
+                  }
+                ]
+              }
+            },
+            "protected": false,
+            "url": "https://t.co/xxxxxxxx",
+            "description": "Developer Platform @X",
+            "verified": true
+          }
+        }
+      }
+    }
+  },
+  "topic": "broadcast.chat",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.x.com/x-api/activity/event-payloads",
+    "retrieved": "2026-11-30",
+    "note": "From X's Event payloads page, exported as printed."
+  }
+}

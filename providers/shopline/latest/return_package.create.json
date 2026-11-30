@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "return_package/create"
+  },
+  "body": {
+    "create_at": "2021-08-18T23:59:59+08:00",
+    "return_id": "2606638933449574496270",
+    "reverse_delivery_id": "RPP6638942961232558100",
+    "tracking_information": {
+      "tracking_company": "SF International",
+      "tracking_number": "SF2212334441",
+      "tracking_url": "https://www.sf-international.com/"
+    }
+  },
+  "topic": "return_package/create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/transactions/return-order-create",
+    "retrieved": "2026-11-30"
+  }
+}

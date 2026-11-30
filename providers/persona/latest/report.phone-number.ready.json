@@ -1,0 +1,74 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_jGcsK5nsnbbXLMm3uMuk2Hfd",
+      "attributes": {
+        "name": "report/phone-number.ready",
+        "payload": {
+          "data": {
+            "type": "report/phone-number",
+            "id": "rep_B2x7bibmyn5QGX9J49bk11pZ",
+            "attributes": {
+              "status": "ready",
+              "created-at": "2024-02-15T23:48:11.000Z",
+              "completed-at": "2024-02-15T23:48:17.000Z",
+              "redacted-at": null,
+              "report-template-version-name": "v1",
+              "has-match": false,
+              "is-continuous": false,
+              "is-recurring": false,
+              "tags": [],
+              "phone-number": "+15555550100",
+              "phone-type": "MOBILE",
+              "phone-carrier": "Rogers Communications Canada Inc.",
+              "compliance-blocked": false
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_6UvESKVTtNZgGGD5vjJGCrvw"
+                }
+              },
+              "account": {
+                "data": {
+                  "type": "account",
+                  "id": "act_ujUee23FneX3GsZAxMuf8AsB"
+                }
+              },
+              "accounts": {
+                "data": [
+                  {
+                    "type": "account",
+                    "id": "act_ujUee23FneX3GsZAxMuf8AsB"
+                  }
+                ]
+              },
+              "transaction": {
+                "data": null
+              },
+              "report-template": {
+                "data": {
+                  "type": "report-template/phone-number",
+                  "id": "rptp_eaT8sd4nnvYhxK6dSnpiwN3C"
+                }
+              }
+            }
+          }
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "report/phone-number.ready",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/report-events/webhook-report-phone-number-ready",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `report/phone-number.ready` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page. Personal-looking values replaced with placeholders: 1 email, IP or phone value(s)."
+  }
+}

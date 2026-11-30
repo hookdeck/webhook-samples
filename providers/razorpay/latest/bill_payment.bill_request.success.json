@@ -1,0 +1,62 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "account_id": "acc_BFQ7uQEaa7j2z7",
+    "entity": "event",
+    "event": "bill_payment.bill_request.success",
+    "contains": [
+      "bill_request"
+    ],
+    "created_at": 1691735748,
+    "payload": {
+      "bill_request": {
+        "entity": {
+          "id": "billreq_ERNEungCtXpZqM",
+          "entity": "bill_payment.bill_request",
+          "status": "success",
+          "biller_id": "rzp_blr_123",
+          "gateway_biller_id": "VODA00000MUM03",
+          "created_at": 1691735700,
+          "updated_at": 1691735748,
+          "expiry_at": 1691736300,
+          "customer": {
+            "id": "rzp_cust_123",
+            "name": "Example Customer",
+            "mobile": "+919000000000",
+            "email": "user1@example.com"
+          },
+          "account_holder": {
+            "account_holder_name": "Example Customer",
+            "account_number": "XXXXXXX"
+          },
+          "bills": [
+            {
+              "bill_number": "1232332",
+              "amount": 120000,
+              "currency": "INR",
+              "bill_date": 1688169600,
+              "due_date": 1690848000,
+              "bill_period": "monthly",
+              "amount_details": {
+                "min_amount_due": 12000,
+                "current_outstanding_amount": 120000
+              }
+            }
+          ],
+          "data": {
+            "registered_email": "user1@example.com"
+          }
+        }
+      }
+    }
+  },
+  "topic": "bill_payment.bill_request.success",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/bbps",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: account_holder_name, email, mobile, name, registered_email."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "resource_url": "https://api.shipstation.com/v2/labels/se-1234567890/track",
+    "resource_type": "TRACK_EVENT_V2",
+    "data": {
+      "tracking_number": "1Z0000000000000000",
+      "tracking_url": "http://wwwapps.ups.com/WebTracking/processRequest?HTMLVersion=5.0&Requester=NES&AgreeToTermsAndConditions=yes&loc=en_US&tracknum=1Z0000000000000000",
+      "status_code": "NY",
+      "status_detail_code": null,
+      "status_detail_description": null,
+      "carrier_code": "ups",
+      "carrier_id": 3,
+      "carrier_detail_code": "MP",
+      "status_description": "Not Yet In System",
+      "carrier_status_code": "M",
+      "carrier_status_description": "Shipper created a label, UPS has not received the package yet.",
+      "ship_date": null,
+      "estimated_delivery_date": "2026-04-30T00:00:00",
+      "actual_delivery_date": null,
+      "exception_description": null,
+      "events": [
+        {
+          "occurred_at": "2026-04-29T22:59:36Z",
+          "carrier_occurred_at": "2026-04-29T15:59:36",
+          "description": "Shipper created a label, UPS has not received the package yet.",
+          "city_locality": "",
+          "state_province": "",
+          "postal_code": "",
+          "country_code": "US",
+          "company_name": null,
+          "signer": "",
+          "event_code": "M",
+          "carrier_detail_code": "MP",
+          "status_code": "NY",
+          "status_description": "Not Yet In System",
+          "carrier_status_code": "M",
+          "carrier_status_description": "Shipper created a label, UPS has not received the package yet.",
+          "status_detail_code": null,
+          "status_detail_description": null,
+          "proof_of_delivery_url": null,
+          "latitude": null,
+          "longitude": null
+        }
+      ]
+    }
+  },
+  "topic": "TRACK_EVENT_V2",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.shipstation.com/apis/docs/guides/webhooks-schemas",
+    "retrieved": "2026-11-30"
+  }
+}

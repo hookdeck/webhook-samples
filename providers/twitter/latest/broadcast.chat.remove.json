@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_uuid": "7365873565827875222",
+      "created_at": "2026-10-07T19:17:36.304Z",
+      "filter": {
+        "user_id": "1111111111111111111"
+      },
+      "event_type": "broadcast.chat.remove",
+      "tag": "my stream chats",
+      "payload": {
+        "broadcast_id": "1mGPaZaAdNqJN",
+        "message_id": "2090000000000000004"
+      }
+    }
+  },
+  "topic": "broadcast.chat.remove",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.x.com/x-api/activity/event-payloads",
+    "retrieved": "2026-11-30",
+    "note": "From X's Event payloads page, exported as printed."
+  }
+}

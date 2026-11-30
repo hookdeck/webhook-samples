@@ -1,0 +1,328 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_HuAS4hfXb2lZwIGV9cDqN3mO",
+      "attributes": {
+        "name": "case.status-updated",
+        "payload": {
+          "data": {
+            "type": "case",
+            "id": "case_gqe7rH38FvxtzhGBQmDBsjkB",
+            "attributes": {
+              "status": "Pending",
+              "name": "MRR-3",
+              "resolution": null,
+              "created-at": "2024-01-15T08:12:03.000Z",
+              "updated-at": "2024-01-18T11:30:42.000Z",
+              "assigned-at": "2024-01-16T14:05:21.000Z",
+              "resolved-at": null,
+              "redacted-at": null,
+              "sla-expires-at": "2024-02-16T14:05:21.000Z",
+              "creator-id": "case_creator@example.com",
+              "creator-type": "user",
+              "assignee-id": "case_assignee@example.com",
+              "assigner-id": "case_assigner@example.com",
+              "assigner-type": "user",
+              "resolver-id": null,
+              "resolver-type": null,
+              "updater-id": "case_assignee@example.com",
+              "updater-type": "user",
+              "tags": [
+                "high-priority",
+                "manual-review"
+              ],
+              "fields": {
+                "external-integration-id": "ind_123",
+                "risk-level": "medium"
+              },
+              "attachments": []
+            },
+            "relationships": {
+              "accounts": {
+                "data": [
+                  {
+                    "type": "account",
+                    "id": "act_9e3yoAUApTRMjgNoPAC7TNtz"
+                  }
+                ]
+              },
+              "case-comments": {
+                "data": []
+              },
+              "case-template": {
+                "data": {
+                  "type": "case-template",
+                  "id": "ctmpl_Jumm3K4zHwaLBBdyLUCnHbBC"
+                }
+              },
+              "case-queue": {
+                "data": {
+                  "type": "case-queue",
+                  "id": "cqueue_7JRbkcdbx9fTossK98NJvRZcmk1"
+                }
+              },
+              "inquiries": {
+                "data": [
+                  {
+                    "type": "inquiry",
+                    "id": "inq_KHK4MJCE4QvfocWB2intQ3YE"
+                  }
+                ]
+              },
+              "reports": {
+                "data": []
+              },
+              "verifications": {
+                "data": [
+                  {
+                    "type": "verification/government-id",
+                    "id": "ver_govid7Hw3XjPbN8f2Lq9kWtZmYrAdEC"
+                  },
+                  {
+                    "type": "verification/selfie",
+                    "id": "ver_self2VkP9bRcMqLnXtZjAhYdEgKfBN"
+                  }
+                ]
+              },
+              "txns": {
+                "data": []
+              }
+            }
+          },
+          "included": [
+            {
+              "type": "account",
+              "id": "act_9e3yoAUApTRMjgNoPAC7TNtz",
+              "attributes": {
+                "reference-id": "abc-123",
+                "created-at": "2023-09-22T17:13:49.000Z",
+                "updated-at": "2023-09-23T00:22:19.000Z",
+                "redacted-at": null,
+                "fields": {
+                  "name": {
+                    "type": "hash",
+                    "value": {
+                      "first": {
+                        "type": "string",
+                        "value": "Jane"
+                      },
+                      "middle": {
+                        "type": "string",
+                        "value": "Marie"
+                      },
+                      "last": {
+                        "type": "string",
+                        "value": "Doe"
+                      }
+                    }
+                  },
+                  "email_address": {
+                    "type": "string",
+                    "value": "jane@example.com"
+                  }
+                },
+                "tags": []
+              }
+            },
+            {
+              "type": "case-template",
+              "id": "ctmpl_Jumm3K4zHwaLBBdyLUCnHbBC",
+              "attributes": {
+                "status": "active",
+                "name": "Manual Review Cases",
+                "resolutions": [
+                  "Approved",
+                  "Declined"
+                ],
+                "created-at": "2023-03-25T07:04:16.667Z",
+                "updated-at": "2023-06-01T12:00:00.000Z",
+                "archived-at": null
+              }
+            },
+            {
+              "type": "case-queue",
+              "id": "cqueue_7JRbkcdbx9fTossK98NJvRZcmk1",
+              "attributes": {
+                "status": "active",
+                "name": "High Priority Queue",
+                "created-at": "2023-03-25T07:04:16.667Z",
+                "updated-at": "2023-06-01T12:00:00.000Z",
+                "archived-at": null
+              }
+            },
+            {
+              "type": "inquiry",
+              "id": "inq_KHK4MJCE4QvfocWB2intQ3YE",
+              "attributes": {
+                "status": "needs_review",
+                "reference-id": "abc-123",
+                "note": null,
+                "behaviors": {},
+                "tags": [
+                  "manual-review"
+                ],
+                "creator": "API",
+                "reviewer-comment": null,
+                "created-at": "2024-01-15T08:00:00.000Z",
+                "started-at": "2024-01-15T08:01:00.000Z",
+                "expires-at": null,
+                "completed-at": "2024-01-15T08:11:00.000Z",
+                "failed-at": null,
+                "marked-for-review-at": "2024-01-15T08:11:30.000Z",
+                "decisioned-at": null,
+                "expired-at": null,
+                "redacted-at": null,
+                "updated-at": "2024-01-15T08:11:30.000Z",
+                "previous-step-name": "verification_selfie",
+                "next-step-name": "success",
+                "fields": {}
+              },
+              "relationships": {
+                "account": {
+                  "data": {
+                    "type": "account",
+                    "id": "act_9e3yoAUApTRMjgNoPAC7TNtz"
+                  }
+                },
+                "template": {
+                  "data": {}
+                },
+                "inquiry-template": {
+                  "data": {
+                    "type": "inquiry-template",
+                    "id": "itmpl_p8ANAJy9iqadm2buF2xcVgqH"
+                  }
+                },
+                "inquiry-template-version": {
+                  "data": {
+                    "type": "inquiry-template-version",
+                    "id": "itmplv_iXhqfNWqwYLAWs9G8Fm8hPfo"
+                  }
+                },
+                "reports": {
+                  "data": []
+                },
+                "verifications": {
+                  "data": [
+                    {
+                      "type": "verification/government-id",
+                      "id": "ver_govid7Hw3XjPbN8f2Lq9kWtZmYrAdEC"
+                    },
+                    {
+                      "type": "verification/selfie",
+                      "id": "ver_self2VkP9bRcMqLnXtZjAhYdEgKfBN"
+                    }
+                  ]
+                },
+                "sessions": {
+                  "data": []
+                },
+                "documents": {
+                  "data": []
+                },
+                "selfies": {
+                  "data": []
+                }
+              }
+            },
+            {
+              "type": "verification/government-id",
+              "id": "ver_govid7Hw3XjPbN8f2Lq9kWtZmYrAdEC",
+              "attributes": {
+                "status": "passed",
+                "created-at": "2024-01-15T08:03:24.000Z",
+                "submitted-at": "2024-01-15T08:03:24.000Z",
+                "completed-at": "2024-01-15T08:03:31.000Z",
+                "country-code": "US",
+                "checks": [
+                  {
+                    "name": "id_unprocessable_submission_detection",
+                    "category": "user_action_required",
+                    "status": "passed",
+                    "reasons": [],
+                    "requirement": "required"
+                  },
+                  {
+                    "name": "id_compromised_detection",
+                    "category": "fraud",
+                    "status": "passed",
+                    "reasons": [],
+                    "requirement": "required"
+                  },
+                  {
+                    "name": "id_disallowed_country_detection",
+                    "category": "user_action_required",
+                    "status": "passed",
+                    "reasons": [],
+                    "requirement": "required"
+                  }
+                ]
+              },
+              "relationships": {
+                "inquiry": {
+                  "data": {
+                    "type": "inquiry",
+                    "id": "inq_KHK4MJCE4QvfocWB2intQ3YE"
+                  }
+                }
+              }
+            },
+            {
+              "type": "verification/selfie",
+              "id": "ver_self2VkP9bRcMqLnXtZjAhYdEgKfBN",
+              "attributes": {
+                "status": "passed",
+                "created-at": "2024-01-15T08:08:10.000Z",
+                "submitted-at": "2024-01-15T08:08:30.000Z",
+                "completed-at": "2024-01-15T08:08:40.000Z",
+                "checks": [
+                  {
+                    "name": "selfie_id_comparison",
+                    "category": "fraud",
+                    "status": "passed",
+                    "reasons": [],
+                    "requirement": "required"
+                  },
+                  {
+                    "name": "selfie_pose_detection",
+                    "category": "fraud",
+                    "status": "passed",
+                    "reasons": [],
+                    "requirement": "required"
+                  },
+                  {
+                    "name": "selfie_liveness_detection",
+                    "category": "fraud",
+                    "status": "passed",
+                    "reasons": [],
+                    "requirement": "not_required"
+                  }
+                ]
+              },
+              "relationships": {
+                "inquiry": {
+                  "data": {
+                    "type": "inquiry",
+                    "id": "inq_KHK4MJCE4QvfocWB2intQ3YE"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "created-at": "2024-01-18T11:30:42.000Z"
+      }
+    }
+  },
+  "topic": "case.status-updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/case-events/webhook-case-status-updated",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `case.status-updated` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page. Personal-looking values replaced with placeholders: 4 email, IP or phone value(s)."
+  }
+}

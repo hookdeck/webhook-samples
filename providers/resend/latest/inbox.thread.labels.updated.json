@@ -1,0 +1,42 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "inbox.thread.labels.updated",
+    "created_at": "2026-09-29T12:00:00.000Z",
+    "data": {
+      "added": [
+        {
+          "id": "c0a8012e-3b4f-4d7a-9e21-5f6a7b8c9d0e",
+          "name": "Billing",
+          "color": "#F76B15"
+        }
+      ],
+      "removed": [],
+      "source": "dashboard",
+      "inbox_id": "b3e2b2b6-3f0e-4c8e-9ad3-2f43a1e2c7f1",
+      "thread_id": "7c1f0a2e-5d3b-4e8a-9f61-2b8d4c6e1a90",
+      "thread": {
+        "object": "inbox_thread",
+        "id": "7c1f0a2e-5d3b-4e8a-9f61-2b8d4c6e1a90",
+        "subject": "Question about my invoice",
+        "folder": "inbox",
+        "labels": [
+          {
+            "id": "c0a8012e-3b4f-4d7a-9e21-5f6a7b8c9d0e",
+            "name": "Billing",
+            "color": "#F76B15"
+          }
+        ],
+        "read": false
+      }
+    }
+  },
+  "topic": "inbox.thread.labels.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://resend.com/docs/webhooks/inboxes/thread-labels-updated",
+    "retrieved": "2026-11-30"
+  }
+}

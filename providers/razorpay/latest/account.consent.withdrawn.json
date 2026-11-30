@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "evt_Mk8Rt3Zq1VnB6c",
+    "entity": "event",
+    "event": "account.consent.withdrawn",
+    "mode": "live",
+    "account_id": "acc_TcdGEzmfKQzEl1",
+    "product": null,
+    "payload": {
+      "account": {
+        "id": "acc_TcdGEzmfKQzEl1",
+        "updated_at": 1801209600
+      }
+    },
+    "created_at": 1801209601
+  },
+  "topic": "account.consent.withdrawn",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/partners/onboarding-apis",
+    "retrieved": "2026-11-30"
+  }
+}

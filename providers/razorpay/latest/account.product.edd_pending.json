@@ -1,0 +1,68 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "evt_Qe2Hn7Vb4KsW9p",
+    "entity": "event",
+    "event": "account.product.edd_pending",
+    "mode": "live",
+    "account_id": "acc_TcdGEzmfKQzEl1",
+    "product": "payment_gateway",
+    "payload": {
+      "account": {
+        "id": "acc_TcdGEzmfKQzEl1",
+        "products": {
+          "payment_gateway": {
+            "type": "payment_gateway",
+            "status": "edd_pending",
+            "status_reason": null,
+            "created_at": 1792433135,
+            "updated_at": 1792435105,
+            "requirements": [
+              {
+                "id": "req_bmOw79SOmj6jEj",
+                "requirement_code": "create_video_kyc_link",
+                "requirement_level": "mandatory",
+                "requirement_type": "action",
+                "description": "Complete a short video call with a Razorpay agent to verify your identity and address. Keep your PAN card on hand.",
+                "status": "created"
+              }
+            ],
+            "terms_of_service_acceptance": {
+              "ip": "203.0.113.42",
+              "device_fingerprint_id": "df_9Hq4Lt2Vb5Ks8Zp",
+              "metadata": {},
+              "accepted_at": 1792435100
+            },
+            "payment_channels": {
+              "website": {
+                "primary": "https://www.example.com",
+                "additional": [],
+                "verification": {
+                  "status": "verified",
+                  "error_code": null,
+                  "error_description": null,
+                  "verified_at": 1792433250,
+                  "metadata": {},
+                  "created_at": 1792433220
+                }
+              },
+              "app_android": null,
+              "app_ios": null
+            },
+            "clarification_responses": {}
+          }
+        },
+        "updated_at": 1792435105
+      }
+    },
+    "created_at": 1792435106
+  },
+  "topic": "account.product.edd_pending",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/partners/onboarding-apis",
+    "retrieved": "2026-11-30"
+  }
+}
