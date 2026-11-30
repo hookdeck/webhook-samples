@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "categories/create"
+  },
+  "body": {
+    "collection": {
+      "banner": {
+        "alt": "This is an image alt",
+        "src": "https://img.myshopline.com/image/official/e46e6189dd5641a3b179444cacdcdd2a.png"
+      },
+      "body_html": null,
+      "collection_type": null,
+      "created_at": "2021-09-03T14:11:54+00:00",
+      "disjunctive": null,
+      "handle": "collection-handle",
+      "id": "12248721639068681442230282",
+      "image": {
+        "alt": "This is an image alt",
+        "src": "https://img.myshopline.com/image/official/e46e6189dd5641a3b179444cacdcdd2a.png"
+      },
+      "path": "/collections/spring",
+      "published_at": "2021-09-03T14:11:54+00:00",
+      "published_scope": null,
+      "rules": null,
+      "sort_order": null,
+      "template_path": "templates/collection.collection_name.json",
+      "title": "This is a title",
+      "updated_at": "2021-09-03T14:11:54+00:00"
+    }
+  },
+  "topic": "categories/create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/product/collection-created",
+    "retrieved": "2026-11-30"
+  }
+}

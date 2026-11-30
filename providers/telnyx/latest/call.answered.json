@@ -14,8 +14,8 @@
         "call_leg_id": "428c31b6-7af4-4bcb-b7f5-5013ef9657c1",
         "call_session_id": "428c31b6-7af4-4bcb-b7f5-5013ef9657c1",
         "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
-        "from": "+35555555010",
-        "to": "+35555555010",
+        "from": "+15555550100",
+        "to": "+15555550100",
         "start_time": "2018-02-02T22:25:27.521992Z",
         "state": "answered"
       }
@@ -24,7 +24,8 @@
   "topic": "call.answered",
   "source": {
     "type": "vendor-documentation",
-    "url": "https://developers.telnyx.com/api-reference/callbacks/call-answered",
-    "retrieved": "2026-07-29"
+    "url": "https://developers.telnyx.com/data/webhook-events.json#callAnswered",
+    "retrieved": "2026-11-30",
+    "note": "Request payload example for the callAnswered webhook. Replaced phone numbers with placeholders; every other value is as Telnyx prints it."
   }
 }

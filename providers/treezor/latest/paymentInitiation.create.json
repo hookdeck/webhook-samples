@@ -1,0 +1,37 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "paymentInitiation.create",
+    "object": "paymentInitiations",
+    "object_id": "1741c0bd-f265-47b7-8743-299dfc162a62",
+    "object_payload": {
+      "paymentInitiations": [
+        {
+          "id": "1741c0bd-f265-47b7-8743-299dfc162a62",
+          "userId": "999393312",
+          "walletId": "30238626",
+          "amount": "50",
+          "currency": "EUR",
+          "label": "Invoice ref 123456",
+          "reference": "550e9402-e29b-51d4-a716-546655440928",
+          "flowUrl": "https://example.com/verification-flow",
+          "status": "PENDING",
+          "createdDate": "2026-08-14T12:36:27Z",
+          "modifiedDate": "2026-08-14T12:36:27Z"
+        }
+      ]
+    },
+    "webhook_created_at": 17304536521193,
+    "webhook_id": "9cd4163f-xxxx-xxxx-xxxx-61206810c8ce",
+    "object_payload_signature": "9/LLDq1yrJCvjm4QyP0F4vA6XXBKFT9QSvoAUoA1IBs="
+  },
+  "topic": "paymentInitiation.create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/transfers/events.html",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and tokens replaced with placeholders in: flowUrl."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_H7Tba8KmUr255a",
+    "event": "product.payment_gateway.needs_clarification",
+    "contains": [
+      "merchant_product"
+    ],
+    "payload": {
+      "merchant_product": {
+        "entity": {
+          "id": "acc_prd_H7TsOEbwlqe5aY",
+          "merchant_id": "acc_H7Tba8KmUr255a",
+          "activation_status": "needs_clarification"
+        },
+        "data": {
+          "requirements": [
+            {
+              "field_reference": "legal_info.pan",
+              "resolution_url": "/accounts/acc_H7Tba8KmUr255a",
+              "status": "required",
+              "reason_code": "needs_clarification"
+            },
+            {
+              "field_reference": "individual_proof_of_address.aadhar_back",
+              "resolution_url": "/accounts/acc_H7Tba8KmUr255a/stakeholders/sth_JI1ADtXrE6OHI2/documents",
+              "reason_code": "needs_clarification",
+              "description": "The document attached is not legible. Please resubmit a clearer copy",
+              "status": "required"
+            },
+            {
+              "field_reference": "individual_proof_of_address.aadhar_front",
+              "resolution_url": "/accounts/acc_H7Tba8KmUr255a/stakeholders/sth_JI1ADtXrE6OHI2/documents",
+              "reason_code": "needs_clarification",
+              "description": "The document attached is not legible. Please resubmit a clearer copy",
+              "status": "required"
+            }
+          ]
+        }
+      }
+    },
+    "created_at": 1622008278
+  },
+  "topic": "product.payment_gateway.needs_clarification",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/partners/needs-clarification",
+    "retrieved": "2026-11-30"
+  }
+}

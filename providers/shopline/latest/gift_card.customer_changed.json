@@ -1,0 +1,18 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "gift_card/customer_changed"
+  },
+  "body": {
+    "api_client_id": "36d2bc4e97af056677b61c529d9e3a3f7396040d",
+    "customer_id": "4200113946",
+    "gift_card_id": "30171274557691301804060045",
+    "updated_at": "2023-08-16T23:59:59+08:00"
+  },
+  "topic": "gift_card/customer_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/product/gift-card-customer-updated",
+    "retrieved": "2026-11-30"
+  }
+}

@@ -5,36 +5,31 @@
   "body": {
     "webhook": "videoConference.finalized",
     "object_payload": {
-      "userId": "4137216",
-      "result": "CANCELED",
-      "identificationTime": "2024-06-27T09:16:23+02:00",
-      "identId": "TST-TWLYB",
-      "transactionNumber": "b00ecdec-b721-55c4-8e20-ef3625616926",
-      "type": "APP",
+      "userId": "100689821",
+      "result": "SUCCESS_DATA_CHANGED",
+      "identificationTime": "2024-08-19T10:05:55+02:00",
+      "identId": "TS2-HGWTV",
+      "transactionNumber": "11a08a9a-b05a-5127-b727-b32fa01616bc",
+      "type": "WEB",
       "identity": {
         "firstname": "ALEX",
         "lastname": "OAK",
-        "birthday": "1983-08-12",
-        "gender": "OTHER",
-        "birthplace": "BERLIN"
-      },
-      "reason": {
-        "reasonDetails": {
-          "reasonCode": "3201",
-          "reasonMessage": "WARNING_SELFIE_REAL_PERSON"
-        }
+        "birthday": "1983-10-30",
+        "gender": "F",
+        "issuingPlace": "ISSUER",
+        "birthplace": "BIRTHPLACE"
       }
     },
-    "object_id": "b00ecdec-b721-55c4-8e20-ef3625616926",
+    "object_id": "11a08a9a-b05a-5127-b727-b32fxxx16bc",
     "object": "identification",
-    "webhook_created_at": 17194726044907,
-    "webhook_id": "8a7dfe6b-d44a-4b54-92a7-cc02c3d43eb8",
-    "object_payload_signature": "svoHId/5xu940ixxcJV82+nCYnzUDv4a9cmYAj9GvJo="
+    "webhook_created_at": 1724061955000,
+    "webhook_id": "8a7dfe6b-d44a-4b54-92a7-cc02cxx3eb8",
+    "object_payload_signature": "svoHId/5xu940i24cJV82+nCYnzUDv4a9cxxx9GvJo="
   },
   "topic": "videoConference.finalized",
   "source": {
     "type": "vendor-documentation",
     "url": "https://docs.treezor.com/guide/user-verification/events.html",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

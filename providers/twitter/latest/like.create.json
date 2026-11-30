@@ -1,0 +1,185 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_uuid": "-3402274206530057851",
+      "created_at": "2026-10-07T19:17:36.304Z",
+      "filter": {
+        "user_id": "1111111111111111111",
+        "direction": "outbound"
+      },
+      "event_type": "like.create",
+      "tag": "likes",
+      "payload": {
+        "id": "87719f50ee17bdfa06a3089098a2b9ed",
+        "created_at": "2026-07-24T21:12:45.000Z",
+        "timestamp_ms": "1784927565236",
+        "liking_user_id": "1111111111111111111",
+        "liked_tweet_author_id": "3333333333333333333",
+        "liked_tweet_id": "2079814480427442556"
+      },
+      "includes": {
+        "users": [
+          {
+            "description": "𝕏 | @X @AnotherUser @XDevelopers",
+            "pinned_tweet_id": "2040770361566826685",
+            "url": "",
+            "profile_banner_url": "https://pbs.twimg.com/profile_banners/1111111111111111111/1600000000",
+            "created_at": "2014-05-29T20:24:26.000Z",
+            "entities": {
+              "description": {
+                "mentions": [
+                  {
+                    "start": 4,
+                    "start_str": "4",
+                    "end": 6,
+                    "end_str": "6",
+                    "username": "X"
+                  },
+                  {
+                    "start": 7,
+                    "start_str": "7",
+                    "end": 11,
+                    "end_str": "11",
+                    "username": "AnotherUser"
+                  },
+                  {
+                    "start": 12,
+                    "start_str": "12",
+                    "end": 24,
+                    "end_str": "24",
+                    "username": "XDevelopers"
+                  }
+                ]
+              }
+            },
+            "public_metrics": {
+              "followers_count": 26972,
+              "followers_count_str": "26972",
+              "following_count": 1713,
+              "following_count_str": "1713",
+              "tweet_count": 2994,
+              "tweet_count_str": "2994",
+              "listed_count": 297,
+              "listed_count_str": "297",
+              "like_count": 47468,
+              "like_count_str": "47468",
+              "media_count": 265,
+              "media_count_str": "265"
+            },
+            "affiliation": {
+              "description": "X",
+              "url": "https://x.com/X",
+              "user_id": [
+                "783214"
+              ],
+              "badge_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg"
+            },
+            "name": "Public User",
+            "verified_type": "blue",
+            "id": "3333333333333333333",
+            "profile_image_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg",
+            "username": "PublicUser",
+            "protected": false,
+            "is_identity_verified": false,
+            "location": "New York, NY",
+            "verified": true,
+            "profile_geo_enrichment": {
+              "potential_locations": [
+                {
+                  "geo_entity": {
+                    "entity_id": "5391959",
+                    "display_name": "San Francisco, California, United States",
+                    "country_code": "US",
+                    "region": "California",
+                    "sub_region": "San Francisco County",
+                    "locality": "San Francisco",
+                    "population": 873965,
+                    "population_str": "873965",
+                    "geo_point": {
+                      "latitude": 37.77493,
+                      "longitude": -122.41942
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "1111111111111111111",
+            "name": "Liking User",
+            "username": "LikingUser"
+          }
+        ],
+        "tweets": [
+          {
+            "possibly_sensitive": false,
+            "edit_controls": {
+              "edits_remaining": 5,
+              "edits_remaining_str": "5",
+              "is_edit_eligible": true,
+              "editable_until": "2026-07-22T07:23:07.000Z"
+            },
+            "lang": "en",
+            "text": "Great guide on using the X AnotherUser via our new XMCP and Grok Build to build a structured knowledge system powered by X—unlocking great use cases like agentic research, realtime monitoring the situation, and an audience flywheel to improve as creators on X. https://t.co/5DedenNGo9",
+            "conversation_id": "2079814480427442556",
+            "created_at": "2026-07-22T06:23:07.000Z",
+            "paid_partnership": false,
+            "author_id": "3333333333333333333",
+            "entities": {
+              "urls": [
+                {
+                  "start": 253,
+                  "start_str": "253",
+                  "end": 276,
+                  "end_str": "276",
+                  "url": "https://t.co/5DedenNGo9",
+                  "expanded_url": "https://x.com/AnotherUser/status/2079756440722665849",
+                  "display_url": "x.com/AnotherUser/status…"
+                }
+              ]
+            },
+            "edit_history_tweet_ids": [
+              "2079814480427442556"
+            ],
+            "id": "2079814480427442556",
+            "public_metrics": {
+              "retweet_count": 16,
+              "retweet_count_str": "16",
+              "reply_count": 8,
+              "reply_count_str": "8",
+              "like_count": 131,
+              "like_count_str": "131",
+              "quote_count": 2,
+              "quote_count_str": "2",
+              "bookmark_count": 90,
+              "bookmark_count_str": "90",
+              "impression_count": 21004,
+              "impression_count_str": "21004"
+            },
+            "referenced_tweets": [
+              {
+                "type": "quoted",
+                "id": "2079756440722665849"
+              }
+            ],
+            "display_text_range": [
+              0,
+              252
+            ],
+            "reply_settings": "everyone"
+          }
+        ]
+      }
+    }
+  },
+  "topic": "like.create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.x.com/x-api/activity/event-payloads",
+    "retrieved": "2026-11-30",
+    "note": "From X's Event payloads page, exported as printed except one real account handle in a referenced post's URL, replaced with `AnotherUser`, X's own placeholder name on that page."
+  }
+}

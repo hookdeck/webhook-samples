@@ -1,0 +1,43 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "document.create",
+    "webhook_id": "10XXXXXX",
+    "object": "document",
+    "object_id": "8XXXX",
+    "object_payload": {
+      "documents": [
+        {
+          "documentId": "8XXXX",
+          "documentTag": "LP'6C7`VGnREXXXXXXXX",
+          "clientId": "4XXXX",
+          "userId": "1XXXXXX",
+          "userFirstname": "Alex",
+          "userLastname": "Oak",
+          "name": "Merged_Passport.pdf",
+          "documentStatus": "PENDING",
+          "documentTypeId": "17",
+          "documentType": "PASSPORT",
+          "fileName": "8XXXX.pdf",
+          "thumbFileName": "",
+          "createdDate": "2020-05-19 10:34:21",
+          "modifiedDate": "0000-00-00 00:00:00",
+          "codeStatus": "600003",
+          "informationStatus": "",
+          "residenceId": "0"
+        }
+      ]
+    },
+    "webhook_created_at": 15899720610000,
+    "object_payload_signature": "bJaKKq6y4Ah5RhlZMIgHwClWMxGIxpBB4xdMJXddXXXX"
+  },
+  "topic": "document.create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/user-verification/events.html",
+    "retrieved": "2026-11-30",
+    "note": "Comment lines in the docs' example removed. Personal data and tokens replaced with placeholders in: userFirstname, userLastname."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "card.expeditionTracking",
+    "webhook_id": "c1d2e3f4-a5b6-7890-cdef-123456789012",
+    "object": "card",
+    "object_id": "reconciliation_id",
+    "object_payload": {
+      "publicToken": "1234",
+      "deliveryDate": "2024-07-17",
+      "deliveryMethod": "",
+      "batchDeliveryId": 0,
+      "trackingNumber": 0,
+      "requestType": "CREATION"
+    },
+    "webhook_created_at": 17213000682093,
+    "object_payload_signature": "++++++++++++++++++++++++++++++++++++++++++++"
+  },
+  "topic": "card.expeditionTracking",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/cards/events.html",
+    "retrieved": "2026-11-30",
+    "note": "Comment lines in the docs' example removed."
+  }
+}

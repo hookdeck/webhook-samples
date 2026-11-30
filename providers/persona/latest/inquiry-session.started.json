@@ -1,0 +1,161 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_7KqH4xVnR2bPmYwL9sTgD3cE",
+      "attributes": {
+        "name": "inquiry-session.started",
+        "payload": {
+          "data": {
+            "type": "inquiry-session",
+            "id": "iqse_mN5pQ8rJkX2vHsYw4tBcFdGa",
+            "attributes": {
+              "status": "active",
+              "created-at": "2023-07-25T04:15:20.000Z",
+              "started-at": "2023-07-25T05:14:50.000Z",
+              "expired-at": null,
+              "ip-address": "127.0.0.1",
+              "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36",
+              "os-name": "Mac",
+              "os-full-version": "10.15.7",
+              "device-type": "desktop",
+              "device-name": null,
+              "browser-name": "Chrome",
+              "browser-full-version": "115.0.0.0",
+              "mobile-sdk-name": null,
+              "mobile-sdk-full-version": null,
+              "device-handoff-method": null,
+              "is-proxy": false,
+              "is-tor": false,
+              "is-datacenter": false,
+              "is-vpn": false,
+              "threat-level": "low",
+              "country-code": "US",
+              "country-name": "United States",
+              "region-code": "CA",
+              "region-name": "California",
+              "latitude": 37.7688,
+              "longitude": -122.262,
+              "gps-latitude": null,
+              "gps-longitude": null,
+              "gps-precision": null,
+              "gps-country-code": null,
+              "ip-connection-type": "residential",
+              "ip-isp": "Comcast Cable Communications",
+              "network-organization": "Comcast Cable Communications"
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_zEx4jL84ShbUyuwX6AzPSqt6"
+                }
+              },
+              "device": {
+                "data": {
+                  "type": "device",
+                  "id": "dev_kR7nP3mQvX9sHtYw2cBdFgJa"
+                }
+              },
+              "network": {
+                "data": {
+                  "type": "network",
+                  "id": "net_wL5xQ8rJkM2vHsYn4tBcFdGa"
+                }
+              }
+            }
+          },
+          "included": [
+            {
+              "type": "device",
+              "id": "dev_kR7nP3mQvX9sHtYw2cBdFgJa",
+              "attributes": {
+                "device-vendor-id": null,
+                "device-fingerprint": null,
+                "browser-fingerprint": null
+              }
+            },
+            {
+              "type": "inquiry",
+              "id": "inq_zEx4jL84ShbUyuwX6AzPSqt6",
+              "attributes": {
+                "status": "pending",
+                "reference-id": null,
+                "note": null,
+                "behaviors": {},
+                "tags": [],
+                "creator": "jane@example.com",
+                "reviewer-comment": null,
+                "created-at": "2023-07-25T04:15:20.000Z",
+                "updated-at": "2023-07-25T05:14:50.000Z",
+                "started-at": "2023-07-25T05:14:50.000Z",
+                "expires-at": null,
+                "completed-at": null,
+                "failed-at": null,
+                "marked-for-review-at": null,
+                "decisioned-at": null,
+                "expired-at": null,
+                "redacted-at": null,
+                "previous-step-name": "start",
+                "next-step-name": "verification_document",
+                "fields": {}
+              },
+              "relationships": {
+                "account": {
+                  "data": {
+                    "type": "account",
+                    "id": "act_n2uq9eKMboaCQzu9ALWYcVdN"
+                  }
+                },
+                "template": {
+                  "data": {}
+                },
+                "inquiry-template": {
+                  "data": {
+                    "type": "inquiry-template",
+                    "id": "itmpl_p8ANAJy9iqadm2buF2xcVgqH"
+                  }
+                },
+                "inquiry-template-version": {
+                  "data": {
+                    "type": "inquiry-template-version",
+                    "id": "itmplv_iXhqfNWqwYLAWs9G8Fm8hPfo"
+                  }
+                },
+                "reviewer": {
+                  "data": {}
+                },
+                "reports": {
+                  "data": []
+                },
+                "verifications": {
+                  "data": []
+                },
+                "sessions": {
+                  "data": []
+                },
+                "documents": {
+                  "data": []
+                },
+                "selfies": {
+                  "data": []
+                }
+              }
+            }
+          ]
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "inquiry-session.started",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/inquiry-session-events/webhook-inquiry-session-started",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `inquiry-session.started` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page. Personal-looking values replaced with placeholders: 1 email, IP or phone value(s)."
+  }
+}

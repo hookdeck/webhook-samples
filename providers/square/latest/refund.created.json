@@ -12,17 +12,17 @@
       "id": "KkAkhdMsgzn59SM8A89WgKwekxLZY_ptNBVqHYxt5gAdfcobBe4u1AZsXhoz06KTtuq9Ls24P",
       "object": {
         "refund": {
-          "id": "KkAkhdMsgzn59SM8A89WgKwekxLZY_ptNBVqHYxt5gAdfcobBe4u1AZsXhoz06KTtuq9Ls24P",
-          "created_at": "2020-02-06T21:27:41.836Z",
-          "updated_at": "2020-02-06T21:27:41.846Z",
           "amount_money": {
             "amount": 1000,
             "currency": "USD"
           },
-          "status": "PENDING",
+          "created_at": "2020-02-06T21:27:41.836Z",
+          "id": "KkAkhdMsgzn59SM8A89WgKwekxLZY_ptNBVqHYxt5gAdfcobBe4u1AZsXhoz06KTtuq9Ls24P",
           "location_id": "NAQ1FHV6ZJ8YV",
           "order_id": "haOyDuHiqtAXMk0d8pDKXpL7Jg4F",
           "payment_id": "KkAkhdMsgzn59SM8A89WgKwekxLZY",
+          "status": "PENDING",
+          "updated_at": "2020-02-06T21:27:41.846Z",
           "version": 7
         }
       }
@@ -32,6 +32,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/refund.created",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

@@ -34,6 +34,7 @@
           "stat_state": "Delivered",
           "subaccount_id": "101",
           "timestamp": "1460989507",
+          "timestamp_ms": "1460989507000",
           "type": "sms_status"
         }
       }
@@ -43,7 +44,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://api.sparkpost.com/api/v1/webhooks/events/samples?events=sms_status",
-    "retrieved": "2026-09-28",
-    "note": "one element of the samples endpoint's `results` list, wrapped in a one-element array: deliveries are batches and carry no `results` key"
+    "retrieved": "2026-11-30",
+    "note": "one element of the samples endpoint's `results` list, wrapped in a one-element array: deliveries are batches and carry no `results` key; `ip_address`, `sending_ip` replaced with the documentation address 203.0.113.2"
   }
 }

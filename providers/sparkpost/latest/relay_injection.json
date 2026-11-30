@@ -17,6 +17,7 @@
           "type": "relay_injection",
           "subaccount_id": "101",
           "timestamp": "1460989507",
+          "timestamp_ms": "1460989507000",
           "ip_pool": "example-ip-pool",
           "origination": "inbound",
           "message_id": "000443ee14578172be22",
@@ -32,7 +33,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://api.sparkpost.com/api/v1/webhooks/events/samples?events=relay_injection",
-    "retrieved": "2026-09-28",
-    "note": "one element of the samples endpoint's `results` list, wrapped in a one-element array: deliveries are batches and carry no `results` key"
+    "retrieved": "2026-11-30",
+    "note": "one element of the samples endpoint's `results` list, wrapped in a one-element array: deliveries are batches and carry no `results` key; `sending_ip` replaced with the documentation address 203.0.113.2"
   }
 }

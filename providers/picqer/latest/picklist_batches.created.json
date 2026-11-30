@@ -16,8 +16,8 @@
       "assigned_to": null,
       "completed_by": {
         "iduser": 2,
-        "full_name": "Casper Bakker",
-        "username": "casper"
+        "full_name": "Example User",
+        "username": "example-user"
       },
       "total_products": 4,
       "total_picklists": 1,
@@ -75,7 +75,7 @@
           "alias": "A",
           "picking_container": null,
           "total_products": 4,
-          "delivery_name": "Raf Sanders",
+          "delivery_name": "Example Customer",
           "total_collected": 0,
           "has_notes": false,
           "has_customer_remarks": false,
@@ -89,6 +89,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://picqer.com/en/api/webhook-examples",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "Picqer's example, with customer and contact names, street addresses, postcodes, email addresses, a user's name and tokened status page URLs replaced by obvious placeholders. Other values are as documented."
   }
 }

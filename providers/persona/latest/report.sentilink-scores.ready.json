@@ -1,0 +1,77 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_LA7dSdmHHcu39Z3SVYdHKDPd",
+      "attributes": {
+        "name": "report/sentilink-scores.ready",
+        "payload": {
+          "data": {
+            "type": "report/integration/sentilink-scores",
+            "id": "rep_pv1oK7DHhuFAfeoeV45KUhiU",
+            "attributes": {
+              "status": "ready",
+              "created-at": "2024-02-15T23:48:11.000Z",
+              "completed-at": "2024-02-15T23:48:17.000Z",
+              "redacted-at": null,
+              "report-template-version-name": "v1",
+              "has-match": false,
+              "is-continuous": false,
+              "is-recurring": false,
+              "tags": [],
+              "query": {
+                "birthdate": "1994-04-12",
+                "name-first": "Jane",
+                "name-last": "Doe",
+                "address-street-1": "123 Main St",
+                "address-city": "San Francisco"
+              }
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_GBUCtJ1qKGTQu8dQ2vkja2TH"
+                }
+              },
+              "account": {
+                "data": {
+                  "type": "account",
+                  "id": "act_YjQEj3uCH59DBsrWM92f26Gc"
+                }
+              },
+              "accounts": {
+                "data": [
+                  {
+                    "type": "account",
+                    "id": "act_YjQEj3uCH59DBsrWM92f26Gc"
+                  }
+                ]
+              },
+              "transaction": {
+                "data": null
+              },
+              "report-template": {
+                "data": {
+                  "type": "report-template/integration/sentilink-scores",
+                  "id": "rptp_2xsRWwMAE74GaAEbTxLsYLXi"
+                }
+              }
+            }
+          }
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "report/sentilink-scores.ready",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/report-events/webhook-report-sentilink-scores-ready",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `report/sentilink-scores.ready` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

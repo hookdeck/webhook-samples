@@ -1,0 +1,59 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_BfVUrG6tDiL7H0",
+    "event": "fund_account.validation.completed",
+    "contains": [
+      "fund_account.validation"
+    ],
+    "payload": {
+      "fund_account.validation": {
+        "entity": {
+          "id": "fav_Fa6RwlxjoX0xeO",
+          "entity": "fund_account.validation",
+          "fund_account": {
+            "id": "fa_Fa6Rq1WwNrpMoK",
+            "entity": "fund_account",
+            "contact_id": "cont_FYSVUV5EeJKkKb",
+            "account_type": "bank_account",
+            "bank_account": {
+              "name": "Example Customer",
+              "bank_name": "HDFC",
+              "ifsc": "HDFC0000053",
+              "account_number": "00001234567890"
+            },
+            "batch_id": null,
+            "active": true,
+            "created_at": 1599473652
+          },
+          "status": "completed",
+          "amount": 127,
+          "currency": "INR",
+          "notes": {
+            "random_key_1": "Make it so.",
+            "random_key_2": "Tea. Earl Grey. Hot."
+          },
+          "results": {
+            "account_status": "active",
+            "registered_name": "Example Customer",
+            "details": "The beneficiary account is valid.",
+            "name_match_score": 100
+          },
+          "created_at": 1599473659,
+          "utr": "XXXXR7310682908954385XX"
+        }
+      }
+    },
+    "created_at": 1599473661
+  },
+  "topic": "fund_account.validation.completed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/account-validation",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: account_number, name, registered_name."
+  }
+}

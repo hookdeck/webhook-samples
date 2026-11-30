@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "kycreview.result",
+    "object_payload": {
+      "userId": 106158866,
+      "clientId": 929252,
+      "distributionCountry": "FR",
+      "kycLevel": 2,
+      "kycReview": 2,
+      "kycReviewComment": "",
+      "kycStatus": "VALIDATED",
+      "kycReviewType": "ON_EVENT",
+      "codeStatus": "110006",
+      "informationStatus": "The user has been validated by Treezor.",
+      "lastRequestDatetime": "2026-09-16T09:38:56Z",
+      "lastReviewDatetime": "2026-09-16T10:15:32Z",
+      "nextReviewDate": "2028-09-16"
+    },
+    "object_id": "106158866",
+    "object": "kyc",
+    "webhook_created_at": 17895528932156,
+    "webhook_id": "c3d4e5f6-a7b8-49c0-d1e2-f34567890123",
+    "object_payload_signature": "Kg/+Np3zU7vW9f6HbMCU0ueIIACCRfGKCiWa+PiLvzM="
+  },
+  "topic": "kycreview.result",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/user-verification/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

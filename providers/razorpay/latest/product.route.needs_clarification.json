@@ -1,0 +1,54 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_QTzf1oMb6lfvIL",
+    "event": "product.route.needs_clarification",
+    "contains": [
+      "merchant_product"
+    ],
+    "payload": {
+      "merchant_product": {
+        "entity": {
+          "id": "acc_prd_QTzgAPhwEwsO9Z",
+          "merchant_id": "acc_QTzf1oMb6lfvIL",
+          "activation_status": "needs_clarification"
+        },
+        "data": {
+          "requirements": [
+            {
+              "field_reference": "settlements.ifsc_code",
+              "resolution_url": "/accounts/acc_QTzf1oMb6lfvIL/products/acc_prd_QTzgAPhwEwsO9Z",
+              "reason_code": "needs_clarification",
+              "description": "Max retry exceeded for bank account details.",
+              "status": "required"
+            },
+            {
+              "field_reference": "settlements.beneficiary_name",
+              "resolution_url": "/accounts/acc_QTzf1oMb6lfvIL/products/acc_prd_QTzgAPhwEwsO9Z",
+              "reason_code": "needs_clarification",
+              "description": "Max retry exceeded for bank account details.",
+              "status": "required"
+            },
+            {
+              "field_reference": "settlements.account_number",
+              "resolution_url": "/accounts/acc_QTzf1oMb6lfvIL/products/acc_prd_QTzgAPhwEwsO9Z",
+              "reason_code": "needs_clarification",
+              "description": "Max retry exceeded for bank account details.",
+              "status": "required"
+            }
+          ]
+        }
+      }
+    },
+    "created_at": 1747047833
+  },
+  "topic": "product.route.needs_clarification",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/route",
+    "retrieved": "2026-11-30"
+  }
+}

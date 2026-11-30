@@ -1,0 +1,89 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_CFvOKjkTwf3GQy",
+    "event": "payment.dispute.lost",
+    "contains": [
+      "payment",
+      "dispute"
+    ],
+    "payload": {
+      "payment": {
+        "entity": {
+          "id": "pay_EFtmUsbwpXwBHI",
+          "entity": "payment",
+          "amount": 5297600,
+          "currency": "INR",
+          "base_amount": 5297600,
+          "status": "captured",
+          "order_id": "order_EFtkA6f5jdkfud",
+          "invoice_id": null,
+          "international": false,
+          "method": "card",
+          "amount_refunded": 700000,
+          "amount_transferred": 0,
+          "refund_status": "partial",
+          "captured": true,
+          "description": null,
+          "card_id": "card_EADblPSDnnk5ZG",
+          "bank": "HDFC",
+          "wallet": null,
+          "vpa": null,
+          "email": "user1@example.com",
+          "contact": "+919000000000",
+          "notes": [],
+          "fee": 0,
+          "tax": 0,
+          "error_code": null,
+          "error_description": null,
+          "error_source": null,
+          "error_step": null,
+          "error_reason": null,
+          "created_at": 1581525157
+        }
+      },
+      "dispute": {
+        "entity": {
+          "id": "disp_EsIAlDcoUr8CaQ",
+          "entity": "dispute",
+          "payment_id": "pay_EFtmUsbwpXwBHI",
+          "amount": 39000,
+          "currency": "INR",
+          "amount_deducted": 39000,
+          "reason_code": "processed_invalid_expired_card",
+          "respond_by": 1590431400,
+          "status": "lost",
+          "phase": "chargeback",
+          "evidence": {
+            "amount": 39000,
+            "summary": null,
+            "shipping_proof": null,
+            "billing_proof": null,
+            "cancellation_proof": null,
+            "customer_communication": null,
+            "proof_of_service": null,
+            "explanation_letter": null,
+            "refund_confirmation": null,
+            "access_activity_log": null,
+            "refund_cancellation_policy": null,
+            "term_and_conditions": null,
+            "others": null,
+            "submitted_at": null
+          },
+          "created_at": 1589907977
+        }
+      }
+    },
+    "created_at": 1589908238
+  },
+  "topic": "payment.dispute.lost",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/disputes",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: contact, email."
+  }
+}

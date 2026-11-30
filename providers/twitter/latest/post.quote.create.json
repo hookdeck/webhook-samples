@@ -1,0 +1,75 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_uuid": "4172938465017283645",
+      "created_at": "2026-10-07T19:17:36.304Z",
+      "filter": {
+        "user_id": "1111111111111111111"
+      },
+      "event_type": "post.quote.create",
+      "tag": "quotes",
+      "payload": {
+        "paid_partnership": false,
+        "created_at": "2026-08-12T18:05:00.000Z",
+        "edit_history_tweet_ids": [
+          "2090000000000000002"
+        ],
+        "conversation_id": "2090000000000000002",
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "2080761390344937796"
+          }
+        ],
+        "display_text_range": [
+          0,
+          29
+        ],
+        "text": "Adding some context to this. https://t.co/xxxxxxxx",
+        "entities": {
+          "urls": [
+            {
+              "start": 29,
+              "start_str": "29",
+              "end": 52,
+              "end_str": "52",
+              "url": "https://t.co/xxxxxxxx",
+              "expanded_url": "https://x.com/ExampleUser/status/2080761390344937796",
+              "display_url": "x.com/ExampleUser/st…"
+            }
+          ]
+        },
+        "author_id": "2222222222222222222",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "retweet_count": 0,
+          "retweet_count_str": "0",
+          "reply_count": 0,
+          "reply_count_str": "0",
+          "like_count": 0,
+          "like_count_str": "0",
+          "quote_count": 0,
+          "quote_count_str": "0",
+          "bookmark_count": 0,
+          "bookmark_count_str": "0",
+          "impression_count": 0,
+          "impression_count_str": "0"
+        },
+        "reply_settings": "everyone",
+        "id": "2090000000000000002",
+        "lang": "en"
+      },
+      "includes": {}
+    }
+  },
+  "topic": "post.quote.create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.x.com/x-api/activity/event-payloads",
+    "retrieved": "2026-11-30",
+    "note": "From X's Event payloads page, exported as printed."
+  }
+}

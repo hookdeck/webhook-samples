@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "eventName": "order.notification.created",
+    "mode": "Live",
+    "createdOn": "2026-01-01T00:00:00Z",
+    "content": {
+      "notificationType": "Comment",
+      "sentByEmailOn": null,
+      "sentByEmail": false,
+      "orderToken": "2e8fbc93-6a20-48f1-ad39-6797a61730b5",
+      "message": "<p>Backorder is expected on September 1st.</p>",
+      "subject": ""
+    }
+  },
+  "topic": "order.notification.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.snipcart.com/v3/webhooks/order-events",
+    "retrieved": "2026-09-28",
+    "provenance": "vendor-source",
+    "note": "the page prints this event's content object alone; wrapped in the order-event envelope the same page documents, with the mode and createdOn values its per-event examples print. Not an observed request"
+  }
+}

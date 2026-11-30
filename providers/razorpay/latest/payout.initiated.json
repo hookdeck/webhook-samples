@@ -1,0 +1,53 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_BfVUrG6tDiL7H0",
+    "event": "payout.initiated",
+    "contains": [
+      "payout"
+    ],
+    "payload": {
+      "payout": {
+        "entity": {
+          "id": "pout_1Aa00000000001",
+          "entity": "payout",
+          "fund_account_id": "fa_1Aa00000000001",
+          "amount": 100,
+          "currency": "INR",
+          "notes": {
+            "note_key 1": "Tea. Earl Gray. Hot.",
+            "note_key 2": "Tea. Earl Gray. Decaf."
+          },
+          "fees": 590,
+          "tax": 90,
+          "status": "processing",
+          "purpose": "refund",
+          "utr": null,
+          "mode": "NEFT",
+          "reference_id": null,
+          "narration": "Acme Fund Transfer",
+          "debit_account_number": "00001234567890",
+          "batch_id": null,
+          "status_details": {
+            "description": "Confirmation of the credit to the beneficiary is pending from HDFC bank. Please check the status after after 24th October 2021, 10:40 PM",
+            "source": "beneficiary_bank",
+            "reason": "beneficiary_bank_confirmation_pending"
+          },
+          "created_at": 1579865132,
+          "fee_type": ""
+        }
+      }
+    },
+    "created_at": 1579865132
+  },
+  "topic": "payout.initiated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/payouts",
+    "retrieved": "2026-11-30",
+    "note": "Syntax only: restored a missing comma / dropped a trailing comma. No value changed. Personal data and identifiers replaced with placeholders in: debit_account_number."
+  }
+}

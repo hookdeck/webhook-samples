@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_QTzbto7NlAgZU4",
+    "event": "product.route.activated",
+    "contains": [
+      "merchant_product"
+    ],
+    "payload": {
+      "merchant_product": {
+        "entity": {
+          "id": "acc_prd_QTzcNTia8qHzYG",
+          "merchant_id": "acc_QTzbto7NlAgZU4",
+          "activation_status": "activated"
+        },
+        "data": []
+      }
+    },
+    "created_at": 1747047578
+  },
+  "topic": "product.route.activated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/route",
+    "retrieved": "2026-11-30"
+  }
+}

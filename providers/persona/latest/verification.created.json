@@ -1,0 +1,127 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_5wQbHmK4xTyNcZw9LpRgD7jF",
+      "attributes": {
+        "name": "verification.created",
+        "payload": {
+          "data": {
+            "type": "verification/government-id",
+            "id": "ver_uHDiwtcx3htjajvEaeMjPQcE",
+            "attributes": {
+              "status": "initiated",
+              "created-at": "2024-02-15T23:45:01.000Z",
+              "created-at-ts": 1708040701,
+              "submitted-at": null,
+              "submitted-at-ts": null,
+              "completed-at": null,
+              "completed-at-ts": null,
+              "redacted-at": null,
+              "country-code": null,
+              "tags": [],
+              "checks": [],
+              "entity-confidence-reasons": [],
+              "entity-confidence-score": null,
+              "front-photo-url": null,
+              "back-photo-url": null,
+              "photo-urls": null,
+              "selfie-photo": null,
+              "selfie-photo-url": null,
+              "video-url": null,
+              "id-class": null,
+              "capture-method": null,
+              "capture-methods": {
+                "front": null,
+                "back": null
+              },
+              "name-first": null,
+              "name-middle": null,
+              "name-last": null,
+              "name-suffix": null,
+              "native-name-first": null,
+              "native-name-middle": null,
+              "native-name-last": null,
+              "native-name-title": null,
+              "birthdate": null,
+              "issuing-authority": null,
+              "issuing-subdivision": null,
+              "nationality": null,
+              "document-number": null,
+              "visa-status": null,
+              "issue-date": null,
+              "expiration-date": null,
+              "designations": null,
+              "birthplace": null,
+              "endorsements": null,
+              "height": null,
+              "sex": null,
+              "restrictions": null,
+              "vehicle-class": null,
+              "identification-number": null,
+              "from-reusable-persona": false,
+              "address-street-1": null,
+              "address-street-2": null,
+              "address-city": null,
+              "address-subdivision": null,
+              "address-postal-code": null
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_zEx4jL84ShbUyuwX6AzPSqt6"
+                }
+              },
+              "template": {
+                "data": null
+              },
+              "inquiry-template": {
+                "data": {
+                  "type": "inquiry-template",
+                  "id": "itmpl_p8ANAJy9iqadm2buF2xcVgqH"
+                }
+              },
+              "inquiry-template-version": {
+                "data": {
+                  "type": "inquiry-template-version",
+                  "id": "itmplv_iXhqfNWqwYLAWs9G8Fm8hPfo"
+                }
+              },
+              "transaction": {
+                "data": null
+              },
+              "verification-template": {
+                "data": {
+                  "type": "verification-template/government-id",
+                  "id": "vtmpl_ABC123"
+                }
+              },
+              "verification-template-version": {
+                "data": {
+                  "type": "verification-template-version/government-id",
+                  "id": "vtmplv_ABC123"
+                }
+              },
+              "accounts": {
+                "data": []
+              }
+            }
+          },
+          "included": []
+        },
+        "created-at": "2024-02-15T23:45:03.732Z"
+      }
+    }
+  },
+  "topic": "verification.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/verification-events/webhook-verification-created",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `verification.created` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_1pVfQwS1eAEUhGbS6wYlK9nQ",
+      "attributes": {
+        "name": "verification.tentatively-failed",
+        "payload": {
+          "data": {
+            "type": "verification/database-business",
+            "id": "ver_uHDiwtcx3htjajvEaeMjPQcE",
+            "attributes": {
+              "status": "tentatively_failed",
+              "created-at": "2024-02-15T23:45:01.000Z",
+              "created-at-ts": 1708040701,
+              "submitted-at": "2024-02-15T23:46:12.000Z",
+              "submitted-at-ts": 1708040772,
+              "completed-at": null,
+              "completed-at-ts": null,
+              "redacted-at": null,
+              "country-code": "US",
+              "tags": [],
+              "checks": [
+                {
+                  "name": "database_business_service_available_detection",
+                  "category": "user_action_required",
+                  "status": "passed",
+                  "reasons": [],
+                  "requirement": "required",
+                  "metadata": {}
+                },
+                {
+                  "name": "database_business_enabled_country_detection",
+                  "category": "user_action_required",
+                  "status": "passed",
+                  "reasons": [],
+                  "requirement": "required",
+                  "metadata": {}
+                },
+                {
+                  "name": "database_business_active_business_detection",
+                  "category": "fraud",
+                  "status": "passed",
+                  "reasons": [],
+                  "requirement": "required",
+                  "metadata": {}
+                },
+                {
+                  "name": "database_business_identity_comparison",
+                  "category": "fraud",
+                  "status": "failed",
+                  "reasons": [
+                    "low_confidence_match"
+                  ],
+                  "requirement": "required",
+                  "metadata": {}
+                },
+                {
+                  "name": "database_business_associated_persons_comparison",
+                  "category": "fraud",
+                  "status": "not_applicable",
+                  "reasons": [],
+                  "requirement": "required",
+                  "metadata": {}
+                }
+              ],
+              "business-name": "Example Holdings, Inc.",
+              "registration-number": "C1234567",
+              "address-street-1": "123 Main St",
+              "address-street-2": null,
+              "address-city": "San Francisco",
+              "address-subdivision": "CA",
+              "address-postal-code": "94111",
+              "address-country-code": "US"
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_zEx4jL84ShbUyuwX6AzPSqt6"
+                }
+              },
+              "template": {
+                "data": null
+              },
+              "inquiry-template": {
+                "data": {
+                  "type": "inquiry-template",
+                  "id": "itmpl_p8ANAJy9iqadm2buF2xcVgqH"
+                }
+              },
+              "inquiry-template-version": {
+                "data": {
+                  "type": "inquiry-template-version",
+                  "id": "itmplv_iXhqfNWqwYLAWs9G8Fm8hPfo"
+                }
+              },
+              "transaction": {
+                "data": null
+              },
+              "verification-template": {
+                "data": {
+                  "type": "verification-template/database-business",
+                  "id": "vtmpl_ABC123"
+                }
+              },
+              "verification-template-version": {
+                "data": {
+                  "type": "verification-template-version/database-business",
+                  "id": "vtmplv_ABC123"
+                }
+              },
+              "accounts": {
+                "data": []
+              }
+            }
+          },
+          "included": []
+        },
+        "created-at": "2024-02-15T23:47:05.732Z"
+      }
+    }
+  },
+  "topic": "verification.tentatively-failed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/verification-events/webhook-verification-tentatively-failed",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `verification.tentatively-failed` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

@@ -15,8 +15,8 @@
       "lang": "en",
       "paymentMethod": "CreditCard",
       "email": "customer@snipcart.com",
-      "cardHolderName": "Nicolas Cage",
-      "billingAddressName": "Nicolas Cage",
+      "cardHolderName": "Example Cardholder",
+      "billingAddressName": "Example Cardholder",
       "billingAddressCompanyName": "Company name",
       "billingAddressAddress1": "888 The street",
       "billingAddressAddress2": "",
@@ -25,7 +25,7 @@
       "billingAddressProvince": "QC",
       "billingAddressPostalCode": "G1G 1G1",
       "billingAddressPhone": "(888) 888-8888",
-      "shippingAddressName": "Nicolas Cage",
+      "shippingAddressName": "Example Cardholder",
       "shippingAddressCompanyName": "Company name",
       "shippingAddressAddress1": "888 The street",
       "shippingAddressAddress2": "",
@@ -72,6 +72,6 @@
     "type": "vendor-documentation",
     "url": "https://docs.snipcart.com/v3/webhooks/shipping",
     "retrieved": "2026-09-28",
-    "note": "published example is not valid JSON; deleted 1 trailing comma(s) before a closing brace/bracket — no field added, removed or retyped"
+    "note": "published example is not valid JSON; deleted 1 trailing comma(s) before a closing brace/bracket — no field added, removed or retyped; personal-data values replaced with placeholders: billingAddressName, cardHolderName, shippingAddressName"
   }
 }

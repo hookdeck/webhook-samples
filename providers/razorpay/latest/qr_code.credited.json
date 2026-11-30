@@ -1,0 +1,86 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_CJoeHMNpi0nC7k",
+    "event": "qr_code.credited",
+    "contains": [
+      "payment",
+      "qr_code"
+    ],
+    "payload": {
+      "payment": {
+        "entity": {
+          "id": "pay_HO2fEpc9JeOQU5",
+          "entity": "payment",
+          "amount": 200,
+          "currency": "INR",
+          "status": "captured",
+          "order_id": null,
+          "invoice_id": null,
+          "international": false,
+          "method": "upi",
+          "amount_refunded": 0,
+          "refund_status": null,
+          "captured": true,
+          "description": "QRv2 Payment",
+          "card_id": null,
+          "bank": null,
+          "wallet": null,
+          "vpa": "user1@okhdfcbank",
+          "email": "user1@example.com",
+          "contact": "+919000000000",
+          "customer_id": "cust_HKsR5se84c5LTO",
+          "notes": {
+            "Branch": "Example branch"
+          },
+          "fee": 0,
+          "tax": 0,
+          "error_code": null,
+          "error_description": null,
+          "error_source": null,
+          "error_step": null,
+          "error_reason": null,
+          "acquirer_data": {
+            "rrn": "116812981837"
+          },
+          "created_at": 1623914419
+        }
+      },
+      "qr_code": {
+        "entity": {
+          "id": "qr_HO2e0813YlchUn",
+          "entity": "qr_code",
+          "created_at": 1623914349,
+          "name": "Acme Groceries",
+          "usage": "multiple_use",
+          "type": "upi_qr",
+          "image_url": "https://rzp.io/i/XXXXXXX",
+          "payment_amount": null,
+          "status": "active",
+          "description": "Buy fresh groceries",
+          "fixed_amount": false,
+          "payments_amount_received": 0,
+          "payments_count_received": 0,
+          "notes": {
+            "Branch": "Example branch"
+          },
+          "customer_id": "cust_HKsR5se84c5LTO",
+          "close_by": 1625077799,
+          "closed_at": null,
+          "close_reason": null
+        }
+      }
+    },
+    "created_at": 1623914419
+  },
+  "topic": "qr_code.credited",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/qr-codes",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: Branch, contact, email, image_url, vpa."
+  }
+}

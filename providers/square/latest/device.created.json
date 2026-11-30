@@ -12,63 +12,63 @@
       "id": "device:3136f66b-f4b0-3846-8722-7fcc55270e50",
       "object": {
         "device": {
-          "id": "device:3136f66b-f4b0-3846-8722-7fcc55270e50",
           "attributes": {
-            "type": "TERMINAL",
             "manufacturer": "SQUARE",
+            "manufacturers_id": "3136f66b-f4b0-3846-8722-7fcc55270e50",
+            "merchant_token": "MLF2HW14529P1",
             "model": "T2",
             "name": "San Francisco Store - Device 901",
-            "manufacturers_id": "3136f66b-f4b0-3846-8722-7fcc55270e50",
+            "type": "TERMINAL",
             "updated_at": "2023-08-08T16:49:54.990909221Z",
-            "version": "9.9.3",
-            "merchant_token": "MLF2HW14529P1"
+            "version": "9.9.3"
           },
           "components": [
             {
-              "type": "BATTERY",
               "battery_details": {
-                "visible_percent": 11,
-                "external_power": "AVAILABLE_INSUFFICIENT"
-              }
+                "external_power": "AVAILABLE_INSUFFICIENT",
+                "visible_percent": 11
+              },
+              "type": "BATTERY"
             },
             {
-              "type": "CARD_READER",
               "card_reader_details": {
                 "version": "8.5.6"
-              }
+              },
+              "type": "CARD_READER"
             },
             {
-              "type": "ETHERNET",
               "ethernet_details": {
-                "ip_address_v4": "203.0.113.2",
-                "active": false
-              }
+                "active": false,
+                "ip_address_v4": "203.0.113.2"
+              },
+              "type": "ETHERNET"
             },
             {
               "type": "WIFI",
               "wifi_details": {
+                "active": true,
                 "ip_address_v4": "203.0.113.3",
-                "ssid": "San Francisco Store Wifi",
                 "secure_connection": "WPA/WPA2 PSK",
                 "signal_strength": {
                   "value": 3
                 },
-                "active": true
+                "ssid": "San Francisco Store Wifi"
               }
             },
             {
-              "type": "APPLICATION",
               "application_details": {
                 "application_type": "TERMINAL_API",
-                "version": "8.6.1",
+                "device_code_id": "G5D3VSVAFYTPB",
                 "session_location": "LN6WR64FV0VEP",
-                "device_code_id": "G5D3VSVAFYTPB"
-              }
+                "version": "8.6.1"
+              },
+              "type": "APPLICATION"
             },
             {
               "type": "PRINTER"
             }
           ],
+          "id": "device:3136f66b-f4b0-3846-8722-7fcc55270e50",
           "status": "AVAILABLE"
         }
       }
@@ -78,6 +78,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/device.created",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "Square's printed example, with personal-looking names, email addresses, phone numbers or IP addresses replaced by placeholders."
   }
 }

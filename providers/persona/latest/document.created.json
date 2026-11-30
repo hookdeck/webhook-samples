@@ -1,0 +1,145 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_9RkPmXvN3bQwYsL7tHdFc2jE",
+      "attributes": {
+        "name": "document.created",
+        "payload": {
+          "data": {
+            "type": "document/generic",
+            "id": "doc_bzyijToBPnSHtbW2mMdpKM8W",
+            "attributes": {
+              "status": "initiated",
+              "created-at": "2023-12-20T00:47:09.000Z",
+              "processed-at": null,
+              "processed-at-ts": null,
+              "kind": "document",
+              "files": [],
+              "files-normalized": [],
+              "extraction-responses": [],
+              "document-type": null,
+              "fields": {}
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_5noeVrHSRUWeFMv5T6wLA8qt"
+                }
+              },
+              "template": {
+                "data": null
+              },
+              "inquiry-template-version": {
+                "data": null
+              },
+              "inquiry-template": {
+                "data": {
+                  "type": "inquiry-template",
+                  "id": "itmpl_jGTjQgGMyei68sdf8NyCeDMh"
+                }
+              },
+              "transaction": {
+                "data": null
+              },
+              "document-files": {
+                "data": []
+              }
+            }
+          },
+          "included": [
+            {
+              "type": "inquiry",
+              "id": "inq_5noeVrHSRUWeFMv5T6wLA8qt",
+              "attributes": {
+                "status": "pending",
+                "reference-id": null,
+                "note": null,
+                "behaviors": {},
+                "tags": [],
+                "creator": "jane@example.com",
+                "reviewer-comment": null,
+                "created-at": "2023-12-20T00:47:09.000Z",
+                "updated-at": "2023-12-20T00:47:09.000Z",
+                "started-at": null,
+                "expires-at": null,
+                "completed-at": null,
+                "failed-at": null,
+                "marked-for-review-at": null,
+                "decisioned-at": null,
+                "expired-at": null,
+                "redacted-at": null,
+                "previous-step-name": "start",
+                "next-step-name": "verification_document",
+                "fields": {}
+              },
+              "relationships": {
+                "account": {
+                  "data": {
+                    "type": "account",
+                    "id": "act_n2uq9eKMboaCQzu9ALWYcVdN"
+                  }
+                },
+                "template": {
+                  "data": null
+                },
+                "inquiry-template": {
+                  "data": {
+                    "type": "inquiry-template",
+                    "id": "itmpl_jGTjQgGMyei68sdf8NyCeDMh"
+                  }
+                },
+                "inquiry-template-version": {
+                  "data": null
+                },
+                "reviewer": {
+                  "data": {}
+                },
+                "reports": {
+                  "data": []
+                },
+                "verifications": {
+                  "data": []
+                },
+                "sessions": {
+                  "data": []
+                },
+                "documents": {
+                  "data": [
+                    {
+                      "type": "document/generic",
+                      "id": "doc_bzyijToBPnSHtbW2mMdpKM8W"
+                    }
+                  ]
+                },
+                "selfies": {
+                  "data": []
+                }
+              }
+            },
+            {
+              "type": "inquiry-template",
+              "id": "itmpl_jGTjQgGMyei68sdf8NyCeDMh",
+              "attributes": {
+                "status": "active",
+                "name": "Government ID Front and Back"
+              }
+            }
+          ]
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "document.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/document-events/webhook-document-created",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `document.created` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page. Personal-looking values replaced with placeholders: 1 email, IP or phone value(s)."
+  }
+}

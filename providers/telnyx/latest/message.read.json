@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "message.read",
+      "id": "7bc4d2e1-3f89-4a12-b5c7-9e8d1a2f3b4c",
+      "occurred_at": "2024-12-09T21:35:22.000+00:00",
+      "payload": {
+        "body": {
+          "text": "Hello there!"
+        },
+        "direction": "outbound",
+        "from": {
+          "agent_id": "e4448a5c0670c2a9",
+          "agent_name": "My RCS Agent"
+        },
+        "id": "ac012cbf-5e09-46af-a69a-7c0e2d90993c",
+        "messaging_profile_id": "83d2343b-553f-4c5f-b8c8-fd27004f94bf",
+        "to": [
+          {
+            "phone_number": "+15555550100",
+            "status": "read"
+          }
+        ],
+        "type": "RCS"
+      },
+      "record_type": "event"
+    }
+  },
+  "topic": "message.read",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/messaging/messages/receiving-rcs-webhooks",
+    "retrieved": "2026-11-30",
+    "note": "Replaced phone numbers with placeholders; every other value is as Telnyx prints it."
+  }
+}

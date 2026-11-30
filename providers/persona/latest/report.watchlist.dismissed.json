@@ -1,0 +1,108 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_3EenGd9ZzeXLWBL11K5mnSBi",
+      "attributes": {
+        "name": "report/watchlist.dismissed",
+        "payload": {
+          "data": {
+            "type": "report/watchlist",
+            "id": "rep_ovJKonLv97aSCLVUpsLBR75M",
+            "attributes": {
+              "status": "ready",
+              "created-at": "2024-02-15T23:48:11.000Z",
+              "completed-at": "2024-02-15T23:48:17.000Z",
+              "redacted-at": null,
+              "report-template-version-name": "v1",
+              "has-match": true,
+              "is-continuous": true,
+              "is-recurring": true,
+              "tags": [],
+              "name-first": "Jane",
+              "name-middle": null,
+              "name-last": "Doe",
+              "term": "Jane Doe",
+              "birthdate": null,
+              "country-code": null,
+              "matched-lists": [
+                {
+                  "name": "EU - EC - Programme PRK - North Korea",
+                  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32017R1509&from=EN",
+                  "list-type": "sanction",
+                  "list-types": [
+                    "sanction"
+                  ],
+                  "slug": "eu-ec-programme-prk",
+                  "flag-code": "EU",
+                  "entities": []
+                }
+              ],
+              "ignore-list": [
+                {
+                  "ignored-at": "2024-02-16T10:00:00.000Z",
+                  "run-history-completed-at": "2024-02-15T23:48:17.000Z",
+                  "match": {
+                    "name": "EU - EC - Programme PRK - North Korea",
+                    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32017R1509&from=EN",
+                    "list-type": "sanction",
+                    "list-types": [
+                      "sanction"
+                    ],
+                    "slug": "eu-ec-programme-prk",
+                    "flag-code": "EU",
+                    "entities": []
+                  },
+                  "user": "Jordan Lee",
+                  "ignore-reason": "false positive"
+                }
+              ]
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_mrAQrPasWWNefviwRZbPnvmk"
+                }
+              },
+              "account": {
+                "data": {
+                  "type": "account",
+                  "id": "act_XtfNKtxNBpPghwNRj7h3LiUU"
+                }
+              },
+              "accounts": {
+                "data": [
+                  {
+                    "type": "account",
+                    "id": "act_XtfNKtxNBpPghwNRj7h3LiUU"
+                  }
+                ]
+              },
+              "transaction": {
+                "data": null
+              },
+              "report-template": {
+                "data": {
+                  "type": "report-template/watchlist",
+                  "id": "rptp_QY18iAaeJaXDhhhuzEe6WEAW"
+                }
+              }
+            }
+          }
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "report/watchlist.dismissed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/report-events/webhook-report-watchlist-dismissed",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `report/watchlist.dismissed` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

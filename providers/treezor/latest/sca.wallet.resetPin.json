@@ -26,9 +26,9 @@
             "productModel": "sdk_gphone64_arm64",
             "deviceId": "abcdef1234567890",
             "deviceIdType": "ANDROID_ID",
-            "productFingerprint": "google/sdk_gphone64_arm64/emu64a:14/UE1A.230829.036.A1/11228894:user/release-keys",
-            "secretFingerprint": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890",
-            "pushMessagingId": "abcdefghijklmnopqrstuvwx:APA91bABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890",
+            "productFingerprint": "product-fingerprint-placeholder",
+            "secretFingerprint": "secret-fingerprint-placeholder",
+            "pushMessagingId": "push-messaging-id-placeholder",
             "pushMessagingProvider": "FIREBASE",
             "lastEligibilityCheck": "2025-03-21T09:09:21Z",
             "nfc": false,
@@ -87,6 +87,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://docs.treezor.com/guide/strong-customer-authentication/events.html",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "Personal data and tokens replaced with placeholders in: productFingerprint, pushMessagingId, secretFingerprint."
   }
 }

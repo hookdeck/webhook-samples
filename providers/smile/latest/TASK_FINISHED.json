@@ -28,17 +28,17 @@
       "payload": {
         "identity": {
           "id": "i-34b7fe18cc5a482dac6a8a2132a7972f",
-          "fullName": "George Cimafranca Palomero, Jr",
-          "firstName": "George",
-          "middleName": "Cimafranca",
-          "lastName": "Palomero",
+          "fullName": "Example Person",
+          "firstName": "Example",
+          "middleName": "Middle",
+          "lastName": "Person",
           "suffix": "Jr",
           "gender": "Male",
           "dob": "1970-08-24",
           "maritalStatus": "Married",
           "countryResidence": "PH",
           "citizenship": "Citizen",
-          "photoUrl": "https://cdn.smileapi.io/image/avatar/v20211115191600/george.jpg",
+          "photoUrl": "https://example.com/avatar.jpg",
           "referenceId": null,
           "profileUrl": null,
           "latestEmployerName": null,
@@ -56,15 +56,15 @@
           ],
           "socialProfiles": [
             {
-              "socialUrl": "https://www.facebook.com/gpalomero",
+              "socialUrl": "https://www.facebook.com/example",
               "type": "Facebook"
             }
           ],
           "addresses": [
             {
-              "fullAddress": "12 Maybunga St, Barangay Paraiso, Pasig City, NCR, 1600, PH",
-              "line1": "12 Maybunga St",
-              "line2": "Barangay Paraiso",
+              "fullAddress": "1 Example St, Example Barangay, Pasig City, NCR, 1600, PH",
+              "line1": "1 Example St",
+              "line2": "Example Barangay",
               "city": "Pasig City",
               "region": "NCR",
               "zip": "1600",
@@ -82,7 +82,7 @@
             {
               "id": "d-7d5527088bfb4c278acbad934c1099ed",
               "name": "UMID",
-              "docId": "0026-1215160-9",
+              "docId": "0000-0000000-0",
               "status": null,
               "documentType": "IDENTIFICATION",
               "issueDate": null,
@@ -197,6 +197,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://docs.getsmileapi.com/reference/webhooks",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "Personal values replaced with placeholders: the identity's names, photoUrl, socialUrl, email and phone, the street lines of the address and the document's docId. Every other value is as printed in Smile's TASK_FINISHED example."
   }
 }

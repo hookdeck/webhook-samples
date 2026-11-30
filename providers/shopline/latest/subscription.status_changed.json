@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "subscription/status_changed"
+  },
+  "body": {
+    "before_status": "active",
+    "create_time": 1689504361000,
+    "end_time": 1692179184000,
+    "merchant_id": 2011061373,
+    "start_time": 1689504361000,
+    "status": "active",
+    "store_id": 1666942294702,
+    "sub_type": "preorder",
+    "subscription_id": "SUB6025977562148654208"
+  },
+  "topic": "subscription/status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/store/subscribe/store-plan-status-changed",
+    "retrieved": "2026-11-30"
+  }
+}

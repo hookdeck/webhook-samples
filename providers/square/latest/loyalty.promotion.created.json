@@ -12,14 +12,6 @@
       "id": "ba2f8ab6-e131-46d9-9882-17714404eb49",
       "object": {
         "loyalty_promotion": {
-          "id": "loypromo_ba2f8ab6-e131-46d9-9882-17714404eb49",
-          "name": "Happy Hour",
-          "incentive": {
-            "type": "POINTS_ADDITION",
-            "points_addition_data": {
-              "points_addition": 5
-            }
-          },
           "available_time": {
             "start_date": "2022-06-06",
             "time_periods": [
@@ -32,17 +24,25 @@
               "BEGIN:VEVENT\nDTSTART:20220611T090000\nDURATION:PT8H\nRRULE:FREQ=WEEKLY;BYDAY=SA\nEND:VEVENT"
             ]
           },
-          "minimum_spend_amount_money": {
-            "currency": "USD",
-            "amount": 2000
+          "created_at": "2022-06-03T01:41:34Z",
+          "id": "loypromo_ba2f8ab6-e131-46d9-9882-17714404eb49",
+          "incentive": {
+            "points_addition_data": {
+              "points_addition": 5
+            },
+            "type": "POINTS_ADDITION"
           },
+          "loyalty_program_id": "5216e8b2-d43e-41e2-9ed8-eccf3e892aef",
+          "minimum_spend_amount_money": {
+            "amount": 2000,
+            "currency": "USD"
+          },
+          "name": "Happy Hour",
           "qualifying_category_ids": [
             "XTQPYLR3IIU9C44VRCB3XD12"
           ],
           "status": "SCHEDULED",
-          "created_at": "2022-06-03T01:41:34Z",
-          "updated_at": "2022-06-03T01:41:34Z",
-          "loyalty_program_id": "5216e8b2-d43e-41e2-9ed8-eccf3e892aef"
+          "updated_at": "2022-06-03T01:41:34Z"
         }
       }
     }
@@ -51,6 +51,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/loyalty.promotion.created",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

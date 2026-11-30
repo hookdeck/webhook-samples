@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "fulfillment_order/cancellation_request_rejected"
+  },
+  "body": {
+    "fulfillment_order": {
+      "id": "\"21057401932826316666967110_4005740193290131085320\"",
+      "request_status": "\"cancellation_rejected\"",
+      "status": "\"open\""
+    },
+    "message": "\"cancel order\""
+  },
+  "topic": "fulfillment_order/cancellation_request_rejected",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/order/fulfillment-order-cancellation-request-rejected",
+    "retrieved": "2026-11-30"
+  }
+}

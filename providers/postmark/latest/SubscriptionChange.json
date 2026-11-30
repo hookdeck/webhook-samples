@@ -5,23 +5,24 @@
   "body": {
     "RecordType": "SubscriptionChange",
     "MessageID": "883953f4-6105-42a2-a16a-77a8eac79483",
-    "ServerID": 123456,
+    "ServerID": 23,
     "MessageStream": "outbound",
-    "ChangedAt": "2020-02-01T10:53:34.416071Z",
-    "Recipient": "user7@example.com",
+    "ChangedAt": "2026-11-05T16:33:54.9070259Z",
+    "Recipient": "user1@example.com",
     "Origin": "Recipient",
     "SuppressSending": true,
     "SuppressionReason": "HardBounce",
-    "Tag": "my-tag",
+    "Tag": "welcome-email",
     "Metadata": {
-      "example": "value",
-      "example_2": "value"
+      "PropA": "some value",
+      "PropB": "some value"
     }
   },
   "topic": "SubscriptionChange",
   "source": {
     "type": "vendor-documentation",
     "url": "https://postmarkapp.com/developer/webhooks/subscription-change-webhook",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "Personal-looking email addresses in the vendor's example replaced with reserved placeholders; every other value as printed."
   }
 }

@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "cardDigitalization.request",
+    "webhook_id": "f4a5b6c7-d8e9-0123-f012-456789012345",
+    "object": "cardDigitalization",
+    "object_id": "11",
+    "object_payload": {
+      "deviceType": "PHONE",
+      "deviceName": "",
+      "tokenRequestor": "APPLE",
+      "tokenServiceProvider": "Visa",
+      "cardDigitizationExternalId": "21498",
+      "tokenizationDecision": "ACCEPTED",
+      "reasonDecision": "",
+      "cardId": 6127,
+      "correlationId": ""
+    },
+    "webhook_created_at": 17573296306123,
+    "object_payload_signature": "++++++++++++++++++++++++++++++++++++++++++++"
+  },
+  "topic": "cardDigitalization.request",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/cards/events.html",
+    "retrieved": "2026-11-30",
+    "note": "Comment lines in the docs' example removed."
+  }
+}

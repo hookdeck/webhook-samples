@@ -1,0 +1,79 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_d5LCcfL9SevUCurWyCdH2MyT",
+      "attributes": {
+        "name": "report/politically-exposed-person.matched",
+        "payload": {
+          "data": {
+            "type": "report/politically-exposed-person",
+            "id": "rep_9TGiBriSDNHBMgxHap49ySZS",
+            "attributes": {
+              "status": "ready",
+              "created-at": "2024-02-15T23:48:11.000Z",
+              "completed-at": "2024-02-15T23:48:17.000Z",
+              "redacted-at": null,
+              "report-template-version-name": "v1",
+              "has-match": true,
+              "is-continuous": false,
+              "is-recurring": true,
+              "tags": [],
+              "query": {
+                "name-first": "Joe",
+                "name-middle": "N",
+                "name-last": "Doe",
+                "term": "Joe N Doe",
+                "birthdate": "1991-10-07",
+                "country-code": "US"
+              },
+              "result": []
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_Bbsxcm6cZQazvVyTAgrPSxzu"
+                }
+              },
+              "account": {
+                "data": {
+                  "type": "account",
+                  "id": "act_7cMRvpsP2rYcmUpuG9CD5kd6"
+                }
+              },
+              "accounts": {
+                "data": [
+                  {
+                    "type": "account",
+                    "id": "act_7cMRvpsP2rYcmUpuG9CD5kd6"
+                  }
+                ]
+              },
+              "transaction": {
+                "data": null
+              },
+              "report-template": {
+                "data": {
+                  "type": "report-template/politically-exposed-person",
+                  "id": "rptp_Ev65rkYjTEKRdEUUjapCxEc5"
+                }
+              }
+            }
+          }
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "report/politically-exposed-person.matched",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/report-events/webhook-report-politically-exposed-person-matched",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `report/politically-exposed-person.matched` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

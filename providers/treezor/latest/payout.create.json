@@ -1,0 +1,57 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "payout.create",
+    "object": "payout",
+    "object_id": "20440330",
+    "object_payload": {
+      "payouts": [
+        {
+          "payoutId": "123456789",
+          "payoutTag": "",
+          "payoutStatus": "VALIDATED",
+          "payoutTypeId": "2",
+          "payoutType": "Direct Debit",
+          "walletId": "123456",
+          "payoutDate": "2024-11-19",
+          "walletEventName": "WALLET NAME",
+          "walletAlias": "wallet-name-5bbb97ed9f75d",
+          "userLastname": "OAK",
+          "userFirstname": "ALEX",
+          "userId": "123456789",
+          "bankaccountId": "123654",
+          "beneficiaryId": "789654",
+          "uniqueMandateReference": "5MAXXX54W2FUU",
+          "bankaccountIBAN": "",
+          "label": "XXXX/ADD TO BALANCE",
+          "amount": "30.00",
+          "currency": "EUR",
+          "partnerFee": "",
+          "createdDate": "2024-11-19 08:00:38",
+          "modifiedDate": "",
+          "virtualIbanId": null,
+          "virtualIbanReference": null,
+          "codeStatus": "160005",
+          "informationStatus": "Validated",
+          "supportingFileLink": "",
+          "endToEndId": "12345678963",
+          "reasonCode": null,
+          "reasonDescription": null,
+          "metadata": null,
+          "totalRows": 1
+        }
+      ]
+    },
+    "webhook_created_at": 17320032389643,
+    "webhook_id": "9676e0cb-xxxx-eeee-rrrr-7c87e9780c16",
+    "object_payload_signature": "8Zf6k5tVfxGwZeUP7iagDdjsffffEwHO7kppSBagMS/M="
+  },
+  "topic": "payout.create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/transfers/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

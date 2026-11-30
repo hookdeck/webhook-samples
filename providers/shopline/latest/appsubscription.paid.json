@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "appsubscription/paid"
+  },
+  "body": {
+    "appkey": "56978e0b3f33365396d7786a62ed0a03727e3212",
+    "bizOrderNo": "PAY20240726123456",
+    "handle": "shopline",
+    "secondChannelId": "4567223323",
+    "status": 0,
+    "subId": "6578332207010012345",
+    "subTime": 1722000000000
+  },
+  "topic": "appsubscription/paid",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/application/app-plan-subscription-payment-finalized",
+    "retrieved": "2026-11-30"
+  }
+}

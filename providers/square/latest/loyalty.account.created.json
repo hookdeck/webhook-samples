@@ -12,18 +12,18 @@
       "id": "ba2f8ab6-e131-46d9-9882-17714404eb49",
       "object": {
         "loyalty_account": {
-          "id": "ba2f8ab6-e131-46d9-9882-17714404eb49",
-          "program_id": "5216e8b2-d43e-41e2-9ed8-eccf3e892aef",
           "balance": 0,
+          "created_at": "2020-05-13T01:41:34Z",
+          "customer_id": "QPTXM8PQNX3Q726ZYHPMNP46XC",
+          "enrolled_at": "2020-05-13T01:41:34Z",
+          "id": "ba2f8ab6-e131-46d9-9882-17714404eb49",
           "lifetime_points": 0,
           "mapping": {
             "created_at": "2020-05-13T01:41:34Z",
             "id": "664c22ba-9460-45a5-8917-381ae72dcfdc",
             "phone_number": "+14155551234"
           },
-          "customer_id": "QPTXM8PQNX3Q726ZYHPMNP46XC",
-          "enrolled_at": "2020-05-13T01:41:34Z",
-          "created_at": "2020-05-13T01:41:34Z",
+          "program_id": "5216e8b2-d43e-41e2-9ed8-eccf3e892aef",
           "updated_at": "2020-05-13T01:41:34Z"
         }
       }
@@ -33,6 +33,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/loyalty.account.created",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

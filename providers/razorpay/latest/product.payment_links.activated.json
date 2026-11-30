@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_JNuCwk8oQ59DKR",
+    "event": "product.payment_links.activated",
+    "contains": [
+      "merchant_product"
+    ],
+    "payload": {
+      "merchant_product": {
+        "entity": {
+          "id": "acc_prd_JNuIbL01ZYCXas",
+          "merchant_id": "acc_JNuCwk8oQ59DKR",
+          "activation_status": "activated"
+        },
+        "data": []
+      }
+    },
+    "created_at": 1650965998
+  },
+  "topic": "product.payment_links.activated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/partners/activated",
+    "retrieved": "2026-11-30"
+  }
+}

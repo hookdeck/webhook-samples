@@ -4,39 +4,73 @@
   },
   "body": {
     "data": {
-      "record_type": "event",
       "event_type": "message.finalized",
-      "id": "2c60c1c6-1234-4b6a-9f3f-abcdef012345",
-      "occurred_at": "2024-02-02T22:25:27.521Z",
+      "id": "4ee8c3a6-4995-4309-a3c6-38e3db9ea4be",
+      "occurred_at": "2024-01-15T21:32:14.148+00:00",
       "payload": {
-        "id": "40385f64-1234-4b0e-8c1f-0123456789ab",
-        "record_type": "message",
-        "direction": "outbound",
-        "from": {
-          "phone_number": "+13125550001",
-          "carrier": "Telnyx"
+        "completed_at": "2024-01-15T21:32:14.148+00:00",
+        "cost": {
+          "amount": "0.0051",
+          "currency": "USD"
         },
+        "cost_breakdown": {
+          "carrier_fee": {
+            "amount": "0.00305",
+            "currency": "USD"
+          },
+          "rate": {
+            "amount": "0.00205",
+            "currency": "USD"
+          }
+        },
+        "direction": "outbound",
+        "encoding": "GSM-7",
+        "errors": [],
+        "from": {
+          "carrier": "Telnyx",
+          "line_type": "Wireless",
+          "phone_number": "+13125550001",
+          "status": "webhook_delivered"
+        },
+        "id": "ac012cbf-5e09-46af-a69a-7c0e2d90993c",
+        "media": [],
+        "messaging_profile_id": "83d2343b-553f-4c5f-b8c8-fd27004f94bf",
+        "organization_id": "9d76d591-1b7d-405d-8c64-1320ee070245",
+        "parts": 1,
+        "received_at": "2024-01-15T21:32:13.552+00:00",
+        "record_type": "message",
+        "sent_at": "2024-01-15T21:32:13.596+00:00",
+        "tags": [
+          "tag-a",
+          "tag-b"
+        ],
+        "text": "Hello there!",
         "to": [
           {
+            "carrier": "T-MOBILE USA, INC.",
+            "line_type": "Wireless",
             "phone_number": "+13125550002",
-            "status": "delivered",
-            "carrier": "Verizon"
+            "status": "delivered"
           }
         ],
-        "text": "Hello from Telnyx",
         "type": "SMS",
-        "completed_at": "2024-02-02T22:25:28.000Z"
-      }
+        "valid_until": "2024-01-15T22:32:13.552+00:00",
+        "webhook_url": "https://example.com/webhooks",
+        "tcr_campaign_billable": true,
+        "tcr_campaign_id": "CNZO3VL",
+        "tcr_campaign_registered": "REGISTERED"
+      },
+      "record_type": "event"
     },
     "meta": {
       "attempt": 1,
-      "delivered_to": "https://example.com/webhooks/telnyx"
+      "delivered_to": "https://example.com/webhooks"
     }
   },
   "topic": "message.finalized",
   "source": {
     "type": "vendor-documentation",
     "url": "https://developers.telnyx.com/docs/messaging/messages/receiving-webhooks",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

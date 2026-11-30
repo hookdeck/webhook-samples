@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "10dlc.brand.update",
+      "id": "02d4f0e2-7a9d-4ebf-86b9-3df81e862d49",
+      "occurred_at": "2024-08-07T17:22:37.328+00:00",
+      "payload": {
+        "brandId": "97091164-e814-435c-9c1b-14ab2d18e987",
+        "brandName": "Some Brand LLC",
+        "description": "Brand BBRAND1 is added",
+        "eventType": "BRAND_ADD",
+        "status": "success",
+        "tcrBrandId": "BBRAND1",
+        "type": "TCR_BRAND_UPDATE"
+      },
+      "record_type": "event"
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/webhooks/telnyx"
+    }
+  },
+  "topic": "10dlc.brand.update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/messaging/10dlc/event-notifications",
+    "retrieved": "2026-11-30",
+    "note": "Replaced a request-bin or tunnel URL with placeholders; every other value is as Telnyx prints it."
+  }
+}

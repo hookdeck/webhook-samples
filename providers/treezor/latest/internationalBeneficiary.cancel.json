@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "internationalBeneficiary.cancel",
+    "object": "internationalBeneficiary",
+    "object_id": "bee14713-de42-40d3-8e39-acaf723f732c",
+    "webhook_id": "440f1a5c-5056-485e-b5e9-35ba2de65265",
+    "webhook_created_at": 17748734159984,
+    "object_payload_signature": "mj85nC8ISRH9z+CXkotlCnrSnGm4xXV0dMyJX3TFeRY=",
+    "object_payload": {
+      "internationalBeneficiaries": [
+        {
+          "id": "bee14713-de42-40d3-8e39-acaf723ff32c",
+          "userId": 104749148,
+          "name": "Alex Oak",
+          "nickName": "A Oak",
+          "type": "aba",
+          "status": "CANCELLED",
+          "currency": "USD",
+          "address": {
+            "buildingNumber": "1",
+            "streetName": "Liberty Island",
+            "city": "New York",
+            "state": "NY",
+            "postalCode": "10004",
+            "country": "US"
+          },
+          "details": {
+            "abartn": "255072935",
+            "accountNumber": "1130722552",
+            "accountType": "CHECKING",
+            "legalType": "PRIVATE"
+          },
+          "createdDate": "2026-03-30T12:19:30Z",
+          "modifiedDate": "2026-03-30T12:23:35Z"
+        }
+      ]
+    }
+  },
+  "topic": "internationalBeneficiary.cancel",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/transfers/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "call_inbound",
+    "event_timestamp": 1780012672105,
+    "call_inbound": {
+      "call_id": "call_12345",
+      "agent_id": "agent_12345",
+      "agent_version": 1,
+      "from_number": "+15555550100",
+      "to_number": "+15555550101",
+      "custom_sip_headers": {
+        "x-my-header": "my-value",
+        "user-to-user": "616263;encoding=hex"
+      }
+    }
+  },
+  "topic": "call_inbound",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.retellai.com/features/inbound-call-webhook",
+    "retrieved": "2026-11-30",
+    "note": "Retell's inbound call example. The caller and called numbers are replaced with reserved placeholders; other values are as printed. This request goes to the number's Inbound Webhook URL and Retell reads the JSON response."
+  }
+}

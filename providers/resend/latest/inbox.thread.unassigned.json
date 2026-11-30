@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "inbox.thread.unassigned",
+    "created_at": "2026-09-29T12:00:00.000Z",
+    "data": {
+      "previous_assignee_email": "ada@example.com",
+      "source": "dashboard",
+      "inbox_id": "b3e2b2b6-3f0e-4c8e-9ad3-2f43a1e2c7f1",
+      "thread_id": "7c1f0a2e-5d3b-4e8a-9f61-2b8d4c6e1a90",
+      "thread": {
+        "object": "inbox_thread",
+        "id": "7c1f0a2e-5d3b-4e8a-9f61-2b8d4c6e1a90",
+        "subject": "Question about my invoice",
+        "folder": "inbox",
+        "labels": [],
+        "read": false
+      }
+    }
+  },
+  "topic": "inbox.thread.unassigned",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://resend.com/docs/webhooks/inboxes/thread-unassigned",
+    "retrieved": "2026-11-30"
+  }
+}

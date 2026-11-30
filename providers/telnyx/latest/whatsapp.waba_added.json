@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "record_type": "event",
+      "id": "5d4f8c1a-6b2e-4f3a-9c7d-2e1b0a9f8e7d",
+      "event_type": "whatsapp.waba_added",
+      "occurred_at": "2026-10-01T10:02:11.000Z",
+      "payload": {
+        "record_type": "waba_account_added",
+        "waba_id": "123456789012345",
+        "phone_numbers": [
+          "+15551234567"
+        ],
+        "status": "SUCCESS",
+        "event_id": "019f4253-e09a-7622-bc6f-625378711d78"
+      }
+    }
+  },
+  "topic": "whatsapp.waba_added",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/data/webhook-events.json#whatsappWabaAdded",
+    "retrieved": "2026-11-30",
+    "note": "Request payload example for the whatsappWabaAdded webhook."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "token-event": "SETTLEMENT_ACCOUNT_LOW_BALANCE",
+    "token-signature": "84p7oxffpN6fui9FGCq8YWNYPAFqzJTEET_JtnddYRCnZl_Nt7J4QYBGAgJzVr_MK_DFi75CBOlzef0CWGEmBw"
+  },
+  "body": {
+    "id": "e8c1f7a2-5b3d-4c19-9f60-2a7d1c3b8e45",
+    "createdAtMs": "1762000000000",
+    "eventType": "SETTLEMENT_ACCOUNT_LOW_BALANCE",
+    "settlementAccountLowBalance": {
+      "memberId": "m:EXAMPLEMEMBERID:5zK",
+      "accountId": "pa:EXAMPLEACCOUNTID:2gFUX1",
+      "balance": "9.00",
+      "threshold": "10.0000",
+      "currency": "GBP",
+      "checkedAtMs": "1762000000000"
+    }
+  },
+  "topic": "SETTLEMENT_ACCOUNT_LOW_BALANCE",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.token.io/products/tpp/integration-considerations/webhooks",
+    "retrieved": "2026-11-30"
+  }
+}

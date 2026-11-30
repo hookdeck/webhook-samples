@@ -1,0 +1,82 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_7KqH4xVnR2bPmYwL9sTgD3cE",
+      "attributes": {
+        "name": "transaction.created",
+        "payload": {
+          "data": {
+            "type": "transaction",
+            "id": "txn_26wUfNNK6Ze7qkwyK6kuj7RkZgdP",
+            "attributes": {
+              "status": "created",
+              "reference-id": "order-490020245",
+              "fields": {
+                "name_first": {
+                  "type": "string",
+                  "value": "Daniel"
+                },
+                "name_middle": {
+                  "type": "string",
+                  "value": null
+                },
+                "name_last": {
+                  "type": "string",
+                  "value": "Webster"
+                },
+                "account_id": {
+                  "type": "string",
+                  "value": null
+                }
+              },
+              "tags": [],
+              "created-at": "2024-02-15T23:48:17.732Z",
+              "updated-at": "2024-02-15T23:48:17.732Z"
+            },
+            "relationships": {
+              "reviewer": {
+                "data": null
+              },
+              "transaction-label": {
+                "data": null
+              },
+              "transaction-type": {
+                "data": {
+                  "type": "transaction-type",
+                  "id": "txntp_N1687FCwgERcW3M88M5U4mAt"
+                }
+              },
+              "related-objects": {
+                "data": []
+              }
+            }
+          },
+          "included": [
+            {
+              "type": "transaction-type",
+              "id": "txntp_N1687FCwgERcW3M88M5U4mAt",
+              "attributes": {
+                "name": "Payment",
+                "created-at": "2023-06-29T23:54:35.293Z",
+                "updated-at": "2023-06-29T23:54:35.293Z",
+                "field-schemas": []
+              }
+            }
+          ]
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "transaction.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/transaction-events/webhook-transaction-created",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `transaction.created` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

@@ -15,7 +15,7 @@
         "original_media_url": "http://www.example.com/fax.pdf",
         "status": "media.processed",
         "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
-        "to": "+15555550100",
+        "to": "+15555550101",
         "user_id": "19a75cea-02c6-4b9a-84fa-c9bc8341feb8"
       },
       "record_type": "event"
@@ -28,7 +28,8 @@
   "topic": "fax.media.processed",
   "source": {
     "type": "vendor-documentation",
-    "url": "https://developers.telnyx.com/api-reference/callbacks/fax-media-processed",
-    "retrieved": "2026-07-29"
+    "url": "https://developers.telnyx.com/data/webhook-events.json#fax.media.processed",
+    "retrieved": "2026-11-30",
+    "note": "Request payload example for the fax.media.processed webhook. Replaced phone numbers with placeholders; every other value is as Telnyx prints it."
   }
 }

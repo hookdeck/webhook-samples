@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_QTzbto7NlAgZU4",
+    "event": "product.route.under_review",
+    "contains": [
+      "merchant_product"
+    ],
+    "payload": {
+      "merchant_product": {
+        "entity": {
+          "id": "acc_prd_QTzcNTia8qHzYG",
+          "merchant_id": "acc_QTzbto7NlAgZU4",
+          "activation_status": "under_review"
+        },
+        "data": []
+      }
+    },
+    "created_at": 1747047572
+  },
+  "topic": "product.route.under_review",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/route",
+    "retrieved": "2026-11-30"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "portout.status_changed",
+      "id": "3b19372e-38d4-4a9e-855f-a5a9ed5db4c2",
+      "occurred_at": "2022-04-11T14:46:27Z",
+      "payload": {
+        "carrier_name": "Onvoy",
+        "id": "477bf6c3-c6b9-478a-a035-33bd785d6ae7",
+        "phone_numbers": [
+          "{{phone_number}}"
+        ],
+        "spid": "073H",
+        "status": "pending",
+        "subscriber_name": null,
+        "user_id": "40d68ba2-0847-4df2-be9c-b0e0cb673e75"
+      },
+      "record_type": "event"
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/porting_webhooks"
+    }
+  },
+  "topic": "portout.status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/numbers/porting/port-out-notifications",
+    "retrieved": "2026-11-30"
+  }
+}

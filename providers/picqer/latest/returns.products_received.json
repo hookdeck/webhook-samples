@@ -14,15 +14,15 @@
       "idorder": 27491572,
       "idtemplate": 2,
       "returnid": "R2019-1179",
-      "name": "Elin van Waas",
+      "name": "Example Customer",
       "contactname": null,
-      "address": "Farahring 74y",
+      "address": "Example Street 1",
       "address2": null,
-      "zipcode": "3055AK",
+      "zipcode": "1234 AB",
       "city": "Netterden",
       "region": "Limburg",
       "country": "NL",
-      "full_address": "Elin van Waas\nFarahring 74y\n3055AK Netterden\nNederland",
+      "full_address": "Example Customer\nExample Street 1\n1234 AB Example City\nNederland",
       "telephone": null,
       "emailaddress": null,
       "language": "nl",
@@ -30,6 +30,7 @@
       "tracking_code": null,
       "received_at": null,
       "completed_at": null,
+      "completed_by_iduser": null,
       "created_at": "2019-12-04 10:14:10",
       "updated_at": "2019-12-04 10:14:23",
       "idfulfilment_customer": null,
@@ -46,7 +47,7 @@
       "customer": {
         "idcustomer": 12840632,
         "customerid": "67",
-        "name": "Elin van Waas",
+        "name": "Example Customer",
         "contactname": null
       },
       "order": {
@@ -112,6 +113,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://picqer.com/en/api/webhook-examples",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "Picqer's example, with customer and contact names, street addresses, postcodes, email addresses, a user's name and tokened status page URLs replaced by obvious placeholders. Other values are as documented."
   }
 }

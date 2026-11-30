@@ -13,6 +13,7 @@
           "click_tracking": true,
           "customer_id": "1",
           "delv_method": "esmtp",
+          "enable_minimized_event_passthrough": true,
           "event_id": "92356927693813856",
           "friendly_from": "sender@example.com",
           "geo_ip": {
@@ -25,6 +26,7 @@
             "postal_code": "21046"
           },
           "injection_time": "2016-04-18T14:25:07.000Z",
+          "injection_time_ms": "1460989507000",
           "initial_pixel": true,
           "ip_address": "203.0.113.2",
           "ip_pool": "example-ip-pool",
@@ -56,6 +58,7 @@
           "template_id": "templ-1234",
           "template_version": "1",
           "timestamp": "1460989507",
+          "timestamp_ms": "1460989507000",
           "transactional": "1",
           "transmission_id": "65832150921904138",
           "type": "initial_open",
@@ -78,7 +81,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://api.sparkpost.com/api/v1/webhooks/events/samples?events=initial_open",
-    "retrieved": "2026-09-28",
-    "note": "one element of the samples endpoint's `results` list, wrapped in a one-element array: deliveries are batches and carry no `results` key"
+    "retrieved": "2026-11-30",
+    "note": "one element of the samples endpoint's `results` list, wrapped in a one-element array: deliveries are batches and carry no `results` key; `ip_address`, `sending_ip` replaced with the documentation address 203.0.113.2"
   }
 }

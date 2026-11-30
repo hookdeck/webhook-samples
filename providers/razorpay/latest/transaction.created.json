@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_1Aa00000000001",
+    "event": "transaction.created",
+    "contains": [
+      "transaction"
+    ],
+    "payload": {
+      "transaction": {
+        "entity": {
+          "id": "txn_1Aa00000000001",
+          "entity": "transaction",
+          "account_number": "00001234567890",
+          "amount": 218,
+          "currency": "INR",
+          "credit": 0,
+          "debit": 218,
+          "balance": 4242,
+          "source": {
+            "id": "pout_1Aa00000000001",
+            "entity": "payout",
+            "fund_account_id": "fa_1Aa00000000001",
+            "amount": 100,
+            "notes": [],
+            "fees": 118,
+            "tax": 18,
+            "status": "processing",
+            "utr": null,
+            "mode": "IMPS",
+            "created_at": 1565343608
+          },
+          "created_at": 1565343678
+        }
+      }
+    },
+    "created_at": 1565343678
+  },
+  "topic": "transaction.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/transactions",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: account_number."
+  }
+}

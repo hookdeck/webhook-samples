@@ -1,0 +1,73 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "type": "event",
+      "id": "evt_nLAAt8VKqnPGSGtyFU8m8t9C",
+      "attributes": {
+        "name": "report/crypto-address-watchlist.errored",
+        "payload": {
+          "data": {
+            "type": "report/crypto-address-watchlist",
+            "id": "rep_dy4qUZxiKvnWXa1Si8dnbY5s",
+            "attributes": {
+              "status": "errored",
+              "created-at": "2024-02-15T23:48:11.000Z",
+              "completed-at": null,
+              "redacted-at": null,
+              "report-template-version-name": "v1",
+              "has-match": false,
+              "is-continuous": false,
+              "is-recurring": true,
+              "tags": [],
+              "query": {
+                "crypto-address": "1Fz29BQp82pE3vXXcsZoMNQ3KSHfMzfMe3"
+              }
+            },
+            "relationships": {
+              "inquiry": {
+                "data": {
+                  "type": "inquiry",
+                  "id": "inq_sP5SkTCyQ8LAePz8H3o5srJR"
+                }
+              },
+              "account": {
+                "data": {
+                  "type": "account",
+                  "id": "act_pEhujUH1XHRgKTNEib44JnME"
+                }
+              },
+              "accounts": {
+                "data": [
+                  {
+                    "type": "account",
+                    "id": "act_pEhujUH1XHRgKTNEib44JnME"
+                  }
+                ]
+              },
+              "transaction": {
+                "data": null
+              },
+              "report-template": {
+                "data": {
+                  "type": "report-template/crypto-address-watchlist",
+                  "id": "rptp_Dw78jkLW1gacc3Uh9jjXY5HA"
+                }
+              }
+            }
+          }
+        },
+        "created-at": "2024-02-15T23:48:17.732Z"
+      }
+    }
+  },
+  "topic": "report/crypto-address-watchlist.errored",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.withpersona.com/api-reference/webhooks/report-events/webhook-report-crypto-address-watchlist-errored",
+    "retrieved": "2026-11-30",
+    "note": "The `Example Body` example of the `report/crypto-address-watchlist.errored` webhook in persona-id/persona-openapi 2026-09-29 (https://raw.githubusercontent.com/persona-id/persona-openapi/main/2026-09-29/openapi-bundled.json), also shown on the API reference page."
+  }
+}

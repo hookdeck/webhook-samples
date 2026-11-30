@@ -12,16 +12,14 @@
       "id": "ccof:uIbfJXhXETSP197M3GB",
       "object": {
         "card": {
-          "id": "ccof:uIbfJXhXETSP197M3GB",
           "billing_address": {
             "address_line_1": "500 Electric Ave",
             "address_line_2": "Suite 600",
-            "locality": "New York",
             "administrative_district_level_1": "NY",
-            "postal_code": "10003",
-            "country": "US"
+            "country": "US",
+            "locality": "New York",
+            "postal_code": "10003"
           },
-          "fingerprint": "ex-p-cs80EK9Flz7LsCMv-szbptQ_ssAGrhemzSTsPFgt9nzyE6t7okiLIQc-qw_quqKX4Q",
           "bin": "411111",
           "card_brand": "VISA",
           "card_type": "CREDIT",
@@ -30,11 +28,13 @@
           "enabled": true,
           "exp_month": 11,
           "exp_year": 2022,
+          "fingerprint": "ex-p-cs80EK9Flz7LsCMv-szbptQ_ssAGrhemzSTsPFgt9nzyE6t7okiLIQc-qw_quqKX4Q",
+          "hsa_fsa": false,
+          "id": "ccof:uIbfJXhXETSP197M3GB",
           "last_4": "1111",
           "merchant_id": "6SSW7HV8K2ST5",
           "prepaid_type": "NOT_PREPAID",
           "reference_id": "user-id-2",
-          "hsa_fsa": false,
           "version": 2
         }
       }
@@ -44,6 +44,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/card.automatically_updated",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

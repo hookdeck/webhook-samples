@@ -5,32 +5,33 @@
   "body": {
     "RecordType": "SpamComplaint",
     "MessageStream": "outbound",
-    "ID": 42,
+    "ID": 692560174,
     "Type": "SpamComplaint",
-    "TypeCode": 512,
+    "TypeCode": 100001,
     "Name": "Spam complaint",
-    "Tag": "Test",
-    "MessageID": "00000000-0000-0000-0000-000000000000",
+    "Tag": "welcome-email",
+    "MessageID": "883953f4-6105-42a2-a16a-77a8eac79483",
     "Metadata": {
-      "a_key": "a_value",
-      "b_key": "b_value"
+      "PropA": "some value",
+      "PropB": "some value"
     },
-    "ServerID": 1234,
-    "Description": "",
+    "ServerID": 23,
+    "Description": "The subscriber explicitly marked this message as spam.",
     "Details": "Test spam complaint details",
-    "Email": "john@example.com",
+    "Email": "user1@example.com",
     "From": "sender@example.com",
-    "BouncedAt": "2019-11-05T16:33:54.9070259Z",
+    "BouncedAt": "2026-11-05T16:33:54.9070259Z",
     "DumpAvailable": true,
     "Inactive": true,
     "CanActivate": false,
-    "Subject": "Test subject",
+    "Subject": "Saying Hello!",
     "Content": "<Abuse report dump>"
   },
   "topic": "SpamComplaint",
   "source": {
     "type": "vendor-documentation",
     "url": "https://postmarkapp.com/developer/webhooks/spam-complaint-webhook",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30",
+    "note": "Personal-looking email addresses in the vendor's example replaced with reserved placeholders; every other value as printed."
   }
 }

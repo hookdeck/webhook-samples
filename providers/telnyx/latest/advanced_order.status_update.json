@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "advanced_order.status_update",
+      "id": "83996511-474b-4cbe-afc3-14c9c0144404",
+      "occurred_at": "2025-09-23T20:18:04.789361Z",
+      "payload": {
+        "new_status": "pending",
+        "old_status": "created",
+        "order_id": "a6d6633e-824b-4042-a2b7-5ac0cccd799b"
+      },
+      "record_type": "event"
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/webhooks/telnyx"
+    }
+  },
+  "topic": "advanced_order.status_update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/numbers/phone-numbers/advanced-orders",
+    "retrieved": "2026-11-30",
+    "note": "Replaced a request-bin or tunnel URL with placeholders; every other value is as Telnyx prints it."
+  }
+}

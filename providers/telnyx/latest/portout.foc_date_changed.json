@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_type": "portout.foc_date_changed",
+      "id": "0a9af296-a217-498c-a1ac-651a9fb0b2f5",
+      "occurred_at": "2022-12-16T19:06:34Z",
+      "payload": {
+        "foc_date": "2022-12-20T00:00:00Z",
+        "id": "330f47af-4296-417a-84f6-05cec6ea5a8d",
+        "user_id": "40d68ba2-0847-4df2-be9c-b0e0cb673e75"
+      },
+      "record_type": "event"
+    },
+    "meta": {
+      "attempt": 1,
+      "delivered_to": "https://example.com/webhooks/telnyx"
+    }
+  },
+  "topic": "portout.foc_date_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/docs/numbers/porting/port-out-notifications",
+    "retrieved": "2026-11-30",
+    "note": "Replaced a request-bin or tunnel URL with placeholders; every other value is as Telnyx prints it."
+  }
+}

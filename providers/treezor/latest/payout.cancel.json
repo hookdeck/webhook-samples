@@ -1,0 +1,56 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "payout.cancel",
+    "object": "payout",
+    "object_id": "99975645",
+    "object_payload": {
+      "payouts": [
+        {
+          "payoutId": "123456",
+          "payoutTag": "",
+          "payoutStatus": "CANCELED",
+          "payoutTypeId": "1",
+          "payoutType": "Credit Transfer",
+          "walletId": "987654",
+          "bankaccountId": "0",
+          "beneficiaryId": "456789",
+          "endToEndId": null,
+          "uniqueMandateReference": null,
+          "label": "",
+          "payoutDate": "0000-00-00",
+          "amount": "1000.00",
+          "currency": "EUR",
+          "partnerFee": "0",
+          "createdDate": "2024-11-01 23:54:30",
+          "modifiedDate": "2024-11-01 23:58:03",
+          "walletEventName": "Wallet",
+          "walletAlias": "wallet-66cd835xxe4be",
+          "userLastname": "",
+          "userFirstname": "",
+          "userId": "87652436",
+          "bankaccountIBAN": null,
+          "virtualIbanId": null,
+          "virtualIbanReference": null,
+          "codeStatus": "160006",
+          "informationStatus": "Annulé par le User",
+          "supportingFileLink": "",
+          "reasonCode": "",
+          "reasonDescription": "",
+          "totalRows": 1
+        }
+      ]
+    },
+    "webhook_created_at": 17305018831485,
+    "webhook_id": "859077ee-xxxx-xxxx-xxxx-66de5bf7c8ba",
+    "object_payload_signature": "fmxqIvroNav1gly0SWomkKxxxDRWQ8y+WVke30EOzA="
+  },
+  "topic": "payout.cancel",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/transfers/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "webhook": "transaction.create",
+    "webhook_id": "aace45a4-xxxx-xxxx-xxxx-6c00c3213e2d",
+    "object": "transaction",
+    "object_id": "858804036",
+    "object_payload": {
+      "transactions": [
+        {
+          "transactionId": "12345",
+          "walletDebitId": "654321",
+          "walletCreditId": "9",
+          "transactionType": "Payout",
+          "foreignId": "098765",
+          "name": "name",
+          "description": "Virement 19673327",
+          "valueDate": "2024-11-01",
+          "executionDate": "2024-11-01",
+          "amount": "10.69",
+          "walletDebitBalance": "0.00",
+          "walletCreditBalance": "0.00",
+          "currency": "EUR",
+          "createdDate": "2024-11-01 12:29:31"
+        }
+      ]
+    },
+    "webhook_created_at": 17305817710000,
+    "object_payload_signature": "IV15tQ5GG6FyMRF5tgNbt0Lsssss0eV+1YCu+u3TZv08="
+  },
+  "topic": "transaction.create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.treezor.com/guide/wallets/events.html",
+    "retrieved": "2026-11-30"
+  }
+}

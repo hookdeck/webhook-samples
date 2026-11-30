@@ -1,0 +1,144 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_uuid": "-4233426745281461957",
+      "created_at": "2026-10-07T19:17:36.304Z",
+      "filter": {
+        "user_id": "1111111111111111111"
+      },
+      "event_type": "follow.unfollow",
+      "tag": "unfollows",
+      "payload": {
+        "source": {
+          "data": {
+            "affiliation": {
+              "badge_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg",
+              "url": "https://x.com/X",
+              "description": "X"
+            },
+            "url": "https://t.co/xxxxxxxx",
+            "description": "Building with the X AnotherUser @XDevelopers",
+            "verified": true,
+            "entities": {
+              "url": {
+                "urls": [
+                  {
+                    "start": 0,
+                    "start_str": "0",
+                    "end": 23,
+                    "end_str": "23",
+                    "url": "https://t.co/xxxxxxxx",
+                    "expanded_url": "https://example.com",
+                    "display_url": "https://example.com"
+                  }
+                ]
+              },
+              "description": {
+                "mentions": [
+                  {
+                    "start": 49,
+                    "start_str": "49",
+                    "end": 51,
+                    "end_str": "51",
+                    "username": "X"
+                  },
+                  {
+                    "start": 52,
+                    "start_str": "52",
+                    "end": 64,
+                    "end_str": "64",
+                    "username": "XDevelopers"
+                  }
+                ]
+              }
+            },
+            "profile_banner_url": "https://pbs.twimg.com/profile_banners/1111111111111111111/1600000000",
+            "is_identity_verified": true,
+            "username": "ExampleUser",
+            "id": "1111111111111111111",
+            "name": "Example User",
+            "profile_image_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg",
+            "created_at": "2023-10-23T13:44:53.000Z",
+            "public_metrics": {
+              "followers_count": 5502,
+              "followers_count_str": "5502",
+              "following_count": 651,
+              "following_count_str": "651",
+              "tweet_count": 790,
+              "tweet_count_str": "790",
+              "listed_count": 47,
+              "listed_count_str": "47",
+              "like_count": 8010,
+              "like_count_str": "8010",
+              "media_count": 79,
+              "media_count_str": "79"
+            },
+            "verified_type": "blue",
+            "location": "San Francisco, CA",
+            "protected": false
+          }
+        },
+        "target": {
+          "data": {
+            "affiliation": {
+              "badge_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg",
+              "url": "https://x.com/X",
+              "description": "X"
+            },
+            "url": "https://t.co/YrfsitXdac",
+            "description": "Updates about X AnotherUser changes and service issues.",
+            "verified": true,
+            "entities": {
+              "url": {
+                "urls": [
+                  {
+                    "start": 0,
+                    "start_str": "0",
+                    "end": 23,
+                    "end_str": "23",
+                    "url": "https://t.co/YrfsitXdac",
+                    "expanded_url": "https://developer.x.com",
+                    "display_url": "developer.x.com"
+                  }
+                ]
+              }
+            },
+            "profile_banner_url": "https://pbs.twimg.com/profile_banners/1111111111111111111/1600000000",
+            "is_identity_verified": false,
+            "username": "AnotherUser",
+            "id": "4444444444444444444",
+            "name": "AnotherUser",
+            "profile_image_url": "https://pbs.twimg.com/profile_images/0000000000000000001/example_normal.jpg",
+            "created_at": "2007-05-23T06:01:13.000Z",
+            "public_metrics": {
+              "followers_count": 4934563,
+              "followers_count_str": "4934563",
+              "following_count": 12,
+              "following_count_str": "12",
+              "tweet_count": 3755,
+              "tweet_count_str": "3755",
+              "listed_count": 11603,
+              "listed_count_str": "11603",
+              "like_count": 7,
+              "like_count_str": "7",
+              "media_count": 9,
+              "media_count_str": "9"
+            },
+            "verified_type": "business",
+            "protected": false
+          }
+        }
+      }
+    }
+  },
+  "topic": "follow.unfollow",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.x.com/x-api/activity/event-payloads",
+    "retrieved": "2026-11-30",
+    "note": "From X's Event payloads page, exported as printed."
+  }
+}

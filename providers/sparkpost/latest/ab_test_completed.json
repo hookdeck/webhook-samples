@@ -8,6 +8,7 @@
         "ab_test_event": {
           "event_id": "0e5cf1fc-cb36-4c39-b695-3651b6ea6563",
           "timestamp": "1460989507",
+          "timestamp_ms": "1460989507000",
           "type": "ab_test_completed",
           "customer_id": "1",
           "subaccount_id": "101",
@@ -41,7 +42,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://api.sparkpost.com/api/v1/webhooks/events/samples?events=ab_test_completed",
-    "retrieved": "2026-09-28",
+    "retrieved": "2026-11-30",
     "note": "one element of the samples endpoint's `results` list, wrapped in a one-element array: deliveries are batches and carry no `results` key"
   }
 }

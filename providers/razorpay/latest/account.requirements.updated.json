@@ -1,0 +1,124 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "evt_Ld6Zx3Cv8NpQ1r",
+    "entity": "event",
+    "event": "account.requirements.updated",
+    "mode": "live",
+    "account_id": "acc_TcdGEzmfKQzEl1",
+    "product": "payment_gateway",
+    "payload": {
+      "account": {
+        "id": "acc_TcdGEzmfKQzEl1",
+        "bank_accounts": {
+          "settlements_primary": {
+            "type": "settlements_primary",
+            "account_number": "000012345678",
+            "routing_code": "ICIC0000009",
+            "routing_code_type": "IFSC",
+            "supporting_document": null,
+            "verification": {
+              "status": "verified",
+              "error_code": null,
+              "error_description": null,
+              "verified_at": 1792435025,
+              "metadata": {},
+              "created_at": 1792435011
+            }
+          }
+        },
+        "products": {
+          "payment_gateway": {
+            "type": "payment_gateway",
+            "status": "in_progress",
+            "status_reason": null,
+            "created_at": 1792433135,
+            "updated_at": 1792435025,
+            "requirements": [
+              {
+                "id": "req_7zAE2YmS5MDUhG",
+                "requirement_code": "business_category",
+                "requirement_level": "mandatory",
+                "requirement_type": "input",
+                "description": "Select your business category, and send its subcategory with it.",
+                "field_path": "business_profile.business_category.category",
+                "value_type": "enum",
+                "options": [
+                  {
+                    "label": "Ecommerce",
+                    "value": "ecommerce"
+                  },
+                  {
+                    "label": "Food and beverage",
+                    "value": "food"
+                  }
+                ],
+                "status": "created"
+              },
+              {
+                "id": "req_0HAQYzBrDRNnEM",
+                "requirement_code": "accept_terms_of_service",
+                "requirement_level": "mandatory",
+                "requirement_type": "composite",
+                "description": "Show the sub-merchant Razorpay's terms of service and record their acceptance.",
+                "fulfillment_criteria": "all_of",
+                "sub_requirements": [
+                  {
+                    "id": "req_CTW6xxsQmygIDU",
+                    "requirement_code": "acceptance_ip",
+                    "requirement_level": "mandatory",
+                    "requirement_type": "input",
+                    "description": "The IP address the terms were accepted from.",
+                    "field_path": "products.payment_gateway.terms_of_service_acceptance.ip",
+                    "value_type": "text",
+                    "status": "created"
+                  },
+                  {
+                    "id": "req_gXg6igx2STKrZA",
+                    "requirement_code": "acceptance_device_fingerprint_id",
+                    "requirement_level": "mandatory",
+                    "requirement_type": "input",
+                    "description": "The device fingerprint of the device the terms were accepted on.",
+                    "field_path": "products.payment_gateway.terms_of_service_acceptance.device_fingerprint_id",
+                    "value_type": "text",
+                    "status": "created"
+                  }
+                ],
+                "status": "created"
+              }
+            ],
+            "terms_of_service_acceptance": null,
+            "payment_channels": {
+              "website": {
+                "primary": "https://www.example.com",
+                "additional": [],
+                "verification": {
+                  "status": "verified",
+                  "error_code": null,
+                  "error_description": null,
+                  "verified_at": 1792433250,
+                  "metadata": {},
+                  "created_at": 1792433220
+                }
+              },
+              "app_android": null,
+              "app_ios": null
+            },
+            "clarification_responses": {}
+          }
+        },
+        "updated_at": 1792435025
+      }
+    },
+    "created_at": 1792435026
+  },
+  "topic": "account.requirements.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/partners/onboarding-apis",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: account_number."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_CJoeHMNpi0nC7k",
+    "event": "qr_code.created",
+    "contains": [
+      "qr_code"
+    ],
+    "payload": {
+      "qr_code": {
+        "entity": {
+          "id": "qr_HO2e0813YlchUn",
+          "entity": "qr_code",
+          "created_at": 1623914349,
+          "name": "Acme Groceries",
+          "usage": "multiple_use",
+          "type": "upi_qr",
+          "image_url": "https://rzp.io/i/XXXXXXX",
+          "payment_amount": null,
+          "status": "active",
+          "description": "Buy fresh groceries",
+          "fixed_amount": false,
+          "payments_amount_received": 0,
+          "payments_count_received": 0,
+          "notes": {
+            "Branch": "Example branch"
+          },
+          "customer_id": "cust_HKsR5se84c5LTO",
+          "close_by": "1625077799"
+        }
+      }
+    },
+    "created_at": 1623914349
+  },
+  "topic": "qr_code.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/qr-codes",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: Branch, image_url."
+  }
+}

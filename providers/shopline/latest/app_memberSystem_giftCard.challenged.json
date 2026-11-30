@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "app_memberSystem_giftCard/challenged"
+  },
+  "body": {
+    "buyer_id": "2404721679",
+    "current_balance": 1000,
+    "gift_card_code": "240acd",
+    "gift_card_expiry_date": 1721829526566,
+    "gift_card_original_value": 10000,
+    "scene_type": "SELF_PURCHASE",
+    "store_id": "1718263946864",
+    "update_type": "DECREASE",
+    "update_value": 1000,
+    "updated_at": 1721829526566
+  },
+  "topic": "app_memberSystem_giftCard/challenged",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/member-system/gift-card-update",
+    "retrieved": "2026-11-30"
+  }
+}

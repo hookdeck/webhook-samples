@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_JNuCwk8oQ59DKR",
+    "event": "product.payment_links.under_review",
+    "contains": [
+      "merchant_product"
+    ],
+    "payload": {
+      "merchant_product": {
+        "entity": {
+          "id": "acc_prd_JNuIbL01ZYCXas",
+          "merchant_id": "acc_JNuCwk8oQ59DKR",
+          "activation_status": "under_review"
+        },
+        "data": []
+      }
+    },
+    "created_at": 1650959936
+  },
+  "topic": "product.payment_links.under_review",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/partners/under-review",
+    "retrieved": "2026-11-30"
+  }
+}

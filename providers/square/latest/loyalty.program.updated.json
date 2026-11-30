@@ -12,15 +12,6 @@
       "id": "5216e8b2-d43e-41e2-9ed8-eccf3e892aef",
       "object": {
         "loyalty_program": {
-          "id": "5216e8b2-d43e-41e2-9ed8-eccf3e892aef",
-          "location_ids": [
-            "2Z3BMKQB939X0"
-          ],
-          "status": "ACTIVE",
-          "terminology": {
-            "one": "Point",
-            "other": "Points"
-          },
           "accrual_rules": [
             {
               "accrual_type": "SPEND",
@@ -34,29 +25,38 @@
               }
             }
           ],
+          "created_at": "2019-08-19T18:22:46Z",
+          "id": "5216e8b2-d43e-41e2-9ed8-eccf3e892aef",
+          "location_ids": [
+            "2Z3BMKQB939X0"
+          ],
           "reward_tiers": [
             {
+              "created_at": "2019-08-19T18:22:45Z",
               "id": "927cab58-09cd-410f-aa68-a44015d8bbbb",
               "name": "5% off entire sale",
               "points": 5,
-              "created_at": "2019-08-19T18:22:45Z",
               "pricing_rule_reference": {
-                "object_id": "ZKFKBH5IINTZLY3VA2OWIFX3",
-                "catalog_version": "1603960067138"
+                "catalog_version": "1603960067138",
+                "object_id": "ZKFKBH5IINTZLY3VA2OWIFX3"
               }
             },
             {
+              "created_at": "2020-05-13T01:38:40Z",
               "id": "aa5373ef-191d-4cb5-b122-8e8de41ab32f",
               "name": "20% off entire sale",
               "points": 15,
-              "created_at": "2020-05-13T01:38:40Z",
               "pricing_rule_reference": {
-                "object_id": "74C4JSHESNLTB2A7ITO5HO6F",
-                "catalog_version": "1605486402527"
+                "catalog_version": "1605486402527",
+                "object_id": "74C4JSHESNLTB2A7ITO5HO6F"
               }
             }
           ],
-          "created_at": "2019-08-19T18:22:46Z",
+          "status": "ACTIVE",
+          "terminology": {
+            "one": "Point",
+            "other": "Points"
+          },
           "updated_at": "2020-05-13T01:38:40Z"
         }
       }
@@ -66,6 +66,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/loyalty.program.updated",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }

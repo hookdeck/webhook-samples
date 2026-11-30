@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "record_type": "event",
+      "event_type": "conference.participant.speak.started",
+      "id": "0ccc7b54-4df3-4bca-a65a-3da1ecc777f0",
+      "payload": {
+        "call_control_id": "v3:MdI91X4lWFEs7IgbBEOT9M4AigoY08M0WWZFISt1Yw2axZ_IiE4pqg",
+        "connection_id": "7267xxxxxxxxxxxxxx",
+        "call_leg_id": "428c31b6-7af4-4bcb-b7f5-5013ef9657c1",
+        "call_session_id": "428c31b6-7af4-4bcb-b7f5-5013ef9657c1",
+        "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
+        "creator_call_session_id": "428c31b6-7af4-4bcb-b7f5-5013ef9657c1",
+        "conference_id": "428c31b6-abf3-3bc1-b7f4-5013ef9657c1",
+        "occurred_at": "2018-02-02T22:25:27.521Z"
+      }
+    }
+  },
+  "topic": "conference.participant.speak.started",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/data/webhook-events.json#conferenceParticipantSpeakStarted",
+    "retrieved": "2026-11-30",
+    "note": "Request payload example for the conferenceParticipantSpeakStarted webhook."
+  }
+}

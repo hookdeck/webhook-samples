@@ -1,0 +1,56 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_BFQ7uQEaa7j2z7",
+    "event": "virtual_account.closed",
+    "contains": [
+      "virtual_account"
+    ],
+    "payload": {
+      "virtual_account": {
+        "entity": {
+          "id": "va_DET8z3wBxfPB5L",
+          "name": "Acme Corp",
+          "entity": "virtual_account",
+          "status": "closed",
+          "description": "Receive payment instalment from Example Customer- Flat No 105",
+          "amount_expected": null,
+          "notes": [],
+          "amount_paid": 500,
+          "customer_id": "cust_BM8NbnFAk1BVDA",
+          "receivers": [
+            {
+              "id": "ba_DzYPeiYdd2RVSc",
+              "entity": "bank_account",
+              "ifsc": "RATN0VAAPIS",
+              "bank_name": "RBL Bank",
+              "name": "Acme Corp",
+              "account_number": "00001234567890"
+            },
+            {
+              "id": "vpa_DzYPeu6ntqxhcE",
+              "entity": "vpa",
+              "username": "rpy.payto00000468657501",
+              "handle": "icici",
+              "address": "rpy.payto00000468657501@icici"
+            }
+          ],
+          "close_by": 1580491859,
+          "closed_at": 1567677769,
+          "created_at": 1567675923
+        }
+      }
+    },
+    "created_at": 1567677769
+  },
+  "topic": "virtual_account.closed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/smart-collect",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: account_number, description."
+  }
+}

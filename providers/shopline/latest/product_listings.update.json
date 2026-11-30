@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "product_listings/update"
+  },
+  "body": {
+    "product_listing": {
+      "body_html": null,
+      "combined_listing": {
+        "combined_listing_children_ids": [
+          "16057850264845250791280282",
+          "16057850264845250333280282"
+        ],
+        "parent_product_id": "16050375155238626683133099"
+      },
+      "combined_listing_role": null,
+      "created_at": "2025-03-06T02:20:26+08:00",
+      "handle": "product",
+      "id": "16057850264845250791280282",
+      "images": null,
+      "options": null,
+      "product_behavior": "RISK, HIDDEN",
+      "product_category": "Electronics",
+      "product_type": null,
+      "published_at": "2025-03-06T02:20:26+08:00",
+      "published_scope": null,
+      "spu": "S00000001",
+      "standard_category_id": "3237",
+      "status": null,
+      "subtitle": "This is a subtitle",
+      "tags": "tag1, tag2",
+      "template_path": "templates/product.product_template_name.json",
+      "title": "This is a Product title",
+      "updated_at": "2025-03-06T02:20:26+08:00",
+      "variants": null,
+      "vendor": "SHOPLINE"
+    }
+  },
+  "topic": "product_listings/update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/sales-channels/sales-channels-product-update",
+    "retrieved": "2026-11-30"
+  }
+}

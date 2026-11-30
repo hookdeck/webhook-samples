@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "record_type": "event",
+      "id": "72f74d14-7506-4de7-bd13-62aacf140fa3",
+      "event_type": "whatsapp.account.update",
+      "occurred_at": "2026-09-02T10:20:00.000Z",
+      "payload": {
+        "record_type": "whatsapp_account",
+        "waba_id": "106540352242922",
+        "event": "ACCOUNT_OFFBOARDED"
+      }
+    }
+  },
+  "topic": "whatsapp.account.update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.telnyx.com/data/webhook-events.json#whatsappAccountUpdate",
+    "retrieved": "2026-11-30",
+    "note": "Request payload example for the whatsappAccountUpdate webhook."
+  }
+}

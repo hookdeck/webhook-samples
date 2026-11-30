@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "topic.deleted",
+    "created_at": "2026-02-12T10:00:00.000Z",
+    "data": {
+      "id": "b6d24b8e-af0b-4c3c-be0c-359bbd97381e",
+      "name": "Product Updates",
+      "description": "New features and improvements",
+      "default_subscription": "opt_in",
+      "deleted": true,
+      "created_at": "2026-02-12T10:00:00.000Z",
+      "updated_at": "2026-02-12T10:00:00.000Z"
+    }
+  },
+  "topic": "topic.deleted",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://resend.com/docs/webhooks/topics/deleted",
+    "retrieved": "2026-11-30"
+  }
+}

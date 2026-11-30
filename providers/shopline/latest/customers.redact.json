@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "customers/redact"
+  },
+  "body": {
+    "customer": {
+      "email": "user1@example.com",
+      "id": "200843728",
+      "phone": "+15555550103"
+    },
+    "orders_to_redact": [
+      "#72348"
+    ],
+    "shop_domain": "example.myshopline.com",
+    "shop_id": "160943274324",
+    "update_time": "2022-05-31T15:32:46+08:00"
+  },
+  "topic": "customers/redact",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/customers/delete-customer-data-gdpr-specification",
+    "retrieved": "2026-11-30",
+    "note": "Example body from the topic's reference page, with emails, phone numbers, store domains replaced by placeholders."
+  }
+}

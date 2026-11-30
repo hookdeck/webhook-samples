@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "abandoned_order_attribution/create"
+  },
+  "body": {
+    "abandonedOrderSeq": "21059478554517401789150705",
+    "actionType": "create ",
+    "firstInteractRefererUrl": "www.facebook.com",
+    "firstInteractSource": "Direct",
+    "firstInteractTime": "2023-05-23T20:53:25.199",
+    "firstInteractUrl": "www.facebook.com",
+    "isOffline": "false",
+    "key": "21059478554517401789150705",
+    "lastInteractRefererUrl": "www.facebook.com",
+    "lastInteractSource": "Direct",
+    "lastInteractTime": "2023-05-23T20:53:25.199",
+    "lastInteractUrl": "www.facebook.com",
+    "storeId": "1637826610248"
+  },
+  "topic": "abandoned_order_attribution/create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/data/abandoned-order-attribution",
+    "retrieved": "2026-11-30"
+  }
+}

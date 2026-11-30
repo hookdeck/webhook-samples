@@ -4,21 +4,28 @@
   },
   "body": {
     "type": "email.received",
-    "created_at": "2024-02-22T23:41:12.126Z",
+    "created_at": "2026-02-22T23:41:12.126Z",
     "data": {
-      "email_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "from": "customer@example.com",
+      "email_id": "56761188-7520-42d8-8898-ff6fc54ce618",
+      "created_at": "2026-02-22T23:41:11.894Z",
+      "from": "user2@example.com",
       "to": [
-        "support@yourdomain.com"
+        "user3@example.com"
       ],
-      "cc": [],
       "bcc": [],
-      "subject": "Question about my order",
+      "cc": [],
+      "received_for": [
+        "forwarded@example.com"
+      ],
+      "message_id": "<111-222-333@email.example.com>",
+      "subject": "Sending this example",
       "attachments": [
         {
-          "id": "att_abc123",
-          "filename": "receipt.pdf",
-          "content_type": "application/pdf"
+          "id": "2a0c9ce0-3112-4728-976e-47ddcd16a318",
+          "filename": "avatar.png",
+          "content_type": "image/png",
+          "content_disposition": "inline",
+          "content_id": "img001"
         }
       ]
     }
@@ -26,7 +33,8 @@
   "topic": "email.received",
   "source": {
     "type": "vendor-documentation",
-    "url": "https://resend.com/docs/dashboard/webhooks/event-types",
-    "retrieved": "2026-07-29"
+    "url": "https://resend.com/docs/webhooks/emails/received",
+    "retrieved": "2026-11-30",
+    "note": "Example from Resend's docs page for this event. Email addresses replaced with placeholders; every other value is as printed."
   }
 }

@@ -1,0 +1,65 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_uuid": "1093427633808192000",
+      "created_at": "2026-10-07T19:17:36.304Z",
+      "filter": {
+        "user_id": "123456789"
+      },
+      "event_type": "subscriptions.subscribe",
+      "payload": {
+        "source": {
+          "data": {
+            "id": "123456789",
+            "username": "subscriber_user",
+            "name": "Subscriber User",
+            "created_at": "2024-08-31T23:23:51.000Z",
+            "description": "Example subscriber",
+            "profile_image_url": "https://pbs.twimg.com/profile_images/123456789/example_normal.jpg",
+            "protected": false,
+            "verified": false,
+            "public_metrics": {
+              "followers_count": 100,
+              "following_count": 50,
+              "tweet_count": 250,
+              "listed_count": 2,
+              "like_count": 500,
+              "media_count": 25
+            }
+          }
+        },
+        "target": {
+          "data": {
+            "id": "987654321",
+            "username": "creator_user",
+            "name": "Creator User",
+            "created_at": "2020-01-15T12:00:00.000Z",
+            "description": "Example creator",
+            "profile_image_url": "https://pbs.twimg.com/profile_images/987654321/example_normal.jpg",
+            "protected": false,
+            "verified": true,
+            "verified_type": "blue",
+            "public_metrics": {
+              "followers_count": 10000,
+              "following_count": 200,
+              "tweet_count": 5000,
+              "listed_count": 150,
+              "like_count": 3000,
+              "media_count": 400
+            }
+          }
+        }
+      }
+    }
+  },
+  "topic": "subscriptions.subscribe",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.x.com/x-api/activity/event-payloads",
+    "retrieved": "2026-11-30",
+    "note": "From X's Event payloads page, exported as printed."
+  }
+}

@@ -13,8 +13,8 @@
         "call_leg_id": "428c31b6-7af4-4bcb-b7f5-5013ef9657c1",
         "call_session_id": "428c31b6-7af4-4bcb-b7f5-5013ef9657c1",
         "client_state": "aGF2ZSBhIG5pY2UgZGF5ID1d",
-        "from": "+35555555010",
-        "to": "+35555555010",
+        "from": "+15555550100",
+        "to": "+15555550100",
         "result": "machine"
       }
     }
@@ -22,7 +22,8 @@
   "topic": "call.machine.premium.detection.ended",
   "source": {
     "type": "vendor-documentation",
-    "url": "https://developers.telnyx.com/api-reference/callbacks/call-machine-premium-detection-ended",
-    "retrieved": "2026-07-29"
+    "url": "https://developers.telnyx.com/data/webhook-events.json#callMachinePremiumDetectionEnded",
+    "retrieved": "2026-11-30",
+    "note": "Request payload example for the callMachinePremiumDetectionEnded webhook. Replaced phone numbers with placeholders; every other value is as Telnyx prints it."
   }
 }

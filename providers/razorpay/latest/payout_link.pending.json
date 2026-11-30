@@ -1,0 +1,54 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_BFQ7uQEaa7j2z7",
+    "event": "payout_link.pending",
+    "contains": [
+      "payout_link"
+    ],
+    "payload": {
+      "payout_link": {
+        "entity": {
+          "id": "poutlk_FKkrBbaVLrr72C",
+          "entity": "payout_link",
+          "contact_id": "cont_FKkZzShONqnji5",
+          "contact": {
+            "name": "Example Customer",
+            "email": "user1@example.com",
+            "contact": "9000000000"
+          },
+          "fund_account_id": null,
+          "purpose": "refund",
+          "status": "pending",
+          "amount": 1000,
+          "currency": "INR",
+          "description": "Payout link for Example Customer",
+          "attempt_count": 0,
+          "receipt": "Receipt No. 1",
+          "notes": {
+            "notes_key_1": "Tea, Earl Grey, Hot",
+            "notes_key_2": "Tea, Earl Grey\u2026 decaf."
+          },
+          "short_url": "https://rzp.io/i/XXXXXXX",
+          "send_sms": true,
+          "send_email": true,
+          "cancelled_at": null,
+          "created_at": 1596122515,
+          "expire_by": 1545384058,
+          "expired_at": null
+        }
+      }
+    },
+    "created_at": 1596122515
+  },
+  "topic": "payout_link.pending",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/payout-links",
+    "retrieved": "2026-11-30",
+    "note": "Personal data and identifiers replaced with placeholders in: contact, description, email, name, short_url."
+  }
+}

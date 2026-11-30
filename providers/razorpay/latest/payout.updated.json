@@ -1,0 +1,53 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_BfVUrG6tDiL7H0",
+    "event": "payout.updated",
+    "contains": [
+      "payout"
+    ],
+    "payload": {
+      "payout": {
+        "entity": {
+          "id": "pout_1Aa00000000001",
+          "entity": "payout",
+          "fund_account_id": "fa_1Aa00000000001",
+          "amount": 2000000,
+          "currency": "INR",
+          "notes": {
+            "note_key 1": "Tea. Earl Gray. Hot.",
+            "note_key 2": "Tea. Earl Gray. Decaf."
+          },
+          "fees": 1062,
+          "tax": 162,
+          "status": "processed",
+          "purpose": "refund",
+          "utr": "933815233814",
+          "mode": "IMPS",
+          "reference_id": null,
+          "narration": "Acme Fund Transfer",
+          "debit_account_number": "00001234567890",
+          "batch_id": null,
+          "status_details": {
+            "description": "Payout is processed and the money has been credited into the beneficiaries account",
+            "source": "beneficiary_bank",
+            "reason": "payout_processed"
+          },
+          "created_at": 1579863747,
+          "fee_type": ""
+        }
+      }
+    },
+    "created_at": 1579863747
+  },
+  "topic": "payout.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://razorpay.com/docs/webhooks/payouts",
+    "retrieved": "2026-11-30",
+    "note": "Syntax only: restored a missing comma / dropped a trailing comma. No value changed. Personal data and identifiers replaced with placeholders in: debit_account_number."
+  }
+}

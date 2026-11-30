@@ -1,0 +1,19 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-shopline-topic": "fulfillment_order/rejected"
+  },
+  "body": {
+    "fulfillment_order": {
+      "id": "\"83234231_8234234\"",
+      "request_status": "\"rejected\"",
+      "status": "\"open\""
+    }
+  },
+  "topic": "fulfillment_order/rejected",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.shopline.com/docs/webhook/order/fulfillment-refused-request",
+    "retrieved": "2026-11-30"
+  }
+}

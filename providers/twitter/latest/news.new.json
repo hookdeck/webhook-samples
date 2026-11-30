@@ -1,0 +1,63 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "event_uuid": "2080756868147019827",
+      "created_at": "2026-10-07T19:17:36.304Z",
+      "filter": {
+        "keyword": "OpenAI"
+      },
+      "event_type": "news.new",
+      "tag": "news-keyword",
+      "payload": {
+        "summary": "OpenAI rolled out a new feature in ChatGPT's web version that lets users create virtual pets by describing them, generating fun companions like a fluffy gray cat or a seal in a yellow bow tie. Creators can copy a shareable link from…",
+        "contexts": {
+          "entities": {
+            "events": [],
+            "organizations": [
+              "OpenAI"
+            ],
+            "people": [],
+            "places": [],
+            "products": []
+          },
+          "topics": [
+            "Technology"
+          ],
+          "finance": {
+            "tickers": []
+          },
+          "sports": {
+            "teams": []
+          }
+        },
+        "id": "2080756868147019827",
+        "updated_at": "2026-07-24T20:53:37.000Z",
+        "hook": "Imagine designing a green dinosaur with a bow tie, then sharing it with friends to adopt as their own ChatGPT companion.",
+        "category": "News",
+        "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+        "cluster_posts_results": [
+          {
+            "post_id": "2080756403493560652"
+          },
+          {
+            "post_id": "2080747505474736162"
+          },
+          {
+            "post_id": "2080750142437880021"
+          }
+        ],
+        "name": "ChatGPT Adds Custom Virtual Pets for Sharing"
+      }
+    }
+  },
+  "topic": "news.new",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.x.com/x-api/activity/event-payloads",
+    "retrieved": "2026-11-30",
+    "note": "From X's Event payloads page, exported as printed."
+  }
+}

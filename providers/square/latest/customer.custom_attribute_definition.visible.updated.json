@@ -16,24 +16,24 @@
         "key": "sq0idp-BushoY39o1X-GPxRRUWc0A:shirt-size",
         "name": "T-Shirt Size",
         "schema": {
-          "type": "array",
           "items": {
-            "names": [
-              "Small",
-              "Medium",
-              "Large",
-              "Extra Large",
-              "Extra Small"
-            ],
             "enum": [
               "9492bdda-ab4d-4eeb-8496-0986c8f78499",
               "6b96fba7-d8a5-ae72-48f4-8c3ee875633f",
               "4032c1a2-d749-4c75-9c30-be6472cd2e08",
               "89ca2c01-e4e3-43d6-b846-1495c4e8f97b",
               "4f985a76-08fc-44b1-9ec4-b1904685c3a5"
+            ],
+            "names": [
+              "Small",
+              "Medium",
+              "Large",
+              "Extra Large",
+              "Extra Small"
             ]
           },
           "maxItems": 1,
+          "type": "array",
           "uniqueItems": true
         },
         "updated_at": "2022-04-26T01:22:29Z",
@@ -46,6 +46,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.squareup.com/reference/square/webhooks/customer.custom_attribute_definition.visible.updated",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-11-30"
   }
 }
