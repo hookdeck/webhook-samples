@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "asset_mover_updated"
+  },
+  "body": {
+    "alerts": [
+      {
+        "period": "3600",
+        "threshold": "0.05"
+      },
+      {
+        "period": "43200",
+        "threshold": "0.10"
+      },
+      {
+        "period": "86400",
+        "threshold": "0.15"
+      }
+    ],
+    "asset": "EOS",
+    "price": {
+      "current": "0.58549364858817800000",
+      "delta_12h": "0.066770",
+      "delta_1h": "0.005193",
+      "delta_24h": "0.045297"
+    },
+    "timestamp": 1744637883976,
+    "updated": "2025-03-30 08:00:00"
+  },
+  "topic": "asset_mover_updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/asset-price-change-updates#payloads",
+    "retrieved": "2026-12-01",
+    "note": "The page's example ends with a trailing comma after the closing brace, which stops it parsing; the comma is removed. Every value is as printed."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "task.updated",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "operator": "user@example.com",
+      "operator_id": "z8yCxjabcdEFGHfp8uQ",
+      "task_id": "X4Hy02w3QUOdskKofgb9Jg",
+      "field_changes": [
+        {
+          "field_name": "title",
+          "old_value": "Test Plan",
+          "new_value": "New Test Plan",
+          "operation_type": "updated",
+          "changed_at": 1758184629
+        }
+      ],
+      "file_changes": [
+        {
+          "file_id": "file_456789",
+          "file_name": "project_requirements.pdf",
+          "file_type": "application/pdf",
+          "file_size": 2048576,
+          "file_download_link": "https://api.zoom.us/v2/files/file_456789/download?token=REDACTED",
+          "download_link_expire_time": 1703209856789,
+          "operation_type": "added",
+          "changed_at": 1703123456789
+        }
+      ]
+    }
+  },
+  "topic": "task.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/tasks/events/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: tokens"
+  }
+}

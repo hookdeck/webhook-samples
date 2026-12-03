@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "phone.route_group_status_changed",
+    "payload": {
+      "account_id": "TQTvjT52Tmi_wrhASNNOEw",
+      "object": {
+        "name": "route group alert",
+        "module": "routeGroup",
+        "rule": {
+          "type": 1,
+          "severity": "warning"
+        },
+        "target": {
+          "type": 1
+        },
+        "detected_time": "2021-08-20T00:52:20Z",
+        "sbc": "203.0.113.10:5060",
+        "route_groups": [
+          {
+            "id": "_rq8mGC9RlSEDbYQwhFs_A",
+            "name": "TG_10009239_12",
+            "region": "newSipSj-z1"
+          }
+        ]
+      }
+    },
+    "event_ts": 1629420755266
+  },
+  "topic": "phone.route_group_status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/phone/events/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: IP addresses"
+  }
+}

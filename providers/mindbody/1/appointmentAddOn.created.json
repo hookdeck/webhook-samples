@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "messageId": "MpPJtHF3732inxZ7n9BrxS",
+    "eventId": "appointmentAddOn.created",
+    "eventSchemaVersion": 1,
+    "eventInstanceOriginationDateTime": "2020-08-05T16:51:31Z",
+    "eventData": {
+      "siteId": 123,
+      "appointmentId": 30275,
+      "addOnAppointmentId": 30276,
+      "addOnName": "Hot stones add-on",
+      "clientId": "100000120",
+      "staffId": 12
+    }
+  },
+  "topic": "appointmentAddOn.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.mindbodyonline.com/WebhooksDocumentation",
+    "retrieved": "2026-12-02",
+    "note": "Mindbody's printed example is missing its final closing brace; it was added and every value is as printed."
+  }
+}

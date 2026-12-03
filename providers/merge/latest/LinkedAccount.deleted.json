@@ -6,7 +6,7 @@
     "hook": {
       "id": "e8affe31-8ae0-4b37-8c50-d86303094dc4",
       "event": "LinkedAccount.deleted",
-      "target": "https://webhook.site/105606a8-cfa3-4415-bae0-954e25137f00"
+      "target": "https://yoururl.com"
     },
     "linked_account": {
       "id": "4ac10f37-c656-4e9a-89a1-1b04f9e9a343",
@@ -21,7 +21,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://docs.merge.dev/merge-unified/reading-data/webhooks/merge-webhooks",
-    "retrieved": "2026-11-18",
-    "note": "Personal data replaced with placeholders (linked_account.end_user_email_address); every other value is as printed in Merge's example."
+    "retrieved": "2026-12-02",
+    "note": "Personal data replaced with placeholders (hook.target, linked_account.end_user_email_address); every other value is as printed in Merge's example."
   }
 }

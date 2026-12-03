@@ -1,0 +1,164 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "creditjournalentries": [
+      {
+        "token": "my_journal_entry_token1234",
+        "related_token": null,
+        "root_token": null,
+        "account_token": "my_credit_account_token1234",
+        "card_token": "my_credit_card_token1234",
+        "status": "PENDING",
+        "group": "PURCHASE",
+        "type": "authorization",
+        "id": "12345678",
+        "amount": 10,
+        "currency_code": "USD",
+        "memo": "Example Merchant",
+        "request_time": "2023-08-18T22:06:52.000Z",
+        "impact_time": "2023-08-18T22:07:21.422Z",
+        "created_time": "2023-08-18T22:07:21.422Z",
+        "dispute_token": null,
+        "detail_token": "my_detail_token1234",
+        "detail_object": {
+          "type": "authorization",
+          "state": "PENDING",
+          "identifier": "234",
+          "token": "my_detail_token1234",
+          "user_token": "my_user_token",
+          "acting_user_token": "my_user_token",
+          "card_token": "my_credit_card_token1234",
+          "gpa": {
+            "currency_code": "USD",
+            "ledger_balance": 510.87,
+            "available_balance": 0,
+            "credit_balance": 0,
+            "pending_credits": 0,
+            "impacted_amount": -10,
+            "balances": {
+              "USD": {
+                "currency_code": "USD",
+                "ledger_balance": 510.87,
+                "available_balance": 0,
+                "credit_balance": 0,
+                "pending_credits": 0,
+                "impacted_amount": -10
+              }
+            }
+          },
+          "gpa_order": {
+            "token": "my_gpa_order_token1234",
+            "amount": 10,
+            "created_time": "2023-08-18T22:06:53Z",
+            "last_modified_time": "2023-08-18T22:06:53Z",
+            "transaction_token": "my_transaction_token1234",
+            "state": "PENDING",
+            "response": {
+              "code": "0000",
+              "memo": "Approved or completed successfully"
+            },
+            "funding": {
+              "amount": 10,
+              "source": {
+                "type": "programgateway",
+                "token": "**********1ab2",
+                "active": true,
+                "name": "credit_backed_funding_source",
+                "is_default_account": false,
+                "created_time": "2023-10-14T17:26:35Z",
+                "last_modified_time": "2023-10-14T17:26:35Z"
+              },
+              "gateway_log": {
+                "order_number": "my_gateway_token12345",
+                "transaction_id": "my_transaction_id1234",
+                "message": "Approved or completed successfully",
+                "duration": 485,
+                "timed_out": false,
+                "response": {
+                  "code": "200",
+                  "data": {
+                    "jit_funding": {
+                      "token": "my_jit_funding_token1234",
+                      "method": "pgfs.authorization",
+                      "user_token": "my_user_token",
+                      "acting_user_token": "my_user_token",
+                      "amount": 10
+                    }
+                  }
+                }
+              }
+            },
+            "funding_source_token": "**********1ab2",
+            "jit_funding": {
+              "token": "my_transaction_id1234",
+              "method": "pgfs.authorization",
+              "user_token": "my_user_token",
+              "acting_user_token": "my_user_token",
+              "amount": 10
+            },
+            "user_token": "my_user_token",
+            "currency_code": "USD"
+          },
+          "duration": 837,
+          "created_time": "2023-08-18T22:06:52Z",
+          "user_transaction_time": "2023-08-18T22:06:52Z",
+          "settlement_date": "2023-08-18T00:00:00Z",
+          "request_amount": 10,
+          "amount": 10,
+          "currency_code": "USD",
+          "approval_code": "974406",
+          "response": {
+            "code": "0000",
+            "memo": "Approved or completed successfully"
+          },
+          "network": "DISCOVER",
+          "acquirer_fee_amount": 0,
+          "acquirer": {
+            "system_trace_audit_number": "376582"
+          },
+          "user": {
+            "metadata": {
+              "key1": "value1",
+              "key2": "value2",
+              "notification_email": "user@domain.com",
+              "notification_language": "spa"
+            }
+          },
+          "card": {
+            "last_four": "9949",
+            "metadata": {}
+          },
+          "issuer_received_time": "2023-08-18T22:06:52.771Z",
+          "issuer_payment_node": "f8205a67b12b90d695b15704a64c074b",
+          "network_reference_id": "484311571095",
+          "card_acceptor": {
+            "mid": "1234",
+            "mcc": "6411",
+            "name": "Example Merchant",
+            "street_address": "123 Example Street",
+            "city": "San Francisco",
+            "state": "CA",
+            "postal_code": "94115",
+            "country_code": "USA"
+          },
+          "pos": {
+            "pin_present": false,
+            "partial_approval_capable": true,
+            "purchase_amount_only": false,
+            "is_recurring": false,
+            "is_installment": false
+          }
+        }
+      }
+    ]
+  },
+  "topic": "credit.journalentry.authorization",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02",
+    "note": "Merchant, biller or funding source names and street addresses replaced with placeholders; every other value is as printed in Marqeta's example."
+  }
+}

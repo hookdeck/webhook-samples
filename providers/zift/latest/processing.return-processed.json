@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "notificationId": 281854,
+    "eventCode": "processing.return-processed",
+    "eventDate": 1691102716000,
+    "dataType": "transaction",
+    "data": {
+      "objectType": "return",
+      "accountId": 7128001,
+      "transactionId": 8609608054,
+      "originalTransactionId": 8609608044,
+      "originalTransactionCode": null,
+      "sequenceNumber": 1,
+      "amount": 1232,
+      "responseCode": "E6515",
+      "responseMessage": "Amount nan"
+    }
+  },
+  "topic": "processing.return-processed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://api.zift.io/#webhooks",
+    "retrieved": "2026-12-01"
+  }
+}

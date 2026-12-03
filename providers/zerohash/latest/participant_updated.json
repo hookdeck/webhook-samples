@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "participant_updated"
+  },
+  "body": {
+    "participant_code": "ABC123",
+    "edd_required": false,
+    "edd": true,
+    "tax_id": true,
+    "idv": "pass",
+    "liveness_check": "pass",
+    "timestamp": 1724767758798
+  },
+  "topic": "participant_updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/participant-onboarding-status-update#participant-has-provided-new-information",
+    "retrieved": "2026-12-01"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "Subscription purchase failed",
+    "event": "marketplace.app_purchase_failed_with_ach_for_create",
+    "event_ts": 1708583993831,
+    "payload": {
+      "accountId": "QD-l7gVkRrOEou56SKqFzg",
+      "appId": "KngJP4FjT2K-aqnGDzpj6wapp-currency-3",
+      "appName": "Multiple Currency App",
+      "orderId": "7QVvokzRTZOQsW2cYk-N3A",
+      "planName": "Pro",
+      "userId": "S_aQzsl9QFqsGV9cnYoAYA"
+    }
+  },
+  "topic": "marketplace.app_purchase_failed_with_ach_for_create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01"
+  }
+}

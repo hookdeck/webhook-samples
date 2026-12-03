@@ -10,18 +10,19 @@
         "call_id": "6998252731812285292",
         "channel_id": "768efc81-4d27-4d05-ac27-768579b090d4",
         "caller": {
-          "phone_number": "+15555550100",
+          "phone_number": "+12025550100",
           "connection_type": "voip"
         },
         "callee": {
           "extension_id": "52OdSKGSSS-EOyJwQncFvA",
           "extension_type": "callQueue",
           "extension_number": 1002,
-          "phone_number": "+15555550100",
+          "phone_number": "+12025550101",
           "user_id": "DnEopNmXQEGU2uvvzjgojw",
           "timezone": "America/Los_Angeles",
           "device_type": "MAC_Client(5.7.5.1123)",
           "device_id": "f7aLLSmqRpiWP0U3U6CaNA",
+          "hardware_device_id": "06__wmlGRIGUnj-gOGT73A",
           "connection_type": "voip"
         },
         "forwarded_by": {
@@ -33,7 +34,7 @@
           "name": "TestAR01",
           "extension_type": "autoReceptionist",
           "extension_number": "100154",
-          "phone_number": "+15555550100"
+          "phone_number": "+12025550102"
         },
         "ringing_start_time": "2021-08-19T21:15:29Z",
         "call_end_time": "2021-08-19T21:15:42Z"
@@ -45,6 +46,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developers.zoom.us/docs/api/phone/events/",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: phone numbers"
   }
 }

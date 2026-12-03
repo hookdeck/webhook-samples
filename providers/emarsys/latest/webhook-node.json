@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event_time": "2021-04-01T17:08:44Z",
+    "email_address": "example@example.com",
+    "event_data": {
+      "event_time": "2021-04-01T17:05:11Z",
+      "order_id": 4534322,
+      "Order_status": "shipped"
+    },
+    "scenario": "shipping_update"
+  },
+  "topic": "webhook-node",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://help.sap.com/docs/SAP_EMARSYS/f8e2fafeea804018a954a8857d9dfff3/fdef803874c11014bb3d84b02f215ff1.html",
+    "retrieved": "2026-12-02",
+    "note": "Example body from the Webhook Node page's prerequisites, every value as printed. The page leaves out the comma after the \"email_address\" line; it is restored here so the body parses. Keys other than event_data and event_time are the preset's own (a contact field and an additional-data field), and example@example.com is SAP's placeholder."
+  }
+}

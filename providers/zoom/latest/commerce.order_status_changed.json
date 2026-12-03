@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "commerce.order_status_changed",
+    "event_ts": 1626230691572,
+    "event_id": "fhewu234fhuf2394e78",
+    "payload": {
+      "account_id": "r8489rjfhdsbj7623_er7r",
+      "order": {
+        "order_reference_id": "O-23423423",
+        "status": "completed"
+      }
+    }
+  },
+  "topic": "commerce.order_status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/commerce/events/",
+    "retrieved": "2026-12-01"
+  }
+}

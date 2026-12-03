@@ -1,0 +1,43 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "App licenses unassigned to users",
+    "event": "marketplace.app_user_entitlements_removed",
+    "event_ts": 1626230691572,
+    "payload:": {
+      "account_id": "account1234",
+      "app_id": "app1234",
+      "app_name": "ZOOMAPP",
+      "billingFrequency": "MONTHLY",
+      "users": [
+        {
+          "email": "user1@example.com",
+          "plan_id": "PRO1234",
+          "plan_name": "pro",
+          "user_id": "user12345"
+        },
+        {
+          "email": "user2@example.com",
+          "plan_id": "PRO1234",
+          "plan_name": "pro",
+          "user_id": "user3456"
+        },
+        {
+          "email": "user3@example.com",
+          "plan_id": "PRO1234",
+          "plan_name": "pro",
+          "user_id": "user87656"
+        }
+      ]
+    }
+  },
+  "topic": "marketplace.app_user_entitlements_removed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses"
+  }
+}

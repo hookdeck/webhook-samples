@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "canvas.file_edited",
+    "event_ts": 1768208518514,
+    "payload": {
+      "operator_id": "MGYn043XRneGT-TrEWTRrQ",
+      "operator": "admin@example.com",
+      "account_id": "ce1MKr9tTwy46FHL9XZCVA",
+      "object": {
+        "file_id": "14y1KS-eRVGycyJQ3glqVQ",
+        "file_name": "2026 Roadmap",
+        "file_type": "doc"
+      }
+    }
+  },
+  "topic": "canvas.file_edited",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/canvas/events/",
+    "retrieved": "2026-12-01"
+  }
+}

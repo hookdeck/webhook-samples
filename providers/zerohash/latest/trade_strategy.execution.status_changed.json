@@ -1,0 +1,58 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "trade_strategy.execution.status_changed"
+  },
+  "body": {
+    "id": "97b215ed-6985-32c5-b856-77efc9614467",
+    "strategy_id": "9ba5e569-a966-42a9-a7ad-666b0a5300f3",
+    "operation_id": "663a258c-5e7c-456f-9759-73e02db8b5d9",
+    "trader_id": "bd92c25a-eaf8-3e95-ab7a-59f3e2275234",
+    "participant_code": "ABC123",
+    "account_label": "9ba5e569-a966-42a9-a7ad-666b0a5300f3",
+    "status": "settled",
+    "status_reason": "",
+    "instructions": [
+      {
+        "underlying_currency": "BTC",
+        "quoted_currency": "USD",
+        "side": "buy",
+        "amount": "5",
+        "amount_type": "notional",
+        "status": "executed",
+        "status_reason": "",
+        "price": "73471.612589025",
+        "quantity": "0.00006805",
+        "total_notional": "5",
+        "trade_ids": [
+          "19f7ae72-48ff-3d37-99e6-24840b83e9c6"
+        ],
+        "executed_at": "2026-05-29T18:56:46Z"
+      },
+      {
+        "underlying_currency": "ETH",
+        "quoted_currency": "USD",
+        "side": "buy",
+        "amount": "5",
+        "amount_type": "notional",
+        "status": "executed",
+        "status_reason": "",
+        "price": "2018.06059005",
+        "quantity": "0.0024776263035175",
+        "total_notional": "5",
+        "trade_ids": [
+          "3f6ef014-fd8f-3897-958e-b6b7eaba14f5"
+        ],
+        "executed_at": "2026-05-29T18:56:46Z"
+      }
+    ],
+    "created_at": "2026-05-29T18:56:43Z",
+    "updated_at": "2026-05-29T18:56:46Z"
+  },
+  "topic": "trade_strategy.execution.status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/trade-strategy-executions#execution-status-settled",
+    "retrieved": "2026-12-01"
+  }
+}

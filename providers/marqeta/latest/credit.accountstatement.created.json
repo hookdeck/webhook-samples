@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "creditaccountstatements": [
+      {
+        "token": "my_credit_account_statement_token",
+        "account_token": "my_credit_account_token",
+        "opening_balance": 496.45,
+        "closing_balance": 506.41,
+        "credit_limit": 500,
+        "available_credit": 0,
+        "past_due_amount": 10,
+        "purchases": 0,
+        "interest": 4.96,
+        "fees": 15,
+        "credits": 0,
+        "payments": 10,
+        "days_in_billing_cycle": 31,
+        "cycle_type": "REVOLVING",
+        "opening_date": "2023-03-01T05:00:00.000Z",
+        "closing_date": "2023-04-01T03:59:59.999Z",
+        "created_time": "2022-08-18T22:04:31.261Z"
+      }
+    ]
+  },
+  "topic": "credit.accountstatement.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

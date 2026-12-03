@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "30tv7byD3k1DLTU1xVVfeNnX3pa",
+    "vault": "vaults/489c81985ea0",
+    "type": "TRANSACTION_AML_SCREENING_RESULT_READY",
+    "details": {
+      "transactionAmlScreeningResultReady": {
+        "action": "ALLOW"
+      }
+    },
+    "resourceType": "TRANSACTION",
+    "resource": "vaults/489c81985ea0/transactions/fb9bb214db4a"
+  },
+  "topic": "TRANSACTION_AML_SCREENING_RESULT_READY",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.utila.io/reference/webhooks",
+    "retrieved": "2026-12-01"
+  }
+}

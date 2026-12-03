@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "bank_account_created",
+    "data": {
+      "id": "78bc2d65-bf9e-434f-8b78-2367f56878ad",
+      "employee_id": "92ab2d65-cd9e-123d-2b71-1234d56878cd",
+      "bsb": "123123",
+      "account_name": "mew123",
+      "account_number": "123123",
+      "primary_account": false
+    }
+  },
+  "topic": "bank_account_created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#bank-account-data",
+    "retrieved": "2026-12-02"
+  }
+}

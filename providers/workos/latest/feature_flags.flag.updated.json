@@ -1,0 +1,50 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "feature_flags.flag.updated",
+    "id": "event_01K43DTR8V2N6Q4M0K1J3H5G7F",
+    "data": {
+      "object": "feature_flag",
+      "id": "flag_01K43DMGCCK0STXE0EJT2AHQN0",
+      "environment_id": "environment_01K43DGP2ZQ8G5TQ3R5V7XB4E1",
+      "slug": "advanced-audit-logging",
+      "name": "Advanced Audit Logging",
+      "description": "Enables the advanced audit log export.",
+      "owner": {
+        "email": "user3@example.com",
+        "first_name": "Alex",
+        "last_name": "Doe"
+      },
+      "tags": [
+        "enterprise"
+      ],
+      "enabled": true,
+      "default_value": false,
+      "created_at": "2026-10-01T17:56:30.985Z",
+      "updated_at": "2026-10-01T18:04:11.402Z"
+    },
+    "context": {
+      "client_id": "client_07FA3DZGSL941Z4YPH6XGHTY3S",
+      "actor": {
+        "id": "user_01K1C557F5P0P36MJ1HE3GRXBN",
+        "name": "Alex Doe",
+        "source": "dashboard"
+      },
+      "previous_attributes": {
+        "data": {
+          "enabled": false
+        }
+      }
+    },
+    "created_at": "2026-10-01T18:04:11.455Z"
+  },
+  "topic": "feature_flags.flag.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://workos.com/docs/events",
+    "retrieved": "2026-12-01",
+    "note": "The \"Feature flag updated event\" example on WorkOS's Events page (workos.com/docs/events, Feature flag events), exported as printed. 4 value(s) replaced with obvious placeholders: person names and the emails built from them, and where present a domain verification token, an issuer URL or an unspecified IP address."
+  }
+}

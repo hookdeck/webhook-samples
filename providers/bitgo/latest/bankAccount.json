@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "accountNumber": "*****2345",
+    "bankAccountId": "01a18921-39c5-751c-b89a-78f8e45b67c4",
+    "bankAccountName": "JPMORGAN CHASE BANK, NA",
+    "bankAccountType": "wire",
+    "enterpriseId": "6aa1a5ab0fed64a847d3bb2b2220ace5",
+    "idHash": "d490b42edccf78c3",
+    "organizationId": "6aa1a5ab0fed64a847d3bb496c857a1d",
+    "type": "bankAccount",
+    "userId": "tradfy",
+    "verificationState": "approved"
+  },
+  "topic": "bankAccount",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.bitgo.com/docs/crypto-as-a-service-webhooks",
+    "retrieved": "2026-12-02",
+    "note": "From the Crypto-as-a-Service webhook payload schemas (organization and enterprise webhooks); wallet webhooks of the same type are not shown."
+  }
+}

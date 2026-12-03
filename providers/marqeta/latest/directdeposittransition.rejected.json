@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "directdeposittransitions": [
+      {
+        "channel": "SYSTEM",
+        "token": "ddt-2vWKC5m6Hz5kggQHCotf7U",
+        "reason": "Account Not Found",
+        "type": "CREDIT",
+        "direct_deposit_token": "2vWKC5m6Hz5kggQHCoLQt6",
+        "transaction_token": "0f919fa7-0000-8001-a435-3f9459600007",
+        "state": "REJECTED",
+        "created_time": "2024-10-22T11:14:40Z",
+        "direct_deposit_account_token": "",
+        "last_modified_time": "2024-10-22T11:14:40Z",
+        "amount": "10.00",
+        "settlement_date": "2024-10-22T12:00Z",
+        "reason_code": "R03",
+        "user_token": "",
+        "business_token": "",
+        "standard_entry_class_code": "PPD",
+        "company_name": "Marqeta Inc     ",
+        "company_discretionary_data": "                    ",
+        "company_identification": "3677859007",
+        "company_entry_description": "PAYROLL   ",
+        "individual_identification_number": "123451234512345",
+        "individual_name": "LPrZAQqaArOzSw",
+        "trace_number": "000000000000000",
+        "early_direct_deposit": "false",
+        "originator_status_code": "1",
+        "current_txn_index": "1",
+        "total_txns_count": "3",
+        "nacha_file_creation_time": "202410221648",
+        "nacha_file_id_modifier": "B",
+        "bank": "<bank partner>"
+      }
+    ]
+  },
+  "topic": "directdeposittransition.rejected",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

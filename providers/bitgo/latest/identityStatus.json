@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "bf12d8e0-1207-4b5a-bb3d-b296a9caf9ef",
+    "organizationId": "695d68b362ce13d38fa6a4fe2c7a6a82",
+    "enterpriseId": "698f4b72460eb817cb415f8e6ba6565e",
+    "userId": "698f4b6f460eb817cb415e26ac1bdb71",
+    "identityId": "803b761a-7dfa-438d-8f92-b4270c136bd1",
+    "type": "identityStatus",
+    "status": "approved",
+    "signaturesSubmitted": [
+      "csa",
+      "mpa"
+    ],
+    "signaturesRequired": []
+  },
+  "topic": "identityStatus",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.bitgo.com/docs/crypto-as-a-service-webhooks",
+    "retrieved": "2026-12-02",
+    "note": "From the Crypto-as-a-Service webhook payload schemas (organization and enterprise webhooks); wallet webhooks of the same type are not shown."
+  }
+}

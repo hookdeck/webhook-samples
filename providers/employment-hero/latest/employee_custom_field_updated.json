@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "employee_custom_field_updated",
+    "data": {
+      "id": "9e1898bf-0013-4682-b16e-0fc6a9c6a5bd",
+      "employee_id": "5f212c81-9ae3-4267-8845-b3f8bbed10ad",
+      "organisation_id": "c937993f-3573-40a7-a386-9f316b81b94a",
+      "value": [
+        {
+          "id": "773c0e77-811a-4e33-8865-e56814141547",
+          "value": "Vietnamese"
+        }
+      ],
+      "custom_field": {
+        "id": "922511dc-2af4-4513-83eb-960c2006aadc",
+        "name": "Nationality",
+        "type": "single_select",
+        "description": "This field is typically the legal nationality as stated in identification documents."
+      }
+    }
+  },
+  "topic": "employee_custom_field_updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#employee-custom-field-data",
+    "retrieved": "2026-12-02"
+  }
+}

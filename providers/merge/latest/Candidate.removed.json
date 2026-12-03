@@ -1,0 +1,69 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "hook": {
+      "id": "c6fa014e-bbd1-4aff-b68c-74202a2833f4",
+      "event": "Candidate.removed",
+      "target": "https://yoururl.com"
+    },
+    "linked_account": {
+      "id": "a3602c03-aba7-4d9d-a349-dbc338504092",
+      "integration": "Workday",
+      "integration_slug": "workday",
+      "category": "ats",
+      "end_user_origin_id": "",
+      "end_user_organization_name": "Test",
+      "end_user_email_address": "user1@example.com",
+      "status": "COMPLETE",
+      "webhook_listener_url": "https://api.merge.dev/api/integrations/webhook-listener/IDS",
+      "is_duplicate": null,
+      "account_type": "PRODUCTION"
+    },
+    "data": {
+      "id": "7f00a6cb-e85e-44b2-b804-15c8743ab19c",
+      "remote_id": "prospect_20230825184013_DVOVCDIZHASEY1CO",
+      "first_name": "Hello",
+      "last_name": "Merge",
+      "company": null,
+      "title": null,
+      "remote_created_at": "2023-08-25T00:00:00Z",
+      "remote_updated_at": null,
+      "last_interaction_at": null,
+      "is_private": null,
+      "can_email": null,
+      "locations": [
+        "1 Example Street"
+      ],
+      "phone_numbers": [],
+      "email_addresses": [
+        {
+          "value": "user1@example.com",
+          "email_address_type": null,
+          "modified_at": "2023-09-21T18:26:32.880870Z"
+        }
+      ],
+      "urls": [],
+      "tags": [],
+      "applications": [
+        "3556d531-213e-42aa-9e71-8458c4408d67"
+      ],
+      "attachments": [],
+      "remote_was_deleted": true,
+      "modified_at": "2023-09-22T20:20:06.709059Z",
+      "field_mappings": {
+        "organization_defined_targets": {},
+        "linked_account_defined_targets": {}
+      },
+      "remote_data": null
+    }
+  },
+  "topic": "Candidate.removed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.merge.dev/merge-unified/reading-data/webhooks/merge-webhooks",
+    "retrieved": "2026-12-02",
+    "note": "Personal data replaced with placeholders (data.email_addresses.0.value, data.locations.0, linked_account.end_user_email_address); every other value is as printed in Merge's example."
+  }
+}

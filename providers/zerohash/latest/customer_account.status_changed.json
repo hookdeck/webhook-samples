@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "customer_account.status_changed"
+  },
+  "body": {
+    "zrn": "zrn:zh:us:accounts:customer:c761fc96-5c44-40d4-8eb2-3fcd5d06754e",
+    "participant_code": "CUST01",
+    "prefunded": true,
+    "account_label": "U12345678",
+    "tier": "pro",
+    "account_group": "IBKR01",
+    "type": "jtic",
+    "tenants": [
+      "CUST02"
+    ],
+    "financial_advisors": [
+      "ADVSR1"
+    ],
+    "status": "open"
+  },
+  "topic": "customer_account.status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/customer-account-status-update#payloads",
+    "retrieved": "2026-12-01",
+    "note": "The `zrn` value closes with a curly quote on the page, which stops it parsing; it is replaced with a straight quote. Every value is as printed."
+  }
+}

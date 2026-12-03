@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "my_notes.transcript_generated",
+    "event_ts": 1747008000000,
+    "payload": {
+      "account_id": "LCzJ3qB4QHwB754Sab_2Vn",
+      "operator_id": "cb_ypuG9EPVCeweCTYPobA",
+      "object": {
+        "note_id": "unXTLuGN8my_-4A8A",
+        "note_link": "https://docs.zoom.us/doc/unXTLuGN8my_-4A8A",
+        "meeting_id": "TvC-TbvRRS-rYfehr2M1RA=="
+      }
+    }
+  },
+  "topic": "my_notes.transcript_generated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/my-notes/events/",
+    "retrieved": "2026-12-01"
+  }
+}

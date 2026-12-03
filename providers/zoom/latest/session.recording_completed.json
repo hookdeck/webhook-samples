@@ -1,0 +1,72 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "session.recording_completed",
+    "event_ts": 1626230691572,
+    "download_token": "REDACTED_DOWNLOAD_TOKEN",
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "object": {
+        "session_id": 1234567890,
+        "session_name": "My Personal Recording",
+        "session_key": "ABC36jaBI145",
+        "start_time": "2021-07-13T21:44:51Z",
+        "timezone": "America/Los_Angeles",
+        "recording_files": [
+          {
+            "id": "ed6c2f27-2ae7-42f4-b3d0-835b493e4fa8",
+            "recording_start": "2021-03-23T22:14:57Z",
+            "recording_end": "2021-03-23T23:15:41Z",
+            "recording_type": "audio_only",
+            "file_type": "M4A",
+            "file_size": 246560,
+            "file_extension": "M4A",
+            "download_url": "https://example.com/recording/download/Qg75t7xZBtEbAkjdlgbfdngBBBB",
+            "status": "completed"
+          }
+        ],
+        "participant_audio_files": [
+          {
+            "id": "ed6c2f27-2ae7-42f4-b3d0-835b493e4fa8",
+            "recording_start": "2021-03-23T22:14:57Z",
+            "recording_end": "2021-03-23T23:15:41Z",
+            "file_type": "M4A",
+            "file_name": "MyRecording",
+            "file_size": 246560,
+            "file_extension": "MP4",
+            "download_url": "https://example.com/recording/download/Qg75t7xZBtEbAkjdlgbfdngAAAA",
+            "status": "completed",
+            "recording_type": "audio_only",
+            "user_id": "16778240",
+            "user_key": "key1"
+          }
+        ],
+        "participant_video_files": [
+          {
+            "id": "0a564312-edf7-495e-b916-6873a7b32c50",
+            "status": "completed",
+            "recording_start": "2022-12-06T01:01:30Z",
+            "recording_end": "2022-12-06T01:10:32Z",
+            "file_type": "MP4",
+            "file_size": 1200500,
+            "download_url": "https://example.com/rec/download/cWfE3Ye3UUFgTxbBcii5t",
+            "recording_type": "individual_shared_screen",
+            "file_name": "Separated Share Video - user@example.com",
+            "file_extension": "MP4",
+            "user_id": "16778240",
+            "user_key": "key1"
+          }
+        ]
+      }
+    }
+  },
+  "topic": "session.recording_completed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/video-sdk/events/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: tokens"
+  }
+}

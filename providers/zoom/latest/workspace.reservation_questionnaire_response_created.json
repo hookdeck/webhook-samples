@@ -6,19 +6,19 @@
     "event": "workspace.reservation_questionnaire_response_created",
     "payload": {
       "account_id": "VQYZ9ytmTbaXK9Zr2LvIrg",
-      "operator": "user5@example.com",
+      "operator": "user1@example.com",
       "operator_id": "rZXNXVlVSTaSZDTJvLcBew",
       "object": {
         "start_time": "2024-02-14T03:50:00Z",
         "event_id": "dxpwbc2fi8tzz7d012rwx9u8c0",
-        "user_name": "Simash pokh",
+        "user_name": "Jane Doe",
         "desk_id": "SJjU1CcGSs2L7odn6PanQw",
         "workspace_name": "test change date - Desk1",
         "location_id": "wnFFoWRwTLeww81UuAeW4g",
         "questionnaire_response": [
           {
             "id": "Fl75C43YTmS_IpMzYLipJw",
-            "title": "Simash Reservation Questionnaire",
+            "title": "Jane Reservation Questionnaire",
             "list": [
               {
                 "question_id": "0ds1NFeDQ1WfWlgVK-7OMQ",
@@ -68,6 +68,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developers.zoom.us/docs/api/rooms/events/",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses, names"
   }
 }

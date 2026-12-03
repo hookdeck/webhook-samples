@@ -1,0 +1,70 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "transactions": [
+      {
+        "type": "cashload.transition.open.reverse",
+        "state": "COMPLETION",
+        "identifier": "3644",
+        "token": "019bb8fa-d170-7374-8605-96d15c099259",
+        "user_token": "cashloads_sbx_greendot",
+        "acting_user_token": "cashloads_sbx_greendot",
+        "card_token": "cashloads_sbx_greendot_card",
+        "card_product_token": "mq-test-card-product",
+        "preceding_related_transaction_token": "019bb8fa-627d-7cc0-b972-ffec965904a0",
+        "original_transaction_token": "019bb8fa-627d-7cc0-b972-ffec965904a0",
+        "gpa": {
+          "currency_code": "USD",
+          "ledger_balance": 14.85,
+          "available_balance": 14.85,
+          "credit_balance": 0.0,
+          "pending_credits": 355.5,
+          "impacted_amount": 0.0,
+          "balances": {
+            "USD": {
+              "currency_code": "USD",
+              "ledger_balance": 14.85,
+              "available_balance": 14.85,
+              "credit_balance": 0.0,
+              "pending_credits": 355.5,
+              "impacted_amount": 0.0
+            }
+          }
+        },
+        "created_time": "2026-01-13T20:10:04Z",
+        "user_transaction_time": "2026-01-13T20:10:04Z",
+        "amount": 15.0,
+        "currency_code": "USD",
+        "cashloads_direct": {},
+        "network": "GREENDOT",
+        "subnetwork": "GREENDOT",
+        "acquirer_fee_amount": 4.95,
+        "card": {
+          "last_four": "3910",
+          "metadata": {
+            "my_name_1": "my_value_1",
+            "my_name_2": "my_value_2"
+          }
+        },
+        "digital_wallet_token_transaction_service_provider_info": {},
+        "card_acceptor": {
+          "name": "Example Merchant",
+          "street_address": "123 Example Street",
+          "city": "Renton",
+          "state": "WA",
+          "postal_code": "98057",
+          "country_code": "US"
+        }
+      }
+    ]
+  },
+  "topic": "cashload.transition.open.reverse",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02",
+    "note": "Merchant, biller or funding source names and street addresses replaced with placeholders; every other value is as printed in Marqeta's example."
+  }
+}

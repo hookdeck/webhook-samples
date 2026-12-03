@@ -1,0 +1,32 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "employee_created",
+    "data": {
+      "id": "f5e41ec5-b85d-486a-9bd0-ef9b04284c6e",
+      "gender": "male",
+      "country": "AU",
+      "known_as": "New employee",
+      "job_title": "Tii",
+      "last_name": "Please",
+      "first_name": "Yes",
+      "middle_name": "Midle Name",
+      "avatar_url": "/avatar.svg",
+      "start_date": "2020-02-27",
+      "external_id": "123-123-123",
+      "nationality": "Australia",
+      "account_email": "user1@example.com",
+      "date_of_birth": "1980-2-2",
+      "personal_mobile_number": "+2222222222"
+    }
+  },
+  "topic": "employee_created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#employee-data",
+    "retrieved": "2026-12-02",
+    "note": "Employment Hero's example, with the employee's email address replaced by an example.com placeholder. Other values are as documented."
+  }
+}

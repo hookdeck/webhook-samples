@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "account.updated",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "operator": "admin@example.com",
+      "operator_id": "z8yCxjabcdEFGHfp8uQ",
+      "object": {
+        "id": "abcD3ojfdbjfg",
+        "account_name": "Jill Chill",
+        "account_alias": "JChill"
+      },
+      "old_object": {
+        "id": "abcD3ojfdbjfg",
+        "account_name": "Jill Chill",
+        "account_alias": "Jill_Chill"
+      }
+    }
+  },
+  "topic": "account.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/accounts/events/",
+    "retrieved": "2026-12-01"
+  }
+}

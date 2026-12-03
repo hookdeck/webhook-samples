@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "mail.history_event",
+    "event_ts": 1732336289348,
+    "payload": {
+      "account_id": "iZudq0ta9dafad",
+      "operator": "john.doe@example.com",
+      "object": {
+        "email": "john.doe@example.com",
+        "history_id": 347658
+      }
+    }
+  },
+  "topic": "mail.history_event",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/mail/events/",
+    "retrieved": "2026-12-01"
+  }
+}

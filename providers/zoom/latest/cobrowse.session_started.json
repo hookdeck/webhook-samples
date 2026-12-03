@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "cobrowse.session_started",
+    "event_ts": 1743483350000,
+    "payload": {
+      "account_id": "TEODL21kRmehjRceRnyYqw",
+      "object": {
+        "session_id": "4567UVWxYZABCdEfGhiJkl==",
+        "start_url": "https://sample.zoom.us",
+        "user_id": "YZ8uRj9zRf2yY5cshmzrTA",
+        "user_name": "exampleuser",
+        "role_type": "customer",
+        "start_time": "2025-04-01T12:22:26Z"
+      }
+    }
+  },
+  "topic": "cobrowse.session_started",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/cobrowse-sdk/events/",
+    "retrieved": "2026-12-01"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "custom_form_response_step_approved",
+    "data": {
+      "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "organisation_id": "c937993f-3573-40a7-a386-9f316b81b94a",
+      "occurred_at": "2026-05-07T11:00:00.000+00:00",
+      "approver_id": "6902b0f2-f53a-466d-a9a0-073028716a3a",
+      "decliner_id": null
+    }
+  },
+  "topic": "custom_form_response_step_approved",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#custom-form-response-data",
+    "retrieved": "2026-12-02"
+  }
+}

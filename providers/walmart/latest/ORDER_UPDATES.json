@@ -15,7 +15,7 @@
       },
       "order": {
         "orderType": "REGULAR",
-        "customerEmailId": "user@example.com",
+        "customerEmailId": "user1@example.com",
         "orderLines": {
           "orderLine": [
             {
@@ -111,7 +111,7 @@
           ]
         },
         "shipNode": {
-          "name": "Shoes.com - 10900015173 - MP",
+          "name": "Example Seller - Ship Node",
           "id": "10900015173",
           "type": "SellerFulfilled"
         },
@@ -121,10 +121,10 @@
           "postalAddress": {
             "country": "USA",
             "city": "San Jose",
-            "address1": "2476 Barlow Ave",
+            "address1": "123 Example Street",
             "addressType": "RESIDENTIAL",
             "postalCode": "95122",
-            "name": "RxTestNamerxTestName rxTestName",
+            "name": "Example Customer",
             "state": "CA"
           },
           "phone": "0000000000",
@@ -140,6 +140,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.walmart.com/us-marketplace/docs/order-management-event",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-12-01",
+    "note": "Replaced the customer email, the recipient's name and street address, and the ship node's seller name with placeholders. Every other value is as printed."
   }
 }

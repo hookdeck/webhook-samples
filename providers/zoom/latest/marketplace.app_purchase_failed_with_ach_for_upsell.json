@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "App purchase failed with ACH during upgrade for existing subscription",
+    "event": "marketplace.app_purchase_failed_with_ach_for_upsell",
+    "event_ts": 1701659922000,
+    "payload": {
+      "accountId": "QD-l7gVkRrOEou56SKqFzg",
+      "appId": "KngJP4FjT2K-aqnGDzpj6wapp-currency-3",
+      "appName": "Multiple Currency App",
+      "developerAccountId": "MLU9TcHFTL-6YyHeL0oxpQ",
+      "developerUserId": "cH_-istBT5-r3GRaJZtA-A",
+      "email": "user1@example.com",
+      "newBillingFrequency": "MONTHLY",
+      "newPlanName": "Pro",
+      "newQuantity": 10,
+      "oldBillingFrequency": "MONTHLY",
+      "oldPlanName": "Basic",
+      "oldQuantity": 10,
+      "orderId": "7QVvokzRTZOQsW2cYk-N3A",
+      "userId": "S_aQzsl9QFqsGV9cnYoAYA"
+    }
+  },
+  "topic": "marketplace.app_purchase_failed_with_ach_for_upsell",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses"
+  }
+}

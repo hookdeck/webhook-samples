@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "commerce.deal_registration_status_changed",
+    "event_ts": 1626230691572,
+    "event_id": "fhewu234fhuf2394e78",
+    "payload": {
+      "account_id": "r8489rjfhdsbj7623_er7r",
+      "deal_registration": {
+        "deal_reg_number": "DR-135621",
+        "create_reference_id": "DRR-23423423",
+        "status": "approved"
+      }
+    }
+  },
+  "topic": "commerce.deal_registration_status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/commerce/events/",
+    "retrieved": "2026-12-01"
+  }
+}

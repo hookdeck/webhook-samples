@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "employment_history_created",
+    "data": {
+      "id": "4f6c7312-67ab-4775-ab2e-a3761ff56385",
+      "title": "Software Developer",
+      "disabled": false,
+      "end_date": "2021-12-09T00:00:00.000+00:00",
+      "in_review": false,
+      "member_id": "e826e79d-20d4-4b04-add2-8fa3c16cb7d8",
+      "start_date": "2021-02-17T00:00:00.000+00:00",
+      "declined_at": null,
+      "employment_type": null,
+      "organisation_id": "bdfcb02b-fcc3-4f09-8636-c06c14345b86"
+    }
+  },
+  "topic": "employment_history_created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#employment-history-data",
+    "retrieved": "2026-12-02"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "contact_center.user_created",
+    "event_ts": 1627906944384,
+    "payload": {
+      "account_id": "D8cJuqWVQ623CI4Q8yQK0Q",
+      "object": {
+        "user_id": "IGTRVt3gQ2i-WjoUIjeZxw",
+        "display_name": "John Doe",
+        "user_email": "johndoe@example.com",
+        "role_id": "27302393-4784-11ec-a3cd-122e3e29bb87",
+        "role_name": "Admin",
+        "client_integration": "Salesforce",
+        "status_id": "2",
+        "status_name": "Not Ready",
+        "user_access": "active",
+        "country_iso_code": "US",
+        "channel_settings": {
+          "multi_channel_engagements": {
+            "enable": true,
+            "max_agent_load": 50,
+            "email_max_agent_load": 50
+          },
+          "concurrent_message_capacity": 4,
+          "concurrent_email_capacity": 20,
+          "messaging_occupied": true,
+          "email_occupied": true
+        },
+        "emergency_calling": true,
+        "user_intents": [
+          {
+            "intent_id": "OlK7lczzT_e7h6p1Q6wGdg",
+            "intent_group_id": "Ql3qxUWXSHes4PmcOmzyOg"
+          }
+        ],
+        "user_package": {
+          "package_name": "essentials"
+        },
+        "user_add_ons_plans": [
+          {
+            "add_ons_plan_name": "ai_expert_assist"
+          }
+        ],
+        "date_time_ms": "2023-03-01T00:00:00.987Z",
+        "division_id": "kV9aR7Jt2QmEXfBcUz4LpA",
+        "division_name": "EMEA Operations"
+      }
+    }
+  },
+  "topic": "contact_center.user_created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/contact-center/events/",
+    "retrieved": "2026-12-01"
+  }
+}

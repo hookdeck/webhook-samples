@@ -1,0 +1,53 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "trade.status_changed"
+  },
+  "body": {
+    "client_trade_id": "b3fbcf52-95f9-4624-9309-4f1306bdb176",
+    "contract_size": "1",
+    "market_identifier_code": "SCXM",
+    "origin": "liquidity",
+    "parties": [
+      {
+        "account_label": "general",
+        "amount": "10",
+        "asset": "USD",
+        "participant_code": "PART1",
+        "settling": true,
+        "side": "sell"
+      },
+      {
+        "account_label": "inventory",
+        "amount": "0.0057236",
+        "asset": "ETH",
+        "participant_code": "00SCXM",
+        "settling": true,
+        "side": "buy"
+      }
+    ],
+    "parties_anonymous": false,
+    "physical_delivery": true,
+    "platform_code": "00SCXM",
+    "product_type": "spot",
+    "quoted_currency": "USD",
+    "symbol": "ETH/USD",
+    "timestamp": 1745554838289,
+    "total_notional": "10.00",
+    "trade_id": "26d68f16-f9d2-4ab3-847e-bccf6f03a35e",
+    "trade_price": "1747.1521420085261025",
+    "trade_quantity": "0.0057236",
+    "trade_reporter": "00SCXM",
+    "trade_reporter_code": "00SCXM",
+    "trade_state": "terminated",
+    "trade_type": "regular",
+    "transaction_timestamp": 1745554838000,
+    "underlying": "ETH"
+  },
+  "topic": "trade.status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/trade-status#trade-status-update",
+    "retrieved": "2026-12-01"
+  }
+}

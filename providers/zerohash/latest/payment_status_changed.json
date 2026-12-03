@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "payment_status_changed"
+  },
+  "body": {
+    "participant_code": "ABC123",
+    "type": "credit",
+    "transaction_id": "e8641f4b-2098-4f86-95ba-711151cee6a5",
+    "account_label": "general",
+    "payment_status": "submitted",
+    "expected_settlement_date": "2024-10-06",
+    "timestamp": 1633456800000,
+    "trade_id": "426c739d-c40d-4d18-914b-a79e2a4ea29e",
+    "trade_status": "completed"
+  },
+  "topic": "payment_status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/payments-status-changes#payment-status-submitted",
+    "retrieved": "2026-12-01"
+  }
+}

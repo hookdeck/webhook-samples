@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "task.deleted",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "operator": "user@example.com",
+      "operator_id": "z8yCxjabcdEFGHfp8uQ",
+      "object": {
+        "task_id": "12321312323",
+        "title": "Complete project documentation",
+        "description": "Write comprehensive documentation for the new API endpoints",
+        "status": "To do",
+        "priority": "Medium",
+        "is_public": true,
+        "due_date": "2025-08-22"
+      }
+    }
+  },
+  "topic": "task.deleted",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/tasks/events/",
+    "retrieved": "2026-12-01"
+  }
+}

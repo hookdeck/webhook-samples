@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "goal_updated",
+    "data": {
+      "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+      "organisation_id": "c937993f-3573-40a7-a386-9f316b81b94a",
+      "owner_id": "6902b0f2-f53a-466d-a9a0-073028716a3a",
+      "name": "Increase customer satisfaction score",
+      "goal_type": "company",
+      "health_status": "on_track",
+      "progress": 45,
+      "due_date": "2026-12-31",
+      "parent_id": null,
+      "group_id": "5f212c81-9ae3-4267-8845-b3f8bbed10ad",
+      "archived": false,
+      "updated_at": "2026-05-07T11:00:00.000+00:00"
+    }
+  },
+  "topic": "goal_updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#goal-data",
+    "retrieved": "2026-12-02"
+  }
+}

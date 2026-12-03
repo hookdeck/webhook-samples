@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "contact_center.team_members_assigned",
+    "event_ts": 1627906944384,
+    "payload": {
+      "account_id": "D8cJuqWVQ623CI4Q8yQK0Q",
+      "object": {
+        "team_id": "2mDPBg3vSYC_l6crQgeCkA",
+        "user_ids": [
+          "IGTRVt3gQ2i-WjoUIjeZxw",
+          "T_X0vrroQPO4UwXGNeBS8A"
+        ],
+        "team_role": "supervisor",
+        "division_id": "kV9aR7Jt2QmEXfBcUz4LpA",
+        "division_name": "EMEA Operations",
+        "date_time_ms": "2025-02-16T09:27:15.987Z"
+      }
+    }
+  },
+  "topic": "contact_center.team_members_assigned",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/contact-center/events/",
+    "retrieved": "2026-12-01"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "Subscription downgraded",
+    "event": "marketplace.app_subscription_removed",
+    "event_ts": 1708585556577,
+    "payload": {
+      "accountId": "JhetYswKQdGMBlwOllgs1Q",
+      "appId": "GdHT-XfAQce91V1fR7lxcQ",
+      "appName": "test non monetized app",
+      "developerAccountId": "JhetYswKQdGMBlwOllgs1Q",
+      "developerUserId": "ope8rM5cR1iyp2TrxIRw4A",
+      "discountAmt": 10,
+      "email": "user1@example.com",
+      "newBillingFrequency": "MONTHLY",
+      "newPlanName": "Pro",
+      "newQuantity": 2,
+      "newUnitPrice": 10,
+      "nextBillingDate": "2024-03-21T05:50:53.000+00:00",
+      "nextBillingTotalAmt": 21.65,
+      "oldBillingFrequency": "MONTHLY",
+      "oldPlanName": "Pro",
+      "oldQuantity": 5,
+      "oldUnitPrice": 10,
+      "orderId": "null",
+      "subTotalAmt": 20,
+      "taxes": [
+        {
+          "amt": 0.2,
+          "level": "City",
+          "name": "Transit Tax"
+        },
+        {
+          "amt": 0.2,
+          "level": "City",
+          "name": "Sales Tax"
+        },
+        {
+          "amt": 1.25,
+          "level": "State",
+          "name": "Sales Tax"
+        }
+      ],
+      "totalAmt": 0,
+      "totalTax": 1.65,
+      "userId": "ope8rM5cR1iyp2TrxIRw4A"
+    }
+  },
+  "topic": "marketplace.app_subscription_removed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses"
+  }
+}

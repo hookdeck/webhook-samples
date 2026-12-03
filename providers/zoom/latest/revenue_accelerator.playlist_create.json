@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "revenue_accelerator.playlist_create",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "account_id",
+      "operator_id": "Gtl2Ra0ASfO5wIzYPYceiA",
+      "operator": "user1@example.com",
+      "object": {
+        "playlist_id": "AAAAAABBBB",
+        "playlist_type": "SMART",
+        "playlist_name": "playlist name",
+        "create_time": 1755591952177
+      }
+    }
+  },
+  "topic": "revenue_accelerator.playlist_create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/iq/events/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses"
+  }
+}

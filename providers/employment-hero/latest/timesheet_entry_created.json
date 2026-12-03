@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "timesheet_entry_created",
+    "data": {
+      "id": "00d495cc-740e-4e4d-8091-3588b267e847",
+      "date": "2027-01-16",
+      "time": 45000,
+      "email": "employee@example.com",
+      "units": 12.5,
+      "breaks": [
+        {
+          "end_time": "2027-01-16T11:30:00.000+11:00",
+          "start_time": "2027-01-16T10:45:00.000+11:00"
+        }
+      ],
+      "status": "pending",
+      "comment": null,
+      "end_time": "2027-01-16T23:45:00.000+11:00",
+      "member_id": "58a62b9b-cd44-4d69-94d1-0742876e0ea8",
+      "created_at": "2026-01-14T14:30:51.891+11:00",
+      "created_by": "58a62b9b-cd44-4d69-94d1-0742876e0ea8",
+      "start_time": "2027-01-16T10:30:00.000+11:00",
+      "updated_at": "2026-01-14T14:30:51.955+11:00",
+      "approved_by": "6902b0f2-f53a-466d-a9a0-073028716a3a",
+      "location_id": "24b7aad8-0420-4380-9772-cfd78d5a7aad",
+      "organisation_id": "c37482a7-57ff-4e37-b587-c3038d714fe0",
+      "rostered_shift_id": "f4e1c4d3-2f4b-4e2a- ninth-123456789abc"
+    }
+  },
+  "topic": "timesheet_entry_created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#timesheet-entry-data",
+    "retrieved": "2026-12-02"
+  }
+}

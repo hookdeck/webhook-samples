@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "reversal",
+    "reversalType": "fiatTransaction",
+    "txId": "tx_123",
+    "enterpriseId": "ent_456",
+    "organizationId": "org_789",
+    "transactionType": "ach",
+    "state": "posted",
+    "reversesTxId": "tx_000",
+    "reversalReason": "insufficient_funds",
+    "rejectedReason": "ach_return_r01",
+    "timestamp": "2023-12-03T12:00:00.000Z"
+  },
+  "topic": "reversal",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.bitgo.com/docs/crypto-as-a-service-webhooks",
+    "retrieved": "2026-12-02",
+    "note": "From the Crypto-as-a-Service webhook payload schemas (organization and enterprise webhooks); wallet webhooks of the same type are not shown."
+  }
+}

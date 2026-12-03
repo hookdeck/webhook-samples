@@ -1,0 +1,52 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "hook": {
+      "id": "e8affe31-8ae0-4b37-8c50-d86303094dc4",
+      "event": "Candidate.synced",
+      "target": "https://yoururl.com"
+    },
+    "linked_account": {
+      "id": "a3602c03-aba7-4d9d-a349-dbc338504092",
+      "integration": "Workday",
+      "integration_slug": "workday",
+      "category": "ats",
+      "end_user_origin_id": "",
+      "end_user_organization_name": "Test",
+      "end_user_email_address": "user1@example.com",
+      "status": "COMPLETE",
+      "webhook_listener_url": "https://api.merge.dev/api/integrations/webhook-listener/IDS",
+      "is_duplicate": null,
+      "account_type": "PRODUCTION"
+    },
+    "data": {
+      "integration_name": "Ashby",
+      "integration_id": "ashby",
+      "synced_fields": [
+        "first_name",
+        "last_name"
+      ],
+      "sync_status": {
+        "model_name": "Candidate",
+        "model_id": "ats.Candidate",
+        "last_sync_start": "2023-09-27T20:50:47.490402Z",
+        "next_sync_start": "2023-09-11T23:24:52.242660Z",
+        "status": "SYNCING",
+        "last_sync_result": "DONE",
+        "last_sync_finished": "2023-09-27T20:53:47.490402Z",
+        "data_fresh_as_of": "2023-09-27T20:50:47.490402Z",
+        "sync_status_reason": null,
+        "is_initial_sync": false
+      }
+    }
+  },
+  "topic": "Candidate.synced",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.merge.dev/merge-unified/reading-data/webhooks/merge-webhooks",
+    "retrieved": "2026-12-02",
+    "note": "Personal data replaced with placeholders (linked_account.end_user_email_address); every other value is as printed in Merge's example."
+  }
+}

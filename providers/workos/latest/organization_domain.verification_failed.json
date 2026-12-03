@@ -13,7 +13,7 @@
         "organization_id": "org_01EHT88Z8J8795GZNQ4ZP1J81T",
         "domain": "foo-corp.com",
         "state": "failed",
-        "verification_token": "gBIJgYXZLjW8uHHpz614dkgqm",
+        "verification_token": "example_verification_token",
         "verification_strategy": "dns"
       }
     },
@@ -24,6 +24,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://workos.com/docs/events",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-12-01",
+    "note": "The \"Organization domain verification failed event\" example on WorkOS's Events page (workos.com/docs/events, Organization domain events), exported as printed. 1 value(s) replaced with obvious placeholders: person names and the emails built from them, and where present a domain verification token, an issuer URL or an unspecified IP address."
   }
 }

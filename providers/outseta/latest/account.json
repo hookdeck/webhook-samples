@@ -1,0 +1,68 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "Name": "Test Company",
+    "IsDemo": false,
+    "AccountStage": 2,
+    "PersonAccount": [
+      {
+        "Person": {
+          "Email": "user1@example.com",
+          "FirstName": "Test First Name",
+          "LastName": "Test Last Name",
+          "PhoneMobile": "",
+          "PhoneWork": "",
+          "IPAddress": "203.0.113.10",
+          "Referer": "http://localhost/auth",
+          "UserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.131 Safari/537.36",
+          "FullName": "Test First Name Test Last Name",
+          "OAuthIntegrationStatus": 0,
+          "UserAgentPlatformBrowser": "WinNT (Chrome)",
+          "Uid": "dQGpld94",
+          "Created": "2019-05-24T14:30:21",
+          "Updated": "2019-05-24T14:33:25"
+        },
+        "IsPrimary": true,
+        "Uid": "Kj9baMQn",
+        "Created": "2019-05-24T14:34:22.3279439Z",
+        "Updated": "2019-05-24T14:34:22.3279439Z"
+      }
+    ],
+    "Subscriptions": [
+      {
+        "BillingRenewalTerm": 1,
+        "Quantity": 1,
+        "StartDate": "2019-05-24T14:34:22.0649555Z",
+        "RenewalDate": "2019-06-24T14:34:22.0649555Z",
+        "IsPlanUpgradeRequired": false,
+        "Uid": "ZBWzp2QE",
+        "Created": "2019-05-24T14:34:22.3279439Z",
+        "Updated": "2019-05-24T14:34:22.3279439Z"
+      }
+    ],
+    "Deals": [],
+    "AccountStageLabel": "Trialing",
+    "LatestSubscription": {
+      "BillingRenewalTerm": 1,
+      "Quantity": 1,
+      "StartDate": "2019-05-24T14:34:22.0649555Z",
+      "RenewalDate": "2019-06-24T14:34:22.0649555Z",
+      "IsPlanUpgradeRequired": false,
+      "Uid": "ZBWzp2QE",
+      "Created": "2019-05-24T14:34:22.3279439Z",
+      "Updated": "2019-05-24T14:34:22.3279439Z"
+    },
+    "Uid": "By9qp3QA",
+    "Created": "2019-05-24T14:34:22.3279439Z",
+    "Updated": "2019-05-24T14:34:22.3279439Z"
+  },
+  "topic": "account",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://go.outseta.com/support/kb/articles/6DmwY294/setup-activity-notifications-webhooks-callbacks",
+    "retrieved": "2026-12-02",
+    "note": "PersonAccount[].Person.Email (the KB page shows Cloudflare's email-obfuscation text there) and PersonAccount[].Person.IPAddress replaced with placeholders; every other value is as printed in the KB's account-entity example. The KB says the example stands for every activity that returns an account, so it is untyped."
+  }
+}

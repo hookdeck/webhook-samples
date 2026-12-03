@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "user.personal_notes_updated",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "object": {
+        "id": "abcD3ojfdbjfg",
+        "email": "jchill@example.com",
+        "date_time": "",
+        "personal_notes": "New note."
+      },
+      "old_object": {
+        "personal_notes": "Old note."
+      }
+    }
+  },
+  "topic": "user.personal_notes_updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/users/events/",
+    "retrieved": "2026-12-01"
+  }
+}

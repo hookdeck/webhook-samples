@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "pay_detail_updated",
+    "data": {
+      "id": "d4e5f6a7-b8c9-0123-defa-bc4567890123",
+      "employee_id": "e826e79d-20d4-4b04-add2-8fa3c16cb7d8",
+      "salary": 80000,
+      "currency": "AUD",
+      "salary_type": "Annum",
+      "effective_from": "2026-01-01",
+      "hours_per_week": 38,
+      "change_reason": "Annual review",
+      "comments": null,
+      "updated_at": "2026-01-01T00:00:00.000+00:00",
+      "superannuation_percentage": 11.5,
+      "esct_rate": null,
+      "employee_paid_irregularly": null,
+      "apply_rolled_up_holiday_pay": null,
+      "rolled_up_holiday_pay_percentage": null,
+      "nwm_nlw_eligibility": null,
+      "apprentice": null,
+      "vacation_pay_percentage": null
+    }
+  },
+  "topic": "pay_detail_updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#pay-detail-data",
+    "retrieved": "2026-12-02"
+  }
+}

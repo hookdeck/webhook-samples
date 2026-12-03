@@ -1,0 +1,60 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "custom_field_created",
+    "data": {
+      "id": "922511dc-2af4-4513-83eb-960c2006aadc",
+      "hint": "Legal nationality as stated in identification documents",
+      "name": "Nationality",
+      "type": "single_select",
+      "required": true,
+      "description": "This field is typically the legal nationality as stated in identification documents.",
+      "in_onboarding": true,
+      "organisation_id": "c937993f-3573-40a7-a386-9f316b81b94a",
+      "custom_field_options": [
+        {
+          "id": "0d0cd804-578d-424d-a3ea-19b8d2bafd5c",
+          "value": "American"
+        },
+        {
+          "id": "985f4441-0f9d-4f68-a8e6-57a228167fde",
+          "value": "Australian"
+        },
+        {
+          "id": "773c0e77-811a-4e33-8865-e56814141547",
+          "value": "Vietnamese"
+        }
+      ],
+      "custom_field_permissions": [
+        {
+          "id": "1e807c07-4bf4-44d9-8477-d1e602060fda",
+          "role": "employee",
+          "permission": "editable"
+        },
+        {
+          "id": "db766044-b1a0-4688-9381-c6ef861efc16",
+          "role": "manager",
+          "permission": "editable"
+        },
+        {
+          "id": "41e0434a-722c-4626-8dcf-3badb5ff0cf0",
+          "role": "employee",
+          "permission": "viewable"
+        },
+        {
+          "id": "f3cfaa08-b3c9-42eb-8fed-9115679004b1",
+          "role": "manager",
+          "permission": "viewable"
+        }
+      ]
+    }
+  },
+  "topic": "custom_field_created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#custom-field-data",
+    "retrieved": "2026-12-02"
+  }
+}

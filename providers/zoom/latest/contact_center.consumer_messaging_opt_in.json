@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "contact_center.consumer_messaging_opt_in",
+    "event_ts": 1764754270736,
+    "payload": {
+      "account_id": "D8cJuqWVQ623CI4Q8yQK0Q",
+      "object": {
+        "engagement_id": "u154t5-ASlK83fZb1YWqgw",
+        "sms": {
+          "consumer_number": "+12025550100",
+          "contact_center_number": "+12025550101",
+          "campaign_id": "C1TGZWS"
+        },
+        "date_time_ms": "2025-12-03T09:31:10.735Z",
+        "division_id": "kV9aR7Jt2QmEXfBcUz4LpA",
+        "division_name": "EMEA Operations"
+      }
+    }
+  },
+  "topic": "contact_center.consumer_messaging_opt_in",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/contact-center/events/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: phone numbers"
+  }
+}

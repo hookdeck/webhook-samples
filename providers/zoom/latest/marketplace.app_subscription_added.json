@@ -1,0 +1,61 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "Subscription upgraded",
+    "event": "marketplace.app_subscription_added",
+    "event_ts": 1714156459124,
+    "payload": {
+      "accountId": "JhetYswKQdGMBlwOllgs1Q",
+      "appId": "GdHT-XfAQce91V1fR7lxcQ",
+      "appName": "Multiple Currency App",
+      "developerAccountId": "MLU9TcHFTL-6YyHeL0oxpQ",
+      "developerUserId": "cH_-istBT5-r3GRaJZtA-A",
+      "discountAmt": 90,
+      "email": "user1@example.com",
+      "newBillingFrequency": "MONTHLY",
+      "newPlanName": "Pro",
+      "newQuantity": 10,
+      "newUnitPrice": 100,
+      "nextBillingDate": "2024-02-04T03:18:26.000+00:00",
+      "nextBillingTotalAmt": 1008.25,
+      "oldBillingFrequency": "MONTHLY",
+      "oldPlanName": "Basic",
+      "oldQuantity": 10,
+      "oldUnitPrice": 10,
+      "prorationAmt": 900,
+      "prorationCreditAmt": -100,
+      "purchaseDate": "2024-01-04T03:18:26.000+00:00",
+      "subTotalAmt": 1000,
+      "taxProrationCreditAmt": 5,
+      "taxes": [
+        {
+          "amt": 1,
+          "level": "City",
+          "name": "Transit Tax"
+        },
+        {
+          "amt": 1,
+          "level": "City",
+          "name": "Sales Tax"
+        },
+        {
+          "amt": 6.25,
+          "level": "State",
+          "name": "Sales Tax"
+        }
+      ],
+      "totalAmt": 818.25,
+      "totalTax": 8.25,
+      "userId": "ope8rM5cR1iyp2TrxIRw4A"
+    }
+  },
+  "topic": "marketplace.app_subscription_added",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses"
+  }
+}

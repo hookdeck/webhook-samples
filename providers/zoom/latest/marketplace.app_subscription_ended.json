@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "App subscription expired",
+    "event": "marketplace.app_subscription_ended",
+    "event_ts": 1701659922000,
+    "payload": {
+      "accountId": "JhetYswKQdGMBlwOllgs1Q",
+      "appId": "GdHT-XfAQce91V1fR7lxcQ",
+      "appName": "Multiple Currency App",
+      "developerAccountId": "JhetYswKQdGMBlwOllgs1Q",
+      "developerUserId": "ope8rM5cR1iyp2TrxIRw4A",
+      "email": "user1@example.com",
+      "planName": "Pro",
+      "userId": "ope8rM5cR1iyp2TrxIRw4A"
+    }
+  },
+  "topic": "marketplace.app_subscription_ended",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses"
+  }
+}

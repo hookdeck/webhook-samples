@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "App subscription renewal failed",
+    "event": "marketplace.app_renewal_failed",
+    "event_ts": 1701659922000,
+    "payload": {
+      "accountId": "QD-l7gVkRrOEou56SKqFzg",
+      "appId": "KngJP4FjT2K-aqnGDzpj6wapp-currency-3",
+      "appName": "Multiple Currency App",
+      "cancellationEffectiveDate": "2024-01-05T03:18:26.000+00:00",
+      "developerAccountId": "MLU9TcHFTL-6YyHeL0oxpQ",
+      "developerUserId": "cH_-istBT5-r3GRaJZtA-A",
+      "orderId": "7QVvokzRTZOQsW2cYk-N3A",
+      "planName": "Pro",
+      "userId": "S_aQzsl9QFqsGV9cnYoAYA"
+    }
+  },
+  "topic": "marketplace.app_renewal_failed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01"
+  }
+}

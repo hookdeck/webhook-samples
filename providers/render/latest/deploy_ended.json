@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "deploy_ended",
+    "timestamp": "2025-02-25T16:22:19.979294509Z",
+    "data": {
+      "id": "evt-cuuuses015js70180jk0",
+      "serviceId": "srv-cukouhrtq21c73e9scng",
+      "serviceName": "my-service",
+      "status": "succeeded"
+    }
+  },
+  "topic": "deploy_ended",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://render.com/docs/webhooks#request-body",
+    "retrieved": "2026-12-02",
+    "note": "A trailing `//` comment Render prints after `status` (\"Only present for certain notification types\") is removed so the body parses; every field and value is as printed."
+  }
+}

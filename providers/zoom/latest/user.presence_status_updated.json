@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "user.presence_status_updated",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "object": {
+        "date_time": "2019-11-26T20:13:57Z",
+        "email": "jchill@example.com",
+        "id": "abcD3ojfdbjfg",
+        "presence_status": "Away",
+        "app": {
+          "type": "mobile",
+          "presence_status": "Offline"
+        }
+      }
+    }
+  },
+  "topic": "user.presence_status_updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/users/events/",
+    "retrieved": "2026-12-01"
+  }
+}

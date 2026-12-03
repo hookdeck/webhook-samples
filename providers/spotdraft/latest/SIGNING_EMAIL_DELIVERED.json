@@ -1,0 +1,50 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "contract_id": 19589,
+    "contract_kind": "EDITED_TEMPLATE_CONTRACT",
+    "contract_title": "SpotDraft Standard DPA",
+    "contract_type": "Data Processing Agreement",
+    "contract_type_name": "Data Processing Agreement",
+    "contract_type_id": 135,
+    "contract_status": "SIGN",
+    "business_user": {
+      "name": "Example User",
+      "email": "user1@example.com"
+    },
+    "legal_user": {
+      "name": "Jane Legal",
+      "email": "jane.legal@example.com"
+    },
+    "created_at": "2021-08-22T03:48:52.370635Z",
+    "counterparties": [
+      {
+        "type": "Organization",
+        "organization_name": "Test Customer",
+        "poc_name": "Example Contact",
+        "poc_email": "user2@example.com"
+      }
+    ],
+    "activity_data": {
+      "performed_by": {
+        "name": "SYSTEM"
+      },
+      "timestamp": "2021-08-22T03:51:44.797406Z",
+      "email_event_data": {
+        "recipient_email": "user2@example.com",
+        "email_mode": "to",
+        "occured_at": "2021-08-22T03:51:11Z"
+      }
+    },
+    "activity": "SIGNING_EMAIL_DELIVERED"
+  },
+  "topic": "SIGNING_EMAIL_DELIVERED",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://api.spotdraft.com/api/docs/schema/",
+    "retrieved": "2026-12-02",
+    "note": "From the \"Sample Webhook Request\" operation (POST /api/v1/public/webhook-sample/) in SpotDraft's OpenAPI document, rendered at https://developer.spotdraft.com/api-reference/. People's names and email addresses are replaced with placeholders; the legal user (an example.com address) and every other value are as printed."
+  }
+}

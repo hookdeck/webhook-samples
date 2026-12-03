@@ -1,0 +1,46 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "8c99dfb2-bd3e-455e-8bbd-b5b442d65e8e",
+    "accountId": "69979f2926b13520a108df8fe5deb360",
+    "enterpriseId": "69979ce2613a65a7a666c35abcc94855",
+    "initiatedByUserId": "654e94156e168842aa99bd51ffe3f9f8",
+    "canceledByUserId": null,
+    "clientOrderId": null,
+    "time": "2026-02-26T14:02:32.129212Z",
+    "creationDate": "2026-02-26T14:02:30.567219Z",
+    "scheduledDate": null,
+    "lastFillDate": "2026-02-26T14:02:31.824515Z",
+    "completionDate": "2026-02-26T14:02:32.129212Z",
+    "settleDate": "2026-02-26T14:03:23.868Z",
+    "fundingType": "funded",
+    "type": "market",
+    "timeInForce": null,
+    "status": "completed",
+    "reason": "",
+    "product": "TSOL-TUSD*",
+    "side": "buy",
+    "quantity": "6",
+    "quantityCurrency": "TUSD*",
+    "filledQuantity": "0.06864465",
+    "filledQuoteQuantity": "6",
+    "leavesQuantity": null,
+    "leavesQuoteQuantity": "0",
+    "averagePrice": "87.41",
+    "limitPrice": null,
+    "duration": null,
+    "twapInterval": null,
+    "rtId": null,
+    "notes": null,
+    "isFinanced": false
+  },
+  "topic": "tradeOrder",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.bitgo.com/docs/crypto-as-a-service-webhooks",
+    "retrieved": "2026-12-02",
+    "note": "From the Crypto-as-a-Service webhook payload schemas (organization and enterprise webhooks); wallet webhooks of the same type are not shown."
+  }
+}

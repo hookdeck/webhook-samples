@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "phone.device_registration",
+    "payload": {
+      "account_id": "TQTvjT52Tmi_wrhASNNOEw",
+      "object": {
+        "device_id": "JOZmuJ30Spyrw-v9vUzIrA",
+        "device_name": "New_DeskPhone",
+        "mac_address": "012345678912"
+      }
+    },
+    "event_ts": 1625034680324
+  },
+  "topic": "phone.device_registration",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/phone/events/",
+    "retrieved": "2026-12-01"
+  }
+}

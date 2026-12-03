@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "directdepositaccounttransitions": [
+      {
+        "type": "suspended",
+        "token": "e3942f4d-55fc-49dc-b094-d8fc69b8ca38",
+        "user_token": "620beb62-1e5c-41a2-bd84-d8a84647f0af",
+        "account_token": "38765236-555d-4806-afdc-2b0c70ddde22",
+        "state": "SUSPENDED",
+        "channel": "API",
+        "reason": "Insufficient funds",
+        "created_time": "2024-01-08T17:56:06Z"
+      }
+    ]
+  },
+  "topic": "directdepositaccounttransition.suspended",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

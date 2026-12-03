@@ -1,0 +1,37 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "metadata": {
+      "event_type": "partner.account.change.created",
+      "event_id": "baddd96c-c753-4864-a164-e3f9698fe703",
+      "event_version": "v1",
+      "occurred_at": "2024-02-01T12:00:00Z",
+      "subject_account_id": "krn:partner:account:live:2AIMNWR6IYZVD",
+      "recipient_account_id": "krn:partner:account:live:2AIMNWR6IYZVD",
+      "product_instance_id": "krn:partner:product:payment:0842e683-97d5-462d-99a9-c8e450deb98f",
+      "webhook_id": "krn:partner:global:notification:webhook:e708ffdf-3ae3-4e39-831b-c7affd12f897",
+      "live": true
+    },
+    "payload": {
+      "account_reference": "M123786123412",
+      "change_id": "krn:partner:global:account:change:206bbb83-9b6e-46fa-940d-337153c04a58",
+      "changes": [
+        {
+          "field": "state",
+          "previous_value": "DISABLED",
+          "new_value": "ENABLED"
+        }
+      ],
+      "created_at": "2024-01-01T12:00:00Z",
+      "created_by_account_id": "krn:partner:account:live:2AIMNWR6IYZVD"
+    }
+  },
+  "topic": "partner.account.change.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.klarna.com/klarna-network-distribution/onboard-and-manage-your-partners/payment-acquiring-resources/payment-products/",
+    "retrieved": "2026-12-02"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventId": "abc123",
+    "EventTime": "2025-08-10T14:45:00Z",
+    "EventType": "ACCOUNT_CREATED",
+    "Payload": {
+      "AccountFirstName": "John",
+      "AccountLastName": "Doe",
+      "AccountPrimaryEmail": "john.doe@example.com",
+      "EmployeeId": "EMP001"
+    },
+    "CompanyName": "Your Company Name"
+  },
+  "topic": "ACCOUNT_CREATED",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://secure.saashr.com/ta/docs/rest/public/Webhooks_Events_Catalog.html",
+    "retrieved": "2026-12-02"
+  }
+}

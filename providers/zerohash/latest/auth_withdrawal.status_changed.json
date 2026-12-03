@@ -1,0 +1,52 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "auth_withdrawal.status_changed"
+  },
+  "body": {
+    "withdrawal_id": "3f0d6b2e-9c41-4b7a-8e55-2d1a7c9f4b60",
+    "parent_link_id": "1b64084e-3cb1-4e9a-920e-4198c0b26c85",
+    "reference_id": "d4b2d2a6-1301-4797-9539-c966aea47603",
+    "participant_code": "PART123",
+    "platform_code": "PLAT01",
+    "connection_id": "cf215489-ffb3-41c2-9216-18eec55184c6",
+    "source_type": "NON_CUSTODIAL",
+    "source_integration": "metamask",
+    "account_label": "general",
+    "state": "confirmed",
+    "symbol": "USDC",
+    "amount": "25",
+    "destination_address": "0x4411420BdDf0752f1eD50ACf0951F1fECdc0eB77",
+    "transaction_hash": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890",
+    "block_number": "21345678",
+    "fees": {
+      "fee_payment_model": "NETTED",
+      "network": {
+        "amount": "0.0021",
+        "asset": "ETH",
+        "crypto_amount": "0.0021",
+        "crypto_asset": "ETH",
+        "notional_amount": "5.12",
+        "notional_currency": "USD",
+        "estimated": false
+      },
+      "withdrawal": {
+        "amount": "0.50",
+        "asset": "USDC",
+        "crypto_amount": "0.50",
+        "crypto_asset": "USDC",
+        "notional_amount": "0.50",
+        "notional_currency": "USD",
+        "estimated": false
+      }
+    },
+    "created_at": "2026-10-06T14:02:11Z",
+    "updated_at": "2026-10-06T14:05:48Z"
+  },
+  "topic": "auth_withdrawal.status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/withdrawal-status-updates#example-payload",
+    "retrieved": "2026-12-01"
+  }
+}

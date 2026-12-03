@@ -8,7 +8,7 @@
     "data": {
       "object": "invitation",
       "id": "invitation_01HWWSMMQSP0FAN9PF071E77W9",
-      "email": "todd@example.com",
+      "email": "user1@example.com",
       "state": "pending",
       "accepted_at": null,
       "revoked_at": null,
@@ -29,6 +29,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://workos.com/docs/events",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-12-01",
+    "note": "The \"Invitation created event\" example on WorkOS's Events page (workos.com/docs/events, Invitation events), exported as printed. 1 value(s) replaced with obvious placeholders: person names and the emails built from them, and where present a domain verification token, an issuer URL or an unspecified IP address."
   }
 }

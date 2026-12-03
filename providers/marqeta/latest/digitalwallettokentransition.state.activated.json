@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "digitalwallettokentransitions": [
+      {
+        "token": "my_digital_wallet_transition_token4321",
+        "digital_wallet_token": {
+          "token": "my_digital_wallet_token4321",
+          "card_token": "my_card_token1234"
+        },
+        "type": "state.activated",
+        "channel": "API",
+        "state": "ACTIVE",
+        "fulfillment_status": "PROVISIONED",
+        "reason": "Passed additional identity verification",
+        "created_time": "2024-02-23T18:57:45Z"
+      },
+      {
+        "token": "659654f0-d5e4-4875-8e3e-2ecf1babd03b",
+        "digital_wallet_token": {
+          "token": "b98cb680-2fd4-4c14-aa56-8d05091209d5"
+        },
+        "type": "fulfillment.requested",
+        "channel": "TOKEN_SERVICE_PROVIDER",
+        "state": "REQUESTED",
+        "fulfillment_status": "DECISION_YELLOW",
+        "reason": "Additional identity verification required",
+        "created_time": "2024-02-23T18:44:21Z"
+      }
+    ]
+  },
+  "topic": "digitalwallettokentransition.state.activated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

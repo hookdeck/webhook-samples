@@ -1,0 +1,185 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "l1event": {
+      "acquirer": {
+        "institution_id_code": "00000026021",
+        "system_trace_audit_number": "121889"
+      },
+      "acquirer_fee_amount": 0,
+      "acquirer_reference_data": "52708242294838000010126",
+      "acting_user_token": "852938",
+      "amount": 30.08,
+      "approval_code": "211915",
+      "batch_number": "**MASKED**",
+      "card": {
+        "last_four": "1259"
+      },
+      "card_acceptor": {
+        "address": "123 MAIN STREET",
+        "city": "SAN DIEGO",
+        "country": "USA",
+        "mcc": "5411",
+        "mcc_groups": [
+          "0db78673-edef-4466-8402-7f362480ec28",
+          "b4b91d4d-1a3b-11e5-9fa3-005056aa121d"
+        ],
+        "mid": "383011000000000",
+        "name": "Test Name",
+        "network_mid": "313031520882",
+        "poi": {
+          "partial_approval_capable": "0",
+          "tid": "0100    "
+        },
+        "state": "CA",
+        "zip": "95112"
+      },
+      "card_product_token": "1e5bca14-fc48-4066-9d92-097343eee98f",
+      "card_token": "card-10618016",
+      "clearing_record_sequence_number": "00121889",
+      "created_time": "2023-10-21T14:06:18Z",
+      "currency_code": "USD",
+      "currency_conversion": {
+        "network": {
+          "conversion_rate": 1,
+          "original_amount": 30.08,
+          "original_currency_code": "840",
+          "settlement_data": {
+            "amount": 30.08,
+            "conversion_rate": 1,
+            "currency_code": "840"
+          }
+        }
+      },
+      "duration": 196,
+      "enhanced_data_token": "2518a8ea9d1a5bf260957e37bbeca9b245443907eb7662e9286379f40f806cc9",
+      "gpa": {
+        "available_balance": 0,
+        "balances": {
+          "USD": {
+            "available_balance": 0,
+            "credit_balance": 0,
+            "currency_code": "USD",
+            "impacted_amount": -30.08,
+            "ledger_balance": 268.25,
+            "pending_credits": 0
+          }
+        },
+        "credit_balance": 0,
+        "currency_code": "USD",
+        "impacted_amount": -30.08,
+        "ledger_balance": 268.25,
+        "pending_credits": 0
+      },
+      "gpa_order": {
+        "amount": 30.08,
+        "created_time": "2023-10-21T04:00:52Z",
+        "currency_code": "USD",
+        "funding": {
+          "amount": 30.08,
+          "source": {
+            "active": true,
+            "created_time": "2023-04-15T22:58:14Z",
+            "is_default_account": false,
+            "last_modified_time": "2023-04-15T22:58:14Z",
+            "name": "Example funding source",
+            "token": "**********c09c",
+            "type": "programgateway"
+          }
+        },
+        "funding_source_token": "**********c09c",
+        "jit_funding": {
+          "acting_user_token": "852938",
+          "amount": 30.08,
+          "method": "pgfs.authorization.capture",
+          "original_jit_funding_token": "93abf13b-4b02-454e-b206-acb54e291397",
+          "token": "4dea834f-5a00-460f-9af5-743fc00a8cc7",
+          "user_token": "852938"
+        },
+        "last_modified_time": "2023-10-21T14:06:18Z",
+        "response": {
+          "code": "0000",
+          "memo": "Approved or completed successfully"
+        },
+        "state": "COMPLETION",
+        "token": "33880092-4979-4c1a-a13a-c2abb4d6136c",
+        "transaction_token": "d4fe9bb4-e2a7-41f1-b737-8c1410690b57",
+        "user_token": "852938"
+      },
+      "identifier": "**MASKED**",
+      "is_installment": false,
+      "is_recurring": false,
+      "issuer_payment_node": "196a74bcb9a077f90a37dec1e4470d5e",
+      "issuer_received_time": "2023-10-21T14:06:18.252Z",
+      "network": "MASTERCARD",
+      "network_reference_id": "MCCAB12340101",
+      "preceding_related_transaction_token": "3cf54b4d-c44d-4bd0-af17-038efda9a91c",
+      "request_amount": 30.08,
+      "response": {
+        "code": "0000",
+        "memo": "Approved or completed successfully"
+      },
+      "settlement_date": "2023-10-21T00:00:00Z",
+      "state": "COMPLETION",
+      "token": "8554e623-9cd5-4d3e-8516-31e9be815684",
+      "type": "authorization.clearing",
+      "user_token": "852938",
+      "user_transaction_time": "2023-10-21T04:00:51Z"
+    },
+    "l2l3": {
+      "enhanced_data_token": "2518a8ea9d1a5bf260957e37bbeca9b245443907eb7662e9286379f40f806cc9",
+      "date_time": "221101090000",
+      "transaction_metadata": {
+        "network_ref_id": " MCCAB12340101  ",
+        "inventory_details": [],
+        "generic_details": [],
+        "healthcare_details": [],
+        "passenger_transport_details": [],
+        "auto_rentals": [
+          {
+            "rental_agreement_number": "AB!456789",
+            "days_rented": 123,
+            "renter_name": "John Q. Public",
+            "check_out_date": "080901",
+            "vehicle_type": "F4AY",
+            "no_show_indicator": "1",
+            "rental_rates": [
+              {
+                "rental_rate_type": "D",
+                "rental_rate": 79
+              }
+            ],
+            "return_city": "Key West",
+            "return_state": "FL",
+            "return_country": "USA",
+            "return_location": "LOC456789!",
+            "return_date": "090901",
+            "one_way_dropoff_charges": 10.12,
+            "late_return_charges": 50.55,
+            "insurance_charge_indicator": "Y",
+            "insurance_charges": 25,
+            "fuel_charges": 6,
+            "towing_charges": 50.01,
+            "regular_mileage_charges": 1.37,
+            "extra_mileage_charges": 1.11,
+            "extra_charges": 20,
+            "other_charges": 30
+          }
+        ],
+        "fleets": [],
+        "lodgings": [],
+        "couriers": [],
+        "temporary_services": []
+      }
+    }
+  },
+  "topic": "transaction.authorization.clearing.l2l3",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02",
+    "note": "Merchant, biller or funding source names and street addresses replaced with placeholders; every other value is as printed in Marqeta's example."
+  }
+}

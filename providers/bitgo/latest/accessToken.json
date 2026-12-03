@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "userId": "59cd72485007a239fb00282a",
+    "username": "user@example.com",
+    "tokenCreateTime": "2024-01-15T10:30:00.000Z",
+    "tokenExpireTime": "2024-01-15T18:30:00.000Z",
+    "spendingLimits": "{\"txValue\":1000000,\"txValueLimit\":5000000}",
+    "tokenIp": "203.0.113.10",
+    "tokenIpWhitelist": [
+      "203.0.113.0/24"
+    ],
+    "tokenScope": "wallet_view_all wallet_spend_all",
+    "enterpriseName": "Test Enterprise",
+    "id": "59cd72485007a239fb00282b",
+    "enterpriseId": "59cd72485007a239fb00282c",
+    "organizationId": "59cd72485007a239fb00282d"
+  },
+  "topic": "accessToken",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.bitgo.com/docs/crypto-as-a-service-webhooks",
+    "retrieved": "2026-12-02",
+    "note": "From the Crypto-as-a-Service webhook payload schemas (organization and enterprise webhooks); wallet webhooks of the same type are not shown. Replaced private-range IP addresses with documentation-range placeholders."
+  }
+}

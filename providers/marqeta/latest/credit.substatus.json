@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "creditsubstatuses": [
+      {
+        "token": "d9ccfbfe-3437-11ef-9629-f31812fd8093",
+        "resource_type": "USER",
+        "resource_token": "badc0de1-5363-4acf-8c95-dedba3300432",
+        "substatus": "DECEASED",
+        "state": "ACTIVE",
+        "is_active": true,
+        "attributes": [],
+        "created_time": "2024-06-27T03:46:35.372Z",
+        "updated_time": "2024-06-27T03:46:35.372Z",
+        "events": [
+          {
+            "state": "ACTIVE",
+            "channel": "API",
+            "reason": "deceased reported",
+            "effective_date": "2024-06-27T03:46:35.373Z",
+            "created_time": "2024-06-27T03:46:35.374Z"
+          }
+        ]
+      }
+    ]
+  },
+  "topic": "credit.substatus",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

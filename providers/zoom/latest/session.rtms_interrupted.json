@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "session.rtms_interrupted",
+    "event_ts": 1626230691572,
+    "payload": {
+      "session_id": "4567UVWxYZABCdEfGhiJkl==",
+      "session_key": "ABC36jaBI145",
+      "rtms_stream_id": "609340fb2a7946909659956c8aa9250c"
+    }
+  },
+  "topic": "session.rtms_interrupted",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/rtms/events/",
+    "retrieved": "2026-12-01"
+  }
+}

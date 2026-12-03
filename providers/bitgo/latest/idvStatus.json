@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "idvStatus",
+    "idvId": "98f20884-f3ce-4949-a969-4a6010ae00e1",
+    "status": "approved",
+    "verificationType": "penny-drop",
+    "userId": "6a048467a9198fefd14a12e39ffdf7a1",
+    "enterpriseId": "6a04846aa9198fefd14a143de0d6756f",
+    "organizationId": "69e291d44afc2b668a3ac76d16fef106",
+    "rejectLabels": null
+  },
+  "topic": "idvStatus",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.bitgo.com/docs/crypto-as-a-service-webhooks",
+    "retrieved": "2026-12-02",
+    "note": "From the Crypto-as-a-Service webhook payload schemas (organization and enterprise webhooks); wallet webhooks of the same type are not shown."
+  }
+}

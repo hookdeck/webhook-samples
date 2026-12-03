@@ -1,0 +1,51 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "threedstransitions": [
+      {
+        "acs_transaction_id": "ba6435a5-9ab4-4233-9d33-81021e276632",
+        "ds_transaction_id": "fe4359a5-2ft6-9722-2x85-73045j68300",
+        "type": "completion",
+        "state": "COMPLETE",
+        "user_token": "my_user_01",
+        "acting_user_token": "my_user_01",
+        "card_token": "my_card_01",
+        "created_time": "2023-06-16T04:44:05.002Z",
+        "network": "VISA",
+        "message_version": "2.2.0",
+        "authentication_request_type": "PAYMENT",
+        "device": {
+          "channel": "BROWSER"
+        },
+        "recommended_action": "FRICTIONLESS",
+        "authentication_result": "SUCCESS",
+        "cardholder_authentication_verification_value": "0007010623076000000051a49780577552340154",
+        "transaction_reason": "FIDO_APPROVED",
+        "interaction_counter": 0,
+        "transaction": {
+          "transaction_type": "PAYMENT",
+          "sub_type": "PURCHASE",
+          "amount": 500,
+          "currency_code": 978,
+          "exponent": 2
+        },
+        "card_acceptor": {
+          "acquirer_bin": "400551",
+          "merchant_id": "V3DS-12345678",
+          "merchant_category_code": "1234",
+          "country": "840",
+          "name": "Merchant XYZ"
+        },
+        "token": "ba6435a5-9ab4-4233-9d33-81021e276632-01"
+      }
+    ]
+  },
+  "topic": "threedstransition.completion",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}
