@@ -1,0 +1,44 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "contract_id": 193,
+    "contract_kind": "EXPRESS_TEMPLATE",
+    "contract_title": "Master Lease Agreement",
+    "contract_type": "Type",
+    "contract_type_id": 135,
+    "contract_type_name": "Type",
+    "contract_status": "DRAFT",
+    "business_user": {
+      "name": "Another User",
+      "email": "user3@example.com"
+    },
+    "legal_user": {
+      "name": "Jane Legal",
+      "email": "jane.legal@example.com"
+    },
+    "created_at": "2020-10-28T11:35:11.119130Z",
+    "counterparties": [
+      {
+        "type": "Organization",
+        "organization_name": "first last org"
+      }
+    ],
+    "activity_data": {
+      "performed_by": {
+        "name": "Another User",
+        "email": "user3@example.com"
+      },
+      "timestamp": "2021-09-13T07:30:15.470887Z"
+    },
+    "activity": "CONTRACT_SIGNATURE_DECLINED"
+  },
+  "topic": "CONTRACT_SIGNATURE_DECLINED",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://api.spotdraft.com/api/docs/schema/",
+    "retrieved": "2026-12-02",
+    "note": "From the \"Sample Webhook Request\" operation (POST /api/v1/public/webhook-sample/) in SpotDraft's OpenAPI document, rendered at https://developer.spotdraft.com/api-reference/. People's names and email addresses are replaced with placeholders; the legal user (an example.com address) and every other value are as printed. contract_kind \"EXPRESS_TEMPLATE\" is as printed, though the schema's enum spells the kinds with a _CONTRACT suffix."
+  }
+}

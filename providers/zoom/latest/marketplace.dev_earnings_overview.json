@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "Monthly subscription earnings overview",
+    "event": "marketplace.dev_earnings_overview",
+    "event_ts": 1701659922000,
+    "payload": {
+      "accountId": "F5Vjzd_lS0i04JwQYtjrtA",
+      "appDetails": [
+        {
+          "appId": "id1",
+          "businessName": "FaxSiPit",
+          "currency": "dollar",
+          "earnings": "253",
+          "representativeName": "Jane Doe"
+        },
+        {
+          "appId": "id1",
+          "businessName": "FaxSiPit",
+          "currency": "dollar",
+          "earnings": "253",
+          "representativeName": "Jane Doe"
+        }
+      ],
+      "appId": "GdHT-XfAQce91V1fR7lxcQ",
+      "email": "user1@example.com",
+      "userId": "rcnyfXwuRnGGfVlWWSlg7w"
+    }
+  },
+  "topic": "marketplace.dev_earnings_overview",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses, names"
+  }
+}

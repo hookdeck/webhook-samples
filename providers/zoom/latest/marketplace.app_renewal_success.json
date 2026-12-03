@@ -1,0 +1,54 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "App subscription renewal successfully",
+    "event": "marketplace.app_renewal_success",
+    "event_ts": 1701659922000,
+    "payload": {
+      "accountId": "QD-l7gVkRrOEou56SKqFzg",
+      "appId": "KngJP4FjT2K-aqnGDzpj6wapp-currency-3",
+      "appName": "Multiple Currency App",
+      "billingFrequency": "MONTHLY",
+      "developerAccountId": "MLU9TcHFTL-6YyHeL0oxpQ",
+      "developerUserId": "cH_-istBT5-r3GRaJZtA-A",
+      "discountAmt": 10,
+      "nextBillingDate": "2024-02-04T03:18:26.000+00:00",
+      "orderId": "7QVvokzRTZOQsW2cYk-N3A",
+      "planName": "Pro",
+      "purchaseDate": "2024-01-04T03:18:26.000+00:00",
+      "quantity": 10,
+      "taxes": [
+        {
+          "amt": 1,
+          "exemptAmt": null,
+          "level": "City",
+          "name": "Transit Tax"
+        },
+        {
+          "amt": 1,
+          "exemptAmt": null,
+          "level": "City",
+          "name": "Sales Tax"
+        },
+        {
+          "amt": 6.25,
+          "exemptAmt": null,
+          "level": "State",
+          "name": "Sales Tax"
+        }
+      ],
+      "totalAmt": 98.25,
+      "totalTax": 8.25,
+      "unitPrice": 10,
+      "userId": "S_aQzsl9QFqsGV9cnYoAYA"
+    }
+  },
+  "topic": "marketplace.app_renewal_success",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01"
+  }
+}

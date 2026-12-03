@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "directdeposittransitions": [
+      {
+        "channel": "API",
+        "token": "ddt-2spZdy5JEaaBXo7Nk4TmC8",
+        "reason": "insufficient funds",
+        "type": "DEBIT",
+        "direct_deposit_token": "2spZdy5JEaaBXo7Nk3imYx",
+        "transaction_token": "0f31a383-6000-87b5-a3d2-c25d19831215",
+        "state": "REVERSED",
+        "created_time": "2024-10-22T13:26:20Z",
+        "direct_deposit_account_token": "59ec7db8-b912-4646-9ad4-060cf2c5f244",
+        "last_modified_time": "2024-10-22T13:26:20Z",
+        "amount": "28808593.75",
+        "settlement_date": "2024-10-22T12:00Z",
+        "reason_code": "R01",
+        "user_token": "9cd8580d-2b67-4247-bc45-3fc33abfb576",
+        "business_token": "",
+        "standard_entry_class_code": "WEB",
+        "company_name": "Marqeta Inc     ",
+        "company_discretionary_data": "                    ",
+        "company_identification": "3677859007",
+        "company_entry_description": "PAYROLL   ",
+        "individual_identification_number": "123451234512345",
+        "individual_name": "viHCNHCbyGsgcu",
+        "trace_number": "000000000000000",
+        "early_direct_deposit": "false",
+        "originator_status_code": "1",
+        "current_txn_index": "1",
+        "total_txns_count": "3",
+        "nacha_file_creation_time": "202410221648",
+        "nacha_file_id_modifier": "B",
+        "bank": "<bank partner>"
+      }
+    ]
+  },
+  "topic": "directdeposittransition.reversed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

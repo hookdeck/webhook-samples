@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "pipes.connected_account.connection_failed",
+    "id": "event_01HX1ZX6Q0BP4Z1RBD8N9AD67Z",
+    "data": {
+      "object": "connection_failed",
+      "data_integration_id": "data_integration_01HX1ZVGJTYGB4YPB4JZM0WS8E",
+      "provider_slug": "github",
+      "user_id": "user_01HX1ZVZRQQJ4N90R7GG4A1TRG",
+      "organization_id": null,
+      "account_identifier": null,
+      "error_code": "provider_error",
+      "error_reason": "The provider denied the authorization request.",
+      "provider_error": "access_denied",
+      "provider_error_description": "The user denied the authorization request.",
+      "created_at": "2024-05-01T12:00:00.000Z"
+    },
+    "created_at": "2024-05-01T12:00:00.000Z"
+  },
+  "topic": "pipes.connected_account.connection_failed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://workos.com/docs/events",
+    "retrieved": "2026-12-01",
+    "note": "The \"Pipes connected account connection failed event\" example on WorkOS's Events page (workos.com/docs/events, Pipes events), exported as printed."
+  }
+}

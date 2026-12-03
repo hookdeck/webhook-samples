@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "source": {
+      "eventType": "REPORT_STATUS",
+      "eventTime": "2020-07-03T14:12:42.913Z",
+      "eventId": "03d34580-61d4-11ea-9e23-cd38810ff7cd"
+    },
+    "payload": {
+      "partnerId": "10902014482",
+      "requestId": "6da7357b-1c3b-4c1d-9685-ca2931eb96b4",
+      "requestStatus": "READY",
+      "requestSubmissionDate": "2020-12-10T07:08:35.393Z",
+      "reportGenerationDate": "2020-12-10T07:21:34.473Z",
+      "reportType": "ITEM",
+      "reportVersion": "v1"
+    }
+  },
+  "topic": "REPORT_STATUS",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.walmart.com/us-marketplace/docs/report-status-notification",
+    "retrieved": "2026-12-01"
+  }
+}

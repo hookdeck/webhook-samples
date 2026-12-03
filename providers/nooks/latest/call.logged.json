@@ -17,10 +17,10 @@
       },
       "prospectData": {
         "prospectId": "0056s00000D1gRtAAJ",
-        "name": "Jane Smith",
-        "phoneNumber": "+14155551234",
-        "email": "jane.smith@acme.com",
-        "linkedInUrl": "https://www.linkedin.com/in/janesmith"
+        "name": "Prospect Name",
+        "phoneNumber": "+14155550100",
+        "email": "user1@example.com",
+        "linkedInUrl": "https://www.linkedin.com/in/example"
       },
       "accountData": {
         "accountId": "test-account-id",
@@ -46,6 +46,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://nooks.help.usepylon.com/articles/8109690071-nooks-webhooks-integration-guide",
-    "retrieved": "2026-10-22"
+    "retrieved": "2026-12-02",
+    "note": "Nooks's example payload from the webhooks integration guide, with the prospect's name, email, phone number and LinkedIn URL replaced by placeholders. Other values are as printed."
   }
 }

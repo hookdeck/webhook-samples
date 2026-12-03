@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "external_account_status_changed"
+  },
+  "body": {
+    "participant_code": "PAR123",
+    "account_nickname": "test",
+    "account_type": "savings",
+    "external_account_id": "123",
+    "external_account_status": "approved",
+    "timestamp": 1633456800003
+  },
+  "topic": "external_account_status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/external-account-status-updates#status-change-approved",
+    "retrieved": "2026-12-01"
+  }
+}

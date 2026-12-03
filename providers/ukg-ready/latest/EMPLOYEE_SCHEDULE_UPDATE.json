@@ -1,0 +1,59 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventId": "12345",
+    "EventTime": "2026-03-29T18:27:00Z",
+    "EventType": "EMPLOYEE_SCHEDULE_UPDATE",
+    "Payload": {
+      "WeekScheduleTable": {
+        "items": [
+          {
+            "scheduleDate": "04/02/2026",
+            "shifts": [
+              {
+                "fromTimeMin": "06:27a",
+                "fromTimeMax": "",
+                "toTimeMin": "06:34p",
+                "toTimeMax": "",
+                "totalTime": "12.11"
+              }
+            ]
+          }
+        ]
+      },
+      "WeekScheduleWithCcTable": {
+        "items": [
+          {
+            "scheduleDate": "04/02/2026",
+            "shifts": [
+              {
+                "fromTimeMin": "06:27a",
+                "fromTimeMax": "",
+                "toTimeMin": "06:34p",
+                "toTimeMax": "",
+                "totalTime": "12.11",
+                "costCenters": [
+                  "Department/Engineering",
+                  "Location/Building A"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "PrimaryEmail": "user1@example.com",
+      "EmployeeId": "EE01",
+      "EmployeeIdentifier": "4370412164",
+      "CompanyName": "Your Company Name"
+    }
+  },
+  "topic": "EMPLOYEE_SCHEDULE_UPDATE",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://secure.saashr.com/ta/docs/rest/public/Employee_Schedule_Update.html",
+    "retrieved": "2026-12-02",
+    "note": "Payload.PrimaryEmail and Payload.CompanyName replaced with placeholders (CompanyName with the catalog example's own \"Your Company Name\"); every other value as printed, including the empty fromTimeMax/toTimeMax strings. This example puts CompanyName inside Payload, where the catalog puts it at the top level."
+  }
+}

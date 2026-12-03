@@ -9,7 +9,7 @@
       "type": "sso",
       "status": "succeeded",
       "user_id": "user_01E4ZCR3C5A4QZ2Z2JQXGKZJ9E",
-      "email": "todd@example.com",
+      "email": "user1@example.com",
       "ip_address": "192.0.2.1",
       "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4606.81 Safari/537.36",
       "sso": {
@@ -27,6 +27,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://workos.com/docs/events",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-12-01",
+    "note": "The \"SSO succeeded event\" example on WorkOS's Events page (workos.com/docs/events, Authentication events), exported as printed. 1 value(s) replaced with obvious placeholders: person names and the emails built from them, and where present a domain verification token, an issuer URL or an unspecified IP address."
   }
 }

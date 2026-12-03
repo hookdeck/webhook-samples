@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "deposit.status_changed"
+  },
+  "body": {
+    "deposit_id": "f6a1c2c4-2a9e-4a01-9b0f-7b9e2c5d8e11",
+    "account_id": "PART123.general",
+    "participant_code": "PART123",
+    "transaction_hash": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890",
+    "state": "confirmed",
+    "asset": "ETH",
+    "amount": "2.5",
+    "source_address": "0x1234567890abcdef1234567890abcdef12345678",
+    "received_address": "0x9876543210fedcba9876543210fedcba98765432",
+    "timestamp": 1745554838
+  },
+  "topic": "deposit.status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/deposit-status-updates#example-payload",
+    "retrieved": "2026-12-01"
+  }
+}

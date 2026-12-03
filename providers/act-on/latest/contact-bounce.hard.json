@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "bounceDiagnostic": "User upload",
+    "categoryReason": "User",
+    "email": "contact@test.com",
+    "isHardBounce": true,
+    "msgId": "s-002e-2303",
+    "timestamp": 1689559644
+  },
+  "topic": "contact-bounce.hard",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://connect.act-on.com/hc/en-us/articles/20031106799383-Outgoing-Webhook-Event-Types#h_01HBE5S7817AACGAVD9WVSXGGT",
+    "retrieved": "2026-12-02",
+    "note": "Act-On's printed example is missing the comma after one line's value; the comma was added and every value is as printed."
+  }
+}

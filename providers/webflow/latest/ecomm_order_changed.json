@@ -30,7 +30,7 @@
       "shippingTracking": null,
       "customerInfo": {
         "fullName": "Customerio Namen",
-        "email": "user3@example.com"
+        "email": "user1@example.com"
       },
       "allAddresses": [
         {
@@ -186,7 +186,7 @@
       },
       "customData": [
         {
-          "textInput": "(415) 123-4567",
+          "textInput": "(555) 555-0100",
           "name": "Telephone"
         },
         {
@@ -216,6 +216,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developers.webflow.com/data/reference/all-events",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-12-01",
+    "note": "Webflow's All Events example with the customer email replaced with a placeholder, and the Telephone custom field with a 555 number. The name and address are Webflow's own placeholders."
   }
 }

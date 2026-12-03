@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "phone.sms_campaign_number_opt_in",
+    "event_ts": 1626759486127,
+    "payload": {
+      "account_id": "2TP-coFVSnmyvYZogk8gAg",
+      "object": {
+        "phone_number_campaign_opt_statuses": [
+          {
+            "consumer_phone_number": "+12025550100",
+            "zoom_phone_user_number": "+12025550101"
+          }
+        ],
+        "date_time": "2021-07-19T18:43:43Z"
+      }
+    }
+  },
+  "topic": "phone.sms_campaign_number_opt_in",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/phone/events/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: phone numbers"
+  }
+}

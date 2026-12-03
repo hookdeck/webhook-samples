@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "meeting.participant_admitted",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "operator": "admin@example.com",
+      "operator_id": "z8yCxjabcdEFGHfp8uQ",
+      "operation": "single",
+      "object": {
+        "id": "1234567890",
+        "uuid": "4444AAAiAAAAAiAiAiiAii==",
+        "host_id": "x1yCzABCDEfg23HiJKl4mN",
+        "topic": "My Meeting",
+        "type": 2,
+        "start_time": "2021-07-13T21:44:51Z",
+        "timezone": "America/Los_Angeles",
+        "duration": 60,
+        "custom_keys": [
+          {
+            "key": "appointment_id",
+            "value": "APT-12345"
+          }
+        ],
+        "participant": {
+          "user_id": "1234567890",
+          "user_name": "Jill Chill",
+          "id": "iFxeBPYun6SAiWUzBcEkX",
+          "participant_uuid": "55555AAAiAAAAAiAiAiiAii",
+          "date_time": "2021-07-13T21:44:51Z",
+          "email": "jchill@example.com",
+          "customer_key": "349589LkJyeW",
+          "registrant_id": "abcdefghij0-klmnopq23456"
+        }
+      }
+    }
+  },
+  "topic": "meeting.participant_admitted",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/meetings/events/",
+    "retrieved": "2026-12-01"
+  }
+}

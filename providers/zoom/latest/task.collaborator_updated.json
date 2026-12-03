@@ -1,0 +1,32 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "task.collaborator_updated",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "operator": "user@example.com",
+      "operator_id": "z8yCxjabcdEFGHfp8uQ",
+      "operation_type": 1,
+      "object": {
+        "task_id": "X4Hy02w3QUOdskKofgb9Jg",
+        "collaborators": [
+          {
+            "user_id": "CcrEGgmeQem1uyJsuIRKwA",
+            "display_name": "John Doe",
+            "email": "john.doe@example.com",
+            "avatar": "https://example.com/avatar.jpg"
+          }
+        ]
+      }
+    }
+  },
+  "topic": "task.collaborator_updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/tasks/events/",
+    "retrieved": "2026-12-01"
+  }
+}

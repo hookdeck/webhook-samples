@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "staking.updated"
+  },
+  "body": {
+    "event_type": "stake.submitted",
+    "timestamp": "2026-05-21T16:00:00.123Z",
+    "occurred_at": "2026-05-21T16:00:00.123Z",
+    "participant_code": "CUST01",
+    "account_label": "general",
+    "stake_id": "c761fc96-5c44-40d4-8eb2-3fcd5d06754e",
+    "asset": "ETH",
+    "amount": "10.5",
+    "status": "submitted",
+    "activation_period_days": 30,
+    "estimated_active_at": "2026-06-20T16:00:00.123Z"
+  },
+  "topic": "staking.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/staking-webhooks#stakesubmitted",
+    "retrieved": "2026-12-01",
+    "note": "The overview lists staking.updated as the payload type for stake, unstake and reward updates and links this page; the body's `event_type` carries the finer event name."
+  }
+}

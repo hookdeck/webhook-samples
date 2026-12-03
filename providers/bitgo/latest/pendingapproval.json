@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "pendingapproval",
+    "pendingApprovalType": "transactionRequest",
+    "pendingApprovalId": "699727b1281a7931afe20b3549a9d93d",
+    "walletId": "6967dbd76e03e014ca3ccec6839a046a",
+    "walletLabel": "TestUser+3-ofc-wallet",
+    "state": "approved",
+    "simulation": false
+  },
+  "topic": "pendingapproval",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.bitgo.com/docs/crypto-as-a-service-webhooks",
+    "retrieved": "2026-12-02",
+    "note": "From the Crypto-as-a-Service webhook payload schemas (organization and enterprise webhooks); wallet webhooks of the same type are not shown."
+  }
+}

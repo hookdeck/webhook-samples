@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "video_management.channel_video_removed",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "object": {
+        "channel_id": "iso9Dllddp39dagjLj9j",
+        "video_id": "abc9Dllddp39dagjLj9j"
+      }
+    }
+  },
+  "topic": "video_management.channel_video_removed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/video-management/events/",
+    "retrieved": "2026-12-01"
+  }
+}

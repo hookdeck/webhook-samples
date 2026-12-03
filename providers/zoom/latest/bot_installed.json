@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "bot_installed",
+    "payload": {
+      "accountId": "CDSCdcsdv",
+      "robotJid": "user1@example.com",
+      "timestamp": 1542796725586,
+      "userId": "fvdfvfdvfd",
+      "userJid": "user2@example.com",
+      "userName": "UserName"
+    }
+  },
+  "topic": "bot_installed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/chatbot/events/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses"
+  }
+}

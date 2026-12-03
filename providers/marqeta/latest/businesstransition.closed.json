@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "businesstransitions": [
+      {
+        "token": "90f93e95-e03a-4fe3-baeb-0cde1e9db665",
+        "status": "CLOSED",
+        "reason_code": "14",
+        "channel": "API",
+        "created_time": "2023-02-22T19:36:00Z",
+        "last_modified_time": "2023-02-22T19:36:00Z",
+        "business_token": "1369020d-8e2c-43ff-b957-72676a791e31",
+        "metadata": {
+          "my_name_1": "my_value_1",
+          "my_name_2": "my_value_2"
+        }
+      }
+    ]
+  },
+  "topic": "businesstransition.closed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

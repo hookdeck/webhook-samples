@@ -1,0 +1,43 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "feature_flags.flag_rule.updated",
+    "id": "event_01K43E5H2K4M6N8P0Q2R4S6T8V",
+    "data": {
+      "object": "flag_rule",
+      "id": "flag_rule_01K43E0P6S8T2V4W6X8Y0Z2A4B",
+      "flag_id": "flag_01K43DMGCCK0STXE0EJT2AHQN0",
+      "flag_slug": "advanced-audit-logging",
+      "environment_id": "environment_01K43DGP2ZQ8G5TQ3R5V7XB4E1",
+      "target_type": "organization",
+      "position": 0,
+      "value_type": "boolean",
+      "value": false,
+      "created_at": "2026-10-02T09:12:04.311Z",
+      "updated_at": "2026-10-02T09:30:47.126Z"
+    },
+    "context": {
+      "client_id": "client_07FA3DZGSL941Z4YPH6XGHTY3S",
+      "actor": {
+        "id": "user_01K1C557F5P0P36MJ1HE3GRXBN",
+        "name": "Alex Doe",
+        "source": "dashboard"
+      },
+      "previous_attributes": {
+        "data": {
+          "value": true
+        }
+      }
+    },
+    "created_at": "2026-10-02T09:30:47.171Z"
+  },
+  "topic": "feature_flags.flag_rule.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://workos.com/docs/events",
+    "retrieved": "2026-12-01",
+    "note": "The \"Feature flag rule updated event\" example on WorkOS's Events page (workos.com/docs/events, Feature flag events), exported as printed. 1 value(s) replaced with obvious placeholders: person names and the emails built from them, and where present a domain verification token, an issuer URL or an unspecified IP address."
+  }
+}

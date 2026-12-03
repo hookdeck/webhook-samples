@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "entry": [
+      {
+        "changes": [
+          {
+            "field": "mentions",
+            "value": {
+              "media_id": "17918195224117851"
+            }
+          }
+        ],
+        "id": "17841405726653026",
+        "time": 1520622968
+      }
+    ],
+    "object": "instagram"
+  },
+  "topic": "instagram/mentions",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.facebook.com/documentation/instagram-platform/webhooks/examples",
+    "retrieved": "2026-12-02",
+    "note": "Instagram's example with its trailing `//` notes removed and its one-element top-level `[ ]` unwrapped to the `{object, entry}` object the setup page and the Instagram Messaging page print; every value is as printed."
+  }
+}

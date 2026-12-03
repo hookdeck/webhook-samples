@@ -156,7 +156,7 @@
       "shipperInfo": {
         "contactAndAddress": {
           "contact": {
-            "personName": "John Taylor",
+            "personName": "Example Shipper",
             "phoneNumber": "9876543210",
             "companyName": "FedEx"
           },
@@ -543,6 +543,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.fedex.com/api/content/dam/fedex-com/irc/documentation/dl_TrackingID_Schema.json",
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-02",
+    "note": "FedEx's downloadable tracking schema sample. trackResult.shipperInfo.contactAndAddress.contact.personName replaced with a placeholder; every other value is as printed, including FedEx's own masked (xxxx) and example values."
   }
 }

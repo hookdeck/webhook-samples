@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "virtual_account_deposit.status_changed"
+  },
+  "body": {
+    "type": "DEPOSIT",
+    "status": "deposit_cleared",
+    "transaction_id": "a790d94a-b6f0-42c0-9bfd-7065e4c7b7e9",
+    "virtual_account_id": "b6778167-7a81-49c4-b5ae-e81e701173a9",
+    "participant_code": "PART001",
+    "platform_code": "PLAT001",
+    "amount": "500.00",
+    "currency": "USD",
+    "rail": "wire",
+    "reference": "INV-2026-00417",
+    "originator_name": "Example Originator",
+    "created_at": "2026-09-14T15:13:02Z"
+  },
+  "topic": "virtual_account_deposit.status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/virtual-account-updates#deposit-cleared",
+    "retrieved": "2026-12-01",
+    "note": "originator_name replaced with a placeholder; every other value is as printed."
+  }
+}

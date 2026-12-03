@@ -1,0 +1,85 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "source": {
+      "eventType": "SELLER_PERFORMANCE_NOTIFICATIONS",
+      "eventTime": "2019-02-21T01:01:08.000Z",
+      "eventId": "03d34580-61d4-11ea-9e23-cd38810ff7cd"
+    },
+    "payload": {
+      "partnerId": "123456789",
+      "lastRefreshTs": "2025-09-10 12:52:36 UTC",
+      "ordersApiUrl": "https://developer.walmart.com/",
+      "moreInfoLink": "https://marketplacelearn.walmart.com/guides/Policies%20&%20standards/Performance/Performance-alarms",
+      "supportedLanguages": [
+        "en-US"
+      ],
+      "notificationType": "ALARMS",
+      "enNotification": {
+        "summary": "We have identified 100 orders that need your immediate attention.",
+        "message": "For information on all the orders, please use the following orders api",
+        "poNumberMaxCount": 1000,
+        "alarms": [
+          {
+            "alarmType": "LateOriginScan",
+            "orderCount": 5,
+            "description": "We have noticed that the above shipped orders have not been scanned by the carrier within 48 hours of the shipping confirmation being sent.",
+            "action": "We suggest you contact the carrier as needed to address the delays and verify your tracking information is valid for all your shipments.",
+            "poNumbers": [
+              "123",
+              "456"
+            ]
+          },
+          {
+            "alarmType": "AutoCancelledYday",
+            "orderCount": 5,
+            "description": "We did not receive valid tracking information within 4 calendar days after the Expected Ship Date (ESD), resulting in the automatic cancellation of the above orders.",
+            "action": "Do not ship the above order, as the customer has already been refunded.",
+            "poNumbers": [
+              "123",
+              "456"
+            ]
+          },
+          {
+            "alarmType": "AutoCancelledWarning",
+            "orderCount": 5,
+            "description": "We have not yet received tracking information for the above orders.",
+            "action": "Please upload valid tracking information today or proactively cancel the orders.",
+            "poNumbers": [
+              "123",
+              "456"
+            ]
+          },
+          {
+            "alarmType": "ShippingDueToday",
+            "orderCount": 5,
+            "description": "We have not yet received tracking information for the above orders.",
+            "action": "Please upload valid tracking information today or proactively cancel the orders.",
+            "poNumbers": [
+              "123",
+              "456"
+            ]
+          },
+          {
+            "alarmType": "UnshippedOrders",
+            "orderCount": 5,
+            "description": "We have not yet received tracking information for the above orders.",
+            "action": "Please upload valid tracking information today or proactively cancel the orders.",
+            "poNumbers": [
+              "123",
+              "456"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "topic": "SELLER_PERFORMANCE_NOTIFICATIONS",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.walmart.com/us-marketplace/docs/performance-webhook",
+    "retrieved": "2026-12-01"
+  }
+}

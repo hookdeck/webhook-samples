@@ -4,17 +4,25 @@
   },
   "body": {
     "event": "meeting.started",
-    "event_ts": 1658940994397,
+    "event_ts": 1626230691572,
     "payload": {
-      "account_id": "AbCdEfGh",
+      "account_id": "AAAAAABBBB",
       "object": {
-        "id": "123456789",
-        "uuid": "abcd1234==",
-        "host_id": "xyz987",
+        "id": "1234567890",
+        "uuid": "4444AAAiAAAAAiAiAiiAii==",
+        "host_id": "x1yCzABCDEfg23HiJKl4mN",
+        "host_email": "jchill@example.com",
         "topic": "My Meeting",
-        "type": 2,
-        "start_time": "2026-07-02T10:00:00Z",
-        "timezone": "America/New_York"
+        "type": 8,
+        "start_time": "2021-07-13T21:44:51Z",
+        "timezone": "America/Los_Angeles",
+        "duration": 60,
+        "custom_keys": [
+          {
+            "key": "appointment_id",
+            "value": "APT-12345"
+          }
+        ]
       }
     }
   },
@@ -22,6 +30,6 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developers.zoom.us/docs/api/meetings/events/",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-12-01"
   }
 }

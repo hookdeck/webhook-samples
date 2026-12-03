@@ -1,0 +1,55 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "leave_request_approved",
+    "data": {
+      "id": "de00c577-35a1-4cf2-9fe8-832f18d4c544",
+      "reason": null,
+      "status": "Approved",
+      "comment": "",
+      "approved": true,
+      "end_date": "2025-10-22",
+      "unit_type": "days",
+      "start_date": "2025-10-15",
+      "employee_id": "6902b0f2-f53a-466d-a9a0-073028716a3a",
+      "total_hours": 0,
+      "total_units": 6,
+      "hours_per_day": [
+        {
+          "date": "2025-10-15",
+          "hours": 8
+        },
+        {
+          "date": "2025-10-16",
+          "hours": 8
+        },
+        {
+          "date": "2025-10-17",
+          "hours": 8
+        },
+        {
+          "date": "2025-10-20",
+          "hours": 8
+        },
+        {
+          "date": "2025-10-21",
+          "hours": 8
+        },
+        {
+          "date": "2025-10-22",
+          "hours": 8
+        }
+      ],
+      "leave_category_name": "Annual Leave",
+      "leave_balance_amount": 1000
+    }
+  },
+  "topic": "leave_request_approved",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#leave-request-data",
+    "retrieved": "2026-12-02"
+  }
+}

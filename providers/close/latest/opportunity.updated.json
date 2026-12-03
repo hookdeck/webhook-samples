@@ -28,10 +28,10 @@
       },
       "organization_id": "orga_XbVPx5fFbKlYTz9PW5Ih1XDhViV10YihIaEgMEb6fVW",
       "data": {
-        "contact_name": "Mr. Jones",
-        "user_name": "Joe Kemp",
+        "contact_name": "Example Contact",
+        "user_name": "Example User",
         "value_period": "one_time",
-        "updated_by_name": "Joe Kemp",
+        "updated_by_name": "Example User",
         "date_created": "2019-01-15T12:41:24.496000+00:00",
         "user_id": "user_N6KhMpzHRCYQHdn4gRNIFNN5JExnsrprKA6ekxM63XA",
         "updated_by": "user_N6KhMpzHRCYQHdn4gRNIFNN5JExnsrprKA6ekxM63XA",
@@ -40,9 +40,9 @@
         "status_label": "Won",
         "contact_id": "cont_BwlwYQkIP6AooiXP1CMvc6Zbb5gGh2gPu4dqIDlDrII",
         "status_type": "won",
-        "created_by_name": "Joe Kemp",
+        "created_by_name": "Example User",
         "id": "oppo_8H4sjNso7FyBFaeR3RXi5PMJbilfo0c6UPCxsJtEhCO",
-        "lead_name": "KLine",
+        "lead_name": "Example Lead",
         "date_lost": null,
         "note": "",
         "date_updated": "2019-01-15T12:48:23.392000+00:00",
@@ -66,6 +66,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://developer.close.com/api/resources/webhooks",
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-02",
+    "note": "event.data.contact_name, user_name, updated_by_name, created_by_name and lead_name replaced with placeholders; every other value is as printed in Close's example."
   }
 }

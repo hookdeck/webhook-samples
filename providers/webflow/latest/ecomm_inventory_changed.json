@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "triggerType": "ecomm_inventory_changed",
+    "payload": {
+      "id": "5bfedb42bab0ad90fa7dad39",
+      "quantity": 83,
+      "inventoryType": "finite"
+    }
+  },
+  "topic": "ecomm_inventory_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.webflow.com/data/reference/all-events",
+    "retrieved": "2026-12-01",
+    "note": "Webflow's All Events example with `triggerType` corrected from the printed `ecomm_inventory_changedr` to `ecomm_inventory_changed`, the only value the event's reference page allows. Everything else is as printed."
+  }
+}

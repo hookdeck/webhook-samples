@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "phone.caller_unhold",
+    "event_ts": 1626759486127,
+    "payload": {
+      "account_id": "2TP-coFVSnmyvYZogk8gAg",
+      "object": {
+        "callee": {
+          "extension_type": "user",
+          "extension_number": 810003,
+          "phone_number": "810003",
+          "connection_type": "voip"
+        },
+        "caller": {
+          "extension_id": "52OdSKGSSS-EOyJwQncFvA",
+          "extension_type": "user",
+          "user_id": "kRQpbWO5TV6E7wxEYOKFWw",
+          "timezone": "Asia/Shanghai",
+          "extension_number": 810005,
+          "phone_number": "810005",
+          "device_id": "f7aLLSmqRpiWP0U3U6CaNA",
+          "hardware_device_id": "06__wmlGRIGUnj-gOGT73A",
+          "connection_type": "voip"
+        },
+        "date_time": "2021-07-20T05:38:04Z",
+        "call_id": "6986878782238080581"
+      }
+    }
+  },
+  "topic": "phone.caller_unhold",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/phone/events/",
+    "retrieved": "2026-12-01"
+  }
+}

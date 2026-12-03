@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "eventType": "REJECTED_PAYMENT",
+    "eventData": {
+      "product": {
+        "reference": "MNFY|PAYREF|GENERATED|1687798434397393735",
+        "type": "WEB_SDK"
+      },
+      "amount": 100,
+      "paymentSourceInformation": {
+        "bankCode": "50515",
+        "amountPaid": 40,
+        "accountName": "JANE DOE",
+        "sessionId": "090405230626180003067844645188",
+        "accountNumber": "5141901487"
+      },
+      "transactionReference": "MNFY|85|20230626175354|041855",
+      "created_on": "2023-06-26 17:53:55.0",
+      "paymentReference": "MNFY|PAYREF|GENERATED|1687798434397393735",
+      "paymentRejectionInformation": {
+        "bankCode": "035",
+        "destinationAccountNumber": "7023576853",
+        "bankName": "Wema bank",
+        "rejectionReason": "UNDER_PAYMENT",
+        "expectedAmount": 100
+      },
+      "paymentDescription": "lets pay",
+      "customer": {
+        "name": "Jane Doe",
+        "email": "user1@example.com"
+      }
+    }
+  },
+  "topic": "REJECTED_PAYMENT",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://github.com/Monnify/monnify-dotnet-lib/blob/main/tests/Monnify.Tests/Webhooks/MonnifyWebhookEventDataTests.cs",
+    "retrieved": "2026-12-02",
+    "provenance": "vendor-source",
+    "note": "Body from a test fixture in Monnify's .NET library: the Confluence example without its metaData string, whose unescaped quotes make that example invalid JSON. Names, email addresses and phone numbers replaced with placeholders; every other value is as printed."
+  }
+}

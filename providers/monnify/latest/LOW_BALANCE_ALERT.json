@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "eventType": "LOW_BALANCE_ALERT",
+    "eventData": {
+      "transactionTime": "2025-09-01T23:13:19Z",
+      "merchantCode": "99ZYAFM0F3CY",
+      "walletAccountNumber": "8023759978",
+      "walletBalance": 0,
+      "lowBalanceThreshold": 2000,
+      "currency": "NGN",
+      "description": "Your wallet balance has dropped below the configured threshold. Please fund your account."
+    }
+  },
+  "topic": "LOW_BALANCE_ALERT",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://github.com/Monnify/monnify-dotnet-lib/blob/main/tests/Monnify.Tests/Webhooks/MonnifyWebhookEventDataTests.cs",
+    "retrieved": "2026-12-02",
+    "provenance": "vendor-source",
+    "note": "Body from a test fixture in Monnify's .NET library."
+  }
+}

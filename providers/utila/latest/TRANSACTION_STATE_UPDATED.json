@@ -3,21 +3,21 @@
     "content-type": "application/json"
   },
   "body": {
-    "id": "evt_01HZY...",
-    "vault": "vaults/abc123",
+    "id": "9c683b37-bfb6-42f4-bcaa-1a6f46d3b6f8",
+    "vault": "vaults/3bf247bc8ee2c",
     "type": "TRANSACTION_STATE_UPDATED",
-    "resourceType": "TRANSACTION",
-    "resource": "vaults/abc123/transactions/tx_456",
     "details": {
       "transactionStateUpdated": {
-        "state": "STATE_COMPLETED"
+        "newState": "CONFIRMED"
       }
-    }
+    },
+    "resourceType": "TRANSACTION",
+    "resource": "vaults/3bf247bc8ee2c/transactions/b6e3cd2e8217"
   },
   "topic": "TRANSACTION_STATE_UPDATED",
   "source": {
     "type": "vendor-documentation",
     "url": "https://docs.utila.io/reference/webhooks",
-    "retrieved": "2026-07-29"
+    "retrieved": "2026-12-01"
   }
 }

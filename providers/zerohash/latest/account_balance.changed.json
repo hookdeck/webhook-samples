@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "account_balance.changed"
+  },
+  "body": {
+    "account_group": "N2833C",
+    "account_label": "general",
+    "account_type": "collateral",
+    "asset": "SOL",
+    "balance": "0.01",
+    "movements": [
+      {
+        "account_id": "a33bb05d-7e06-4069-921d-a83deebfc319",
+        "change": "0.01",
+        "movement_id": "c979b77b-80a0-49da-b287-0cc044731954",
+        "movement_timestamp": 1746113199139,
+        "movement_type": "withdrawal_pending",
+        "withdrawal_request_id": "44b23087-8845-4667-9fa8-03b7055dba6b"
+      }
+    ],
+    "participant_code": "PART01",
+    "run_id": "4150535",
+    "run_type": "withdrawal",
+    "timestamp": 1746113199073
+  },
+  "topic": "account_balance.changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/account-balance#withdrawal-movement",
+    "retrieved": "2026-12-01"
+  }
+}

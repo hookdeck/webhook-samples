@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "custom_form_response_submitted",
+    "data": {
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "organisation_id": "c937993f-3573-40a7-a386-9f316b81b94a",
+      "form_id": "d4e5f6a7-b8c9-0123-def0-h45678901234",
+      "form_name": "Performance Review",
+      "member_id": "6902b0f2-f53a-466d-a9a0-073028716a3a",
+      "submitter_id": "5f212c81-9ae3-4267-8845-b3f8bbed10ad",
+      "occurred_at": "2026-05-07T10:30:00.000+00:00"
+    }
+  },
+  "topic": "custom_form_response_submitted",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#custom-form-response-data",
+    "retrieved": "2026-12-02"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "billpayment": [
+      {
+        "user_token": "f8b60f6d-3284-4209-acfc-50f783c0126b",
+        "payment_token": "018b2735-1f42-7367-a700-5f12ba862dc5",
+        "payment_type": "DEBIT_CARD",
+        "amount": "25.58",
+        "processing_date": "2024-09-13",
+        "delivery_date": "2024-09-13",
+        "status": "COMPLETED",
+        "biller": {
+          "token": "22HUr5uWPZoYx",
+          "name": "Example Biller",
+          "address": {
+            "address1": "123 Example Street",
+            "city": "Oakland",
+            "state": "CA",
+            "country": "USA",
+            "zip_code": "95112"
+          }
+        },
+        "created_time": "2024-09-13T04:04:34.757Z",
+        "last_modified_time": "2024-09-13T04:04:34.757Z"
+      }
+    ]
+  },
+  "topic": "billpayment.status.completed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02",
+    "note": "Merchant, biller or funding source names and street addresses replaced with placeholders; every other value is as printed in Marqeta's example."
+  }
+}

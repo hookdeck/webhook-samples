@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "certification_created",
+    "data": {
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "name": "First Aid Certificate",
+      "description": "Basic first aid and CPR certification",
+      "organisation_id": "c937993f-3573-40a7-a386-9f316b81b94a"
+    }
+  },
+  "topic": "certification_created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.employmenthero.com/api-references/webhook#certification-data",
+    "retrieved": "2026-12-02"
+  }
+}

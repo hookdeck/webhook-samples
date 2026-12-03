@@ -1,0 +1,30 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "App free trial started for paid plan",
+    "event": "marketplace.app_trial_by_days_started",
+    "event_ts": 1701659922000,
+    "payload": {
+      "accountId": "QD-l7gVkRrOEou56SKqFzg",
+      "appId": "KngJP4FjT2K-aqnGDzpj6wapp-currency-3",
+      "appName": "Multiple Currency App",
+      "developerAccountId": "MLU9TcHFTL-6YyHeL0oxpQ",
+      "developerUserId": "cH_-istBT5-r3GRaJZtA-A",
+      "email": "user1@example.com",
+      "orderId": "7QVvokzRTZOQsW2cYk-N3A",
+      "planName": "Pro",
+      "trialEndTime": "2024-01-11T03:18:26.000+00:00",
+      "trialStartTime": "2024-01-04T03:18:26.000+00:00",
+      "userId": "S_aQzsl9QFqsGV9cnYoAYA"
+    }
+  },
+  "topic": "marketplace.app_trial_by_days_started",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses"
+  }
+}

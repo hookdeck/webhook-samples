@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "example_event_id",
+    "type": "sandbox.session.stopped",
+    "createdAt": 1750344802000,
+    "payload": {
+      "user": {
+        "id": null
+      },
+      "team": {
+        "id": "team_abc"
+      },
+      "project": {
+        "id": "prj_abc"
+      },
+      "sandbox": {
+        "name": "my-workspace",
+        "currentSessionId": "sbx_session",
+        "currentSnapshotId": "snap_abc",
+        "status": "stopped",
+        "statusUpdatedAt": 1750344801629
+      },
+      "session": {
+        "id": "sbx_session",
+        "status": "stopped",
+        "startedAt": 1750344501629,
+        "stoppedAt": 1750344801629,
+        "stopReason": "timeout",
+        "duration": 300000,
+        "activeCpuDurationMs": 4200,
+        "networkTransfer": {
+          "ingress": 12543852,
+          "egress": 15368
+        }
+      }
+    }
+  },
+  "topic": "sandbox.session.stopped",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://vercel.com/docs/sandbox/lifecycle-webhooks#read-the-payload",
+    "retrieved": "2026-12-01",
+    "note": "Printed on the Sandbox lifecycle webhooks page as a request body \"shortened to the fields in the tables\": real sandbox and session objects carry more fields, and the example has no region. Kept as printed."
+  }
+}

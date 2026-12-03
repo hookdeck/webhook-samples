@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "chargebacktransitions": [
+      {
+        "token": "ff7a326a-cc29-47b8-bcb7-313ccbcceb38",
+        "state": "PREARB_RESPONDED",
+        "previous_state": "PREARBITRATION",
+        "channel": "ISSUER_AUTOMATED",
+        "chargeback_token": "6619bcac-858f-4173-8bd6-d98b8da8ac20",
+        "reason": "ACCEPT_PARTIAL",
+        "transaction_token": "fc43b591-8929-4759-aaa5-299f5d7e7ba3",
+        "created_time": "2024-03-31T20:03:23Z",
+        "last_modified_time": "2024-03-31T20:03:23Z",
+        "type": "prearbitration.responded"
+      }
+    ]
+  },
+  "topic": "chargebacktransition.prearbitration.responded",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

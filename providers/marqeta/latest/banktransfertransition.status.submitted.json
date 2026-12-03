@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "banktransfertransitions": [
+      {
+        "token": "2ad353d8-7596-4380-b60a-07d7d6d66ddd",
+        "bank_transfer_token": "b188c288-433b-4678-8a07-4f142d5a0e49",
+        "status": "SUBMITTED",
+        "reason": "Transfer Submitted",
+        "channel": "API",
+        "created_time": "2024-06-17T04:46:27.943Z",
+        "last_modified_time": "2024-06-17T04:46:27.943Z"
+      }
+    ]
+  },
+  "topic": "banktransfertransition.status.submitted",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

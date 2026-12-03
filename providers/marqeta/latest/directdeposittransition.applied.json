@@ -1,0 +1,46 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "directdeposittransitions": [
+      {
+        "channel": "SYSTEM",
+        "token": "ddt-3HmZLBvdFzFaGytBAUZYxx",
+        "reason": "",
+        "type": "CREDIT",
+        "direct_deposit_token": "3HmZLBvdFzFaGytBAUC49N",
+        "transaction_token": "1289a31b-0000-828e-a728-6d5670410459",
+        "state": "APPLIED",
+        "created_time": "2024-10-22T11:50:26Z",
+        "direct_deposit_account_token": "4882b46f-b410-4f46-af89-1792f6b6e9c2",
+        "last_modified_time": "2024-10-22T17:50:26Z",
+        "amount": "10.00",
+        "settlement_date": "2024-10-22T12:00Z",
+        "user_token": "7be1b227-5c22-4809-8911-ce44c454c8c1",
+        "business_token": "",
+        "standard_entry_class_code": "PPD",
+        "company_name": "Marqeta Inc     ",
+        "company_discretionary_data": "                    ",
+        "company_identification": "3677859007",
+        "company_entry_description": "PAYROLL   ",
+        "individual_identification_number": "123451234512345",
+        "individual_name": "mxaZohYzyNCNyy",
+        "trace_number": "000000000000000",
+        "early_direct_deposit": "false",
+        "originator_status_code": "1",
+        "current_txn_index": "1",
+        "total_txns_count": "3",
+        "nacha_file_creation_time": "202410221648",
+        "nacha_file_id_modifier": "B",
+        "bank": "<bank partner>"
+      }
+    ]
+  },
+  "topic": "directdeposittransition.applied",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "token": "f52318ca-a665-414a-8c48-9cd24b6a175a",
+    "type": "cases.smart.reject",
+    "category": "SmartReject",
+    "name": "3ds",
+    "event_date": "2023-08-06T00:54:38Z",
+    "created_by": "mqd-testing admin1",
+    "created_time": "2023-08-06T00:54:38Z",
+    "reason": "Cannot initiate (10.x) chargeback on a verified VISA transaction.",
+    "case": {
+      "created_time": "2023-08-06T00:54:26Z",
+      "last_modified_time": "2023-08-06T00:54:33Z",
+      "token": "qa04-6446",
+      "type": "DISPUTE",
+      "state": "OPEN_WITH_ACTION_REQUIRED",
+      "dispute_summary": {
+        "original_transaction_token": "f0bc11c3-9df3-4319-87c0-7b815f91472f",
+        "original_transaction_type": "authorization.clearing",
+        "dispute_amount": 105.01,
+        "currency_code": "USD",
+        "dispute_reason": "NOT_AUTHORIZED_CARD_ABSENT",
+        "dispute_state": "NULL",
+        "chargeback_token": "fea7cdca-e0e3-4944-a0e9-8ee4e9f4e80d",
+        "network": "VISA",
+        "network_case_number": "5155606236",
+        "card_token": "6c365970-ece3-48f0-ab72-6b7c8f4d7a27",
+        "cardholder_contact_date": "2023-08-05T00:54:19Z",
+        "provisional_credit_granted": true,
+        "regulation_type": "REG_E"
+      }
+    }
+  },
+  "topic": "cases.smart.reject",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

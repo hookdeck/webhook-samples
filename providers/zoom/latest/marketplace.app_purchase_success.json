@@ -1,0 +1,52 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "description": "Subscription purchase success",
+    "event": "marketplace.app_purchase_success",
+    "event_ts": 1714160960389,
+    "payload": {
+      "accountId": "JhetYswKQdGMBlwOllgs1Q",
+      "appId": "GdHT-XfAQce91V1fR7lxcQ",
+      "appName": "Multiple Currency App",
+      "billingFrequency": "MONTHLY",
+      "discountAmt": 10,
+      "email": "user1@example.com",
+      "nextBillingDate": "2024-02-04T03:18:26.000+00:00",
+      "nextBillingTotalAmt": 98.25,
+      "planName": "Pro",
+      "purchaseDate": "2024-01-04T03:18:26.000+00:00",
+      "quantity": 10,
+      "subTotalAmt": 100,
+      "taxes": [
+        {
+          "amt": 1,
+          "level": "City",
+          "name": "Transit Tax"
+        },
+        {
+          "amt": 1,
+          "level": "City",
+          "name": "Sales Tax"
+        },
+        {
+          "amt": 6.25,
+          "level": "State",
+          "name": "Sales Tax"
+        }
+      ],
+      "totalAmt": 98.25,
+      "totalTax": 8.25,
+      "unitPrice": 10,
+      "userId": "ope8rM5cR1iyp2TrxIRw4A"
+    }
+  },
+  "topic": "marketplace.app_purchase_success",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/distribute/monetization/webhook-payloads/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses"
+  }
+}

@@ -77,7 +77,7 @@
                     "address_verification": {
                       "gateway": {
                         "on_file": {
-                          "street_address": "2000 High St",
+                          "street_address": "123 Example Street",
                           "postal_code": "94601"
                         },
                         "response": {
@@ -148,11 +148,15 @@
           "verification_result": "verified",
           "verification_value_created_by": "issuer_acs"
         },
+        "issuer_script": {
+          "script_type": "PIN_CHANGE",
+          "script_status": "successful"
+        },
         "card_acceptor": {
           "mid": "000000000011111",
           "mcc": "6411",
-          "name": "Aegis Fleet Services",
-          "street_address": "111 Main St",
+          "name": "Example Merchant",
+          "street_address": "123 Example Street",
           "city": "Berkeley",
           "country_code": "USA"
         },
@@ -177,6 +181,7 @@
   "source": {
     "type": "vendor-documentation",
     "url": "https://www.marqeta.com/docs/core-api/event-types",
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-02",
+    "note": "Merchant, biller or funding source names and street addresses replaced with placeholders; every other value is as printed in Marqeta's example."
   }
 }

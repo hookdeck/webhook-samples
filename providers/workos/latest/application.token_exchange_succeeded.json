@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "application.token_exchange_succeeded",
+    "id": "event_01KA8N3Q7V5M2X9R4T6W8Y0ZBD",
+    "data": {
+      "grant_type": "urn:ietf:params:oauth:grant-type:jwt-bearer",
+      "client_id": "client_01HXYZ123456789ABCDEFGHIJ",
+      "user_id": "user_01E4ZCR3C56J083X43JQXF3JK5",
+      "email": "user@example.com",
+      "organization_id": "org_01EHWNCE74X7JSDV0X3SZ3KJNY",
+      "issuer": "https://example.okta.com",
+      "connection_id": "conn_01E4ZCR3C56J083X43JQXF3JK5",
+      "jti": "01HXYZ123456789ABCDEFGHIJ"
+    },
+    "created_at": "2026-11-17T19:07:33.155Z"
+  },
+  "topic": "application.token_exchange_succeeded",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://workos.com/docs/events",
+    "retrieved": "2026-12-01",
+    "note": "The \"Application token exchange succeeded event\" example on WorkOS's Events page (workos.com/docs/events, Application events), exported as printed."
+  }
+}

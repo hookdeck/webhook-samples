@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "instantcardtransfertransitions": [
+      {
+        "token": "transfer_12345",
+        "card_token": "ext_card_12345",
+        "amount": 100.5,
+        "status": "COMPLETE",
+        "created_time": "2025-03-10T14:45:20Z",
+        "last_modified_time": "2025-03-10T14:45:27Z",
+        "program": "my_program"
+      }
+    ]
+  },
+  "topic": "instantcardtransfertransition.complete",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

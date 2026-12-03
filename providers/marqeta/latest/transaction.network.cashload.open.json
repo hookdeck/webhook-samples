@@ -1,0 +1,57 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "transactions": [
+      {
+        "type": "transaction.network.cashload.open",
+        "state": "PENDING",
+        "identifier": "3641",
+        "token": "019bb8f1-12c7-797a-9c61-4dd4c57fd95e",
+        "user_token": "cashloads_sbx_greendot",
+        "acting_user_token": "cashloads_sbx_greendot",
+        "card_token": "cashloads_sbx_greendot_card",
+        "card_product_token": "mq-test-card-product",
+        "gpa": {
+          "currency_code": "USD",
+          "ledger_balance": 2.35,
+          "available_balance": 2.35,
+          "credit_balance": 0.0,
+          "pending_credits": 368.0,
+          "impacted_amount": 0.0,
+          "balances": {
+            "USD": {
+              "currency_code": "USD",
+              "ledger_balance": 2.35,
+              "available_balance": 2.35,
+              "credit_balance": 0.0,
+              "pending_credits": 368.0,
+              "impacted_amount": 0.0
+            }
+          }
+        },
+        "created_time": "2026-01-13T19:59:25Z",
+        "user_transaction_time": "2026-01-13T19:59:25Z",
+        "amount": 12.5,
+        "currency_code": "USD",
+        "network": "GREENDOT",
+        "subnetwork": "GREENDOT",
+        "card": {
+          "last_four": "3910",
+          "metadata": {
+            "my_name_1": "my_value_1",
+            "my_name_2": "my_value_2"
+          }
+        },
+        "digital_wallet_token_transaction_service_provider_info": {}
+      }
+    ]
+  },
+  "topic": "transaction.network.cashload.open",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

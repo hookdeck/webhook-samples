@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "creditaccounttransitions": [
+      {
+        "token": "my_credit_account_transition_token1234",
+        "account_token": "my_credit_account_token1234",
+        "original_status": "UNACTIVATED",
+        "status": "ACTIVE",
+        "created_time": "2023-08-18T20:25:10.408Z"
+      }
+    ]
+  },
+  "topic": "credit.accounttransition.status.activated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

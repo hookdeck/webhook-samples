@@ -1,0 +1,32 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "metadata": {
+      "event_type": "payment.funding.state-change.funded",
+      "event_id": "7f1ff389-7792-4cc5-8ec5-cb2ed6e1f19c",
+      "event_version": "v2",
+      "occurred_at": "2024-01-12T13:00:00Z",
+      "correlation_id": "2d1557e8-17c3-466c-924a-bbc3e91c2a02",
+      "subject_account_id": "krn:partner:global:account:live:HGBY07TR",
+      "recipient_account_id": "krn:partner:global:account:live:LWT2XJSE",
+      "live": true
+    },
+    "payload": {
+      "payment_transaction_id": "krn:payment:us1:transaction:4b8b6350-6b72-42c5-b946-f088adcdc216",
+      "payment_transaction_reference": "partner-transaction-reference-1234",
+      "payment_funding": {
+        "type": "NON_GUARANTEED",
+        "state": "FUNDED",
+        "previous_state": "PENDING"
+      }
+    }
+  },
+  "topic": "payment.funding.state-change.funded",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.klarna.com/acquirer/klarna-network/after-payments/manage-payment-transactions/read-and-update-a-payment-transaction/",
+    "retrieved": "2026-12-02"
+  }
+}

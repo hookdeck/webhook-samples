@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": [
+    {
+      "id": "1573817187330377061717300000",
+      "deploymentId": "dpl_233NRGRjVZX1caZrXWtz5g1TAksD",
+      "source": "build",
+      "host": "my-app-abc123.vercel.app",
+      "timestamp": 1573817187330,
+      "projectId": "gdufoJxB6b9b1fEqr1jUtFkyavUU",
+      "level": "info",
+      "message": "Build completed successfully",
+      "buildId": "bld_cotnkcr76",
+      "type": "stdout",
+      "projectName": "my-app"
+    }
+  ],
+  "topic": "build",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://vercel.com/docs/drains/reference/logs",
+    "retrieved": "2026-12-01",
+    "provenance": "vendor-source",
+    "note": "One member of the two-entry JSON array the Log Drains reference prints for the JSON format, in that documented array envelope; a real delivery can batch several logs of mixed sources. Every value is as printed."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "account.disassociated",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "operator": "admin@example.com",
+      "operator_id": "z8yCxjabcdEFGHfp8uQ",
+      "object": {
+        "id": "abcD3ojfdbjfg",
+        "owner_id": "z8yCxjabcdEFGHfp8uQ",
+        "owner_email": "jchill@example.com"
+      }
+    }
+  },
+  "topic": "account.disassociated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/accounts/events/",
+    "retrieved": "2026-12-01"
+  }
+}

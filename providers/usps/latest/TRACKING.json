@@ -3,21 +3,16 @@
     "content-type": "application/json"
   },
   "body": {
-    "subscriptionId": "a1b2c3d4-...",
+    "subscriptionId": "123456789",
     "subscriptionType": "TRACKING",
-    "timestamp": "2026-07-23T14:32:00Z",
-    "payload": "{\"trackingNumber\":\"9400100000000000000000\",\"status\":\"Delivered\"}",
-    "links": [
-      {
-        "rel": "self",
-        "href": "https://api.usps.com/..."
-      }
-    ]
+    "timestamp": "2024-12-27T19:05:42.747Z",
+    "payload": "{\"trackingNumber\":\"12345678\",\"associatedTrackingNumber\":\"12345678\",\"destinationCity\":\"DETROIT\",\"destinationCountry\":\"US\",\"destinationState\":\"MI\",\"destinationZIPCode\":\"12345\",\"kahalaIndicator\":true,\"mailClass\":\"Priority Mail<SUP>&reg;</SUP>\",\"mailClassCode\":\"PM\",\"mailingDate\":\"2025-02-07\",\"mailType\":\"DM\",\"originCity\":\"ORLANDO\",\"originCountry\":\"US\",\"originState\":\"FL\",\"originZIPCode\":\"67890\",\"services\":[\"USPS Tracking<SUP>&#174;</SUP>\"],\"serviceTypeCode\":\"055\",\"status\":\"Delivered, Front Door/Porch\",\"statusCategory\":\"Accepted\",\"statusSummary\":\"Your item was delivered at the front door or porch at 12:55 pm on February 7, 2025 in DETROIT, MI 12345\",\"uniqueTrackingID\":\"12345678\",\"addressStandardizedCode\":\"01\",\"addressServiceParticipantCode\":\"12345678\",\"ancillaryServiceEndorsement\":\"J\",\"customerReferenceNumber\":[\"123ABC\"],\"deliveryAddress\":\"123 MAIN ST\",\"destinationZIPCodePlus4\":\"1857\",\"electronicFileNumber\":\"9275012345678912345678\",\"impbComplianceReportCode\":\"20\",\"logisticsManagerMailerID\":\"941233312\",\"mailerID\":\"912345678\",\"mailerName\":\"ABC Company\",\"mailOwnerMailerID\":\"941233312\",\"originalTrackingNumber\":\"12345678\",\"postalCode\":\"A0A9A0\",\"productWeight\":\"14.3\",\"startTheClockTimestamp\":\"2025-02-04T14:03:12-05:00\",\"deliveryDateExpectation\":{\"endOfDay\":\"by 5:00 pm\",\"expectedDeliveryDate\":\"2025-02-07\",\"guaranteedDeliveryDate\":\"2025-02-07\",\"guaranteedDetails\":\"MoneyBack Guarantee\",\"predictedDeliveryDate\":\"2025-02-07\",\"predictedDeliverySource\":\"TRP\",\"predictedDeliveryWindowStartTime\":\"12:15pm\",\"predictedDeliveryWindowEndTime\":\"3:15pm\",\"deliveryDateModifiedIndicator\":\"1\"},\"servicesEligibility\":{\"proofOfDeliveryEnabled\":true,\"RREEnabled\":true,\"trackingProofOfDeliveryEnabled\":true},\"trackingEvents\":[{\"acceptanceTypeCategory\":\"Retail Point of Sale\",\"acceptanceTypeCategoryCode\":\"2\",\"actionCode\":\"A\",\"CODAmountDue\":\"50.99\",\"eventCity\":\"DETROIT\",\"eventCode\":\"01\",\"eventCountry\":\"US\",\"eventPartner\":\"SomePartner\",\"eventState\":\"MI\",\"eventTimestamp\":\"2025-02-07T12:55:12-05:00\",\"eventType\":\"Delivered, Front Door/Porch\",\"eventZIPCode\":\"12345\",\"firm\":\"SomeFirm\",\"GMTTimestamp\":\"2025-02-07T17:55:12Z\",\"GMTOffset\":\"-5:00\",\"reasonCode\":\"10\",\"recipientName\":\"John Doe\",\"veriPoint\":true}]}"
   },
   "topic": "TRACKING",
   "source": {
     "type": "vendor-documentation",
-    "url": "https://developers.usps.com/subscriptions-trackingv3r2",
-    "retrieved": "2026-07-29"
+    "url": "https://developers.usps.com/sites/default/files/apidoc_specs/subscriptions-tracking-v3r2_8.yaml",
+    "retrieved": "2026-12-01",
+    "note": "USPS's Detailed Scan Subscription Event example, sent to MID subscriptions with the SCAN_EVENT_EXTRACT filter; it carries subscriptionType TRACKING like the Tracking Subscription Event. The spec prints payload with JSON escapes inside a YAML block; they are undone here and the trailing newline dropped. Every value is as printed, including USPS's own placeholders (John Doe, 123 MAIN ST, ABC Company)."
   }
 }

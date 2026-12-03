@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "source": {
+      "eventType": "DRIVER_STATUS",
+      "eventFilters": null,
+      "eventTime": "2024-09-09T19:03:46.929Z",
+      "eventId": "3dbbd610-6ede-11ef-957a-bf6d1de809fa"
+    },
+    "payload": {
+      "customerOrderId": "100000312331630",
+      "orderStatus": "LOADED",
+      "minDeliverySlotTime": "2024-09-09T23:00:00Z",
+      "deliveryId": "7c24f274-7f86-42f6-919b-e20a76adb4e1",
+      "maxDeliverySlotTime": "2024-09-10T03:00:00Z",
+      "sellerId": "B9B9CE8389BA485EA057D862AB334CD4",
+      "purchaseOrderId": "108925441672969",
+      "driverFirstName": "Example",
+      "driverPhoneNo": "0000000000",
+      "orderPickupReadyTime": "2024-09-09T23:00:00Z",
+      "undeliverableReasons": "",
+      "driverLastName": "Driver",
+      "partnerId": "10900063103",
+      "orderDate": "",
+      "deliveryStatus": "ENROUTE_TO_PICKUP",
+      "actualDeliveryPickupTime": "1725908620304"
+    }
+  },
+  "topic": "DRIVER_STATUS",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.walmart.com/us-marketplace/docs/driver-status-notification",
+    "retrieved": "2026-12-01",
+    "note": "Replaced the driver's first name, last name and phone number with placeholders. Every other value is as printed."
+  }
+}

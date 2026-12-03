@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "messageId": "ASwFMoA2Q5UKw69g3RDbvU",
+    "eventId": "site.created",
+    "eventSchemaVersion": 1,
+    "eventInstanceOriginationDateTime": "2018-04-18T10:02:55Z",
+    "eventData": {
+      "siteId": 123,
+      "name": "ACME Yoga",
+      "description": "A place for all ACME practitioners to refine their yoga-craft.",
+      "logoURL": "https://clients.mindbodyonline.com/studios/ACMEYoga/logo_mobile.png?osv=637207744820527893",
+      "pageColor1": "#000000",
+      "pageColor2": "#000000",
+      "pageColor3": "#000000",
+      "pageColor4": "#000000",
+      "pageColor5": "#000000",
+      "acceptsVisa": true,
+      "acceptsDiscover": false,
+      "acceptsMasterCard": true,
+      "acceptsAmericanExpress": false,
+      "isEmailContactApproved": true,
+      "isSmsPackageEnabled": false,
+      "subscriptionLevel": "Accelerate 2.0",
+      "isActive": true
+    }
+  },
+  "topic": "site.created",
+  "source": {
+    "type": "vendor-source",
+    "url": "https://developers.mindbodyonline.com/WebhooksDocumentation",
+    "retrieved": "2026-12-02",
+    "provenance": "vendor-source",
+    "note": "The Event Base example on the page is the envelope for site.created, with { eventDataObject } in place of eventData. Its eventData here is the Event Data Object printed under the site.created heading. Every value is as printed."
+  }
+}

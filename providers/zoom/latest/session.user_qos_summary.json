@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "session.user_qos_summary",
+    "event_ts": 1673353332744,
+    "payload": {
+      "account_id": "AAAAAABBBB",
+      "object": {
+        "session_id": "gkBE2XmnRJq42wHoMox/5g==",
+        "session_name": "XdafAKX5RXDACJZXv4xR-w",
+        "user": {
+          "id": "16778240",
+          "name": "example",
+          "user_key": "vkgfmFwpQqOftr90XLkeBA",
+          "is_original_host": true,
+          "qos": [
+            {
+              "type": "cpu_usage",
+              "details": {
+                "zoom_min_cpu_usage": "0%",
+                "zoom_avg_cpu_usage": "0%",
+                "zoom_max_cpu_usage": "0%",
+                "system_max_cpu_usage": "0%"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "topic": "session.user_qos_summary",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/qss/events/",
+    "retrieved": "2026-12-01"
+  }
+}

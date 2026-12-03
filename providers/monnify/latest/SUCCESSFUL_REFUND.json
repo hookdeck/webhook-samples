@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "eventType": "SUCCESSFUL_REFUND",
+    "eventData": {
+      "merchantReason": "defective goods",
+      "transactionReference": "MNFY|20190816083102|000021",
+      "completedOn": "14/04/2021 4:24:05 PM",
+      "refundStatus": "COMPLETED",
+      "customerNote": "defects",
+      "createdOn": "14/04/2021 4:23:37 PM",
+      "refundReference": "ref001",
+      "refundAmount": 10.0
+    }
+  },
+  "topic": "SUCCESSFUL_REFUND",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://github.com/Monnify/monnify-dotnet-lib/blob/main/tests/Monnify.Tests/Webhooks/MonnifyWebhookEventDataTests.cs",
+    "retrieved": "2026-12-02",
+    "provenance": "vendor-source",
+    "note": "Body from a test fixture in Monnify's .NET library. The Confluence example prints `\"refundAmount\":10:00`, which is not valid JSON; the library gives 10.00 (serialised here as 10.0)."
+  }
+}

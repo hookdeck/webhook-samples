@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "team_chat.channel_invitation_approval_requested",
+    "event_ts": 1705009616546,
+    "payload": {
+      "object": {
+        "organization": {
+          "org_id": "dsdsd",
+          "org_name": "dsdsd"
+        },
+        "channel": {
+          "channel_id": "C12345678",
+          "channel_name": "Test",
+          "type": 5
+        },
+        "invitee": {
+          "user_id": "",
+          "display_name": "test",
+          "user_email": "user1@example.com",
+          "member_id": "1vRFhZt_2gipkB-SFKkOpnkhWpeSf1wiCPYdRWctkgMaE9NWn66sJouoz8opRcsg"
+        },
+        "inviters": [
+          {
+            "user_id": "",
+            "date_created": "2024-01-11T18:55:26Z",
+            "display_name": "test",
+            "user_email": "",
+            "member_id": "1vRFhZt_2gipkB-SFKkOpnkhWpeSf1wiCPYdRWctkgMaE9NWn66sJouoz8opRcsg"
+          }
+        ],
+        "timestamp": 1705009616546,
+        "type": "to_invitee",
+        "date_time": "2024-01-11T19:55:26Z"
+      }
+    }
+  },
+  "topic": "team_chat.channel_invitation_approval_requested",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/chat/events/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: email addresses"
+  }
+}

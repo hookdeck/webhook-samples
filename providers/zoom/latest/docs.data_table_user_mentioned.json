@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "docs.data_table_user_mentioned",
+    "event_ts": 1626230691572,
+    "payload": {
+      "account_id": "L6dDmGTLSrOHEQxSS0havg",
+      "operator": "admin@example.com",
+      "operator_id": "z8yCxjabcdEFGHfp8uQ",
+      "object": {
+        "file_id": "igZ72fTKRIWUUnhB5cNL1w",
+        "data_table_id": "a4fcf1c04173476cbfa28ce616b2a82a",
+        "row_id": "f26c6910b1b4481bb9c6f6d7de795c21",
+        "primary_key_value": "Apartment",
+        "row_link": "https://docs.zoom.us/database/ALrG-jw0REyjW0K2xLZMww?forceAIChatPage=true&view=66b07486eaec484d85a3707cf66074cb&row=b0681547742a4dccbc068a9dab9f91d4",
+        "mentioned_users": [
+          {
+            "user_id": "uVYdmOGQRs65mfPqPe2YOg",
+            "email": "user@example.com"
+          }
+        ],
+        "file_name": "Project Tracker",
+        "data_table_name": "Project Tracker"
+      }
+    }
+  },
+  "topic": "docs.data_table_user_mentioned",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/canvas/events/",
+    "retrieved": "2026-12-01"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "source": {
+      "eventType": "MCS_RETURN_ORDER_STATUS_UPDATE",
+      "eventFilters": null,
+      "eventTime": "2024-07-04T07:28:12.609Z",
+      "eventId": "f876bb10-39d6-11ef-beff-5db663a3d2a8"
+    },
+    "payload": {
+      "payload": {
+        "orderType": "MARKET_PLACE",
+        "orderLines": [
+          {
+            "purchaseOrderNo": "108913558628108",
+            "salesOrderLineNo": 10001,
+            "lineNo": 1,
+            "quantity": {
+              "measurementValue": 1,
+              "unitOfMeasure": "EACH"
+            },
+            "salesOrderLineId": 1,
+            "faultCategory": "CUSTOMER",
+            "returnReason": "1003",
+            "shipmentId": "ac1a456d-e937-4328-a7df-a5290f2de33b",
+            "orderProduct": {
+              "offerId": {
+                "legacySellerId": "101090674",
+                "legacyItemId": "5344521530",
+                "offerId": "48FD3EAA2CB539B084D00E2F17DFF296"
+              },
+              "sku": "sku-07080832757382",
+              "productName": "Dish Drying Rack, 2-Tier Large Dish Racks with Drainboard, Utensil Holder, Cups Holder"
+            },
+            "lineQuantityInfo": [
+              {
+                "statusDescription": "Market Place Return Initiated",
+                "status": "MARKET_PLACE_RETURN_INITIATED",
+                "statusCode": 1000,
+                "statusQuantity": {
+                  "measurementValue": 1,
+                  "unitOfMeasure": "EACH"
+                }
+              }
+            ]
+          }
+        ],
+        "salesOrderNo": "MreturnsWebhooktest8623F639968",
+        "returnOrderNo": "returnTest001"
+      },
+      "header": {
+        "partnerName": "example-seller",
+        "eventName": "MCS_RETURN_ORDER_CREATED",
+        "partnerId": "10900075044"
+      }
+    }
+  },
+  "topic": "MCS_RETURN_ORDER_STATUS_UPDATE",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.walmart.com/us-marketplace/docs/return-mcs-webhooks",
+    "retrieved": "2026-12-01",
+    "note": "Replaced the test seller's partnerName with a placeholder. Every other value is as printed."
+  }
+}

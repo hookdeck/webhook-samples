@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "digitalwallettoken": [
+      {
+        "token": "b98cb680-2fd4-4c14-aa56-8d05091209d5",
+        "type": "digitalwallettoken.token.checkeligibility",
+        "card_token": null,
+        "user_token": "7be1b227-5c22-4809-8911-ce44c454c8c1",
+        "card": {
+          "card_product_token": null,
+          "pan_reference_id": "my_pan_reference_id_0073",
+          "bin": "123456",
+          "last_four": "7890",
+          "expiry": "MMYY"
+        },
+        "digital_wallet_token": {
+          "token_reference_id": "my_token_reference_id_1600",
+          "token_requestor_name": "Token Requestor Name",
+          "token_requestor_id": "40010030273",
+          "decision": "DECLINED",
+          "reason_code": "Card not found"
+        },
+        "wallet_provider_profile": {
+          "pan_source": "KEY_ENTERED"
+        },
+        "created_time": "2020-07-16T17:41:41Z",
+        "network": "VISA"
+      }
+    ]
+  },
+  "topic": "digitalwallettoken.token.checkeligibility",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "enriched_account_balance.changed"
+  },
+  "body": {
+    "account": {
+      "account_group": "D62RM3",
+      "account_label": "label-3a-taker-140648",
+      "account_type": "available",
+      "asset": "BTC",
+      "balance": "0.0483",
+      "participant_code": "Y254LS"
+    },
+    "direction": "debit",
+    "enrichment_status": "ok",
+    "movements": [
+      {
+        "account_id": "26da431f-33ea-5d03-b87e-d7b4d6114dfa",
+        "change": "-0.00070000",
+        "movement_id": "f4b5d360-19cd-40db-89a6-5ad5a3cbf730",
+        "movement_timestamp": 1790931032489,
+        "movement_type": "final_settlement",
+        "parent_link_id": "aefa9ad5-385b-4b3e-9b20-bd0c3a61325e",
+        "trade_id": "aefa9ad5-385b-4b3e-9b20-bd0c3a61325e"
+      }
+    ],
+    "run_id": "6250341",
+    "run_type": "settlement",
+    "timestamp": 1790931032642,
+    "trades": [
+      {
+        "commission": "0",
+        "commission_asset": "USD",
+        "execution_id": "CV7TVTZQP7RS",
+        "order": {
+          "client_order_id": "taker-1790931021",
+          "limit_price": "49000",
+          "ord_status": "partially_filled",
+          "order_type": "limit",
+          "time_in_force": "good_till_cancel",
+          "trade_match_id": "CV7TVTZQM7RS"
+        },
+        "side": "sell",
+        "symbol": "BTC/USD",
+        "total_notional": "34.30",
+        "trade_price": "49000",
+        "trade_quantity": "0.0007",
+        "transaction_ts": 1790931025796
+      }
+    ],
+    "zrn": "zrn:zh:us:accounts:customer:ccbf84b9-e529-51d0-83f0-27dfb824472e"
+  },
+  "topic": "enriched_account_balance.changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/enriched-account-balance-update#central-limit-order-book-trade",
+    "retrieved": "2026-12-01"
+  }
+}

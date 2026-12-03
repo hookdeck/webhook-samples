@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "uuid": "d22f2a9a-b28d-4f1c-9204-71847a5ab3e8",
+    "event_type": "embedded_member_portal_invitation.created",
+    "resource_type": "Company",
+    "resource_uuid": "a0363916-6461-44f6-8c64-ef67b659da8b",
+    "entity_type": "EmbeddedMemberPortalInvitation",
+    "entity_uuid": "4d536e5d-888a-45e1-8def-13ea2e67ce87",
+    "references": {
+      "invitation_url": "https://partner.payrollmemberportal-demo.com/invitation/INVITATION_TOKEN"
+    },
+    "timestamp": 1773960069
+  },
+  "topic": "embedded_member_portal_invitation.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.gusto.com/embedded-payroll/docs/member-portal-invitation-events",
+    "retrieved": "2026-12-02",
+    "note": "Gusto's printed example is missing the comma after `references`; it was added. The token in `references.invitation_url` was replaced with a placeholder; every other value is as printed."
+  }
+}

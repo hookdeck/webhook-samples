@@ -1,0 +1,46 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "source": {
+      "eventType": "INTENT_TO_CANCEL",
+      "eventFilters": null,
+      "eventTime": "2024-05-08T08:38:59.604Z",
+      "eventId": "6152fd40-0d16-11ef-a1eb-f54123823e1e"
+    },
+    "payload": {
+      "partnerId": "10000680931",
+      "purchaseOrderId": "1805600225946",
+      "customerOrderId": "1594199846496",
+      "orderDate": "2020-07-05T01:05:09+00:00",
+      "estimatedDeliveryDate": "2020-07-17T19:00:00+00:00",
+      "estimatedShipDate": "2020-07-09T03:00:00+00:00",
+      "orderLines": [
+        {
+          "lineNumber": "1",
+          "sku": "9133KHAKIL",
+          "productName": "Healing Hands Purple Label Women's Tori 5-Pocket Scrub Pant",
+          "quantity": {
+            "unitOfMeasure": "EACH",
+            "measurementValue": "1"
+          },
+          "status": "PO Created",
+          "statusDate": "2020-07-17T03:19:55.752+00:00",
+          "shippingProgramType": "TWO_DAY",
+          "shippingMethod": "VALUE",
+          "cancellationReason": "Auto-cancelled due to expiry",
+          "cancelSubReasonCodeDescription": "Used the wrong payment method."
+        }
+      ],
+      "shipNodeType": "SellerFulfilled"
+    }
+  },
+  "topic": "INTENT_TO_CANCEL",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developer.walmart.com/us-marketplace/docs/order-intent-to-cancel-event",
+    "retrieved": "2026-12-01",
+    "note": "Restored the opening quote of `\"source\"` and the comma after `cancellationReason`, both missing from the page's example. Every value is as printed."
+  }
+}

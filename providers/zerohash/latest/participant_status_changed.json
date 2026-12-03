@@ -1,0 +1,18 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-zh-hook-payload-type": "participant_status_changed"
+  },
+  "body": {
+    "participant_code": "ABC123",
+    "participant_status": "approved",
+    "timestamp": 1670958435349,
+    "kyc_attempts": 0
+  },
+  "topic": "participant_status_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.zerohash.com/reference/participant-status-updates#participant-approved",
+    "retrieved": "2026-12-01"
+  }
+}

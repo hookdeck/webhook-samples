@@ -1,0 +1,58 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": {
+      "actor": {
+        "actor_data": {
+          "email": "user1@example.com",
+          "family_name": "User",
+          "given_name": "Example"
+        },
+        "actor_type": "ActivityActorType.LUMOS_USER"
+      },
+      "event_began_at": "2024-02-16T14:06:19.705603",
+      "event_hash": "f9d5af2986701a4a9866b3bc4d5008eaae6602cf519664b28b4cc10ceef1763f99a915bf09468e114f2c893467d63806d62a5f5d7735ed381265654836101d8",
+      "event_metadata": {
+        "access_length": null,
+        "appstore_request_metadata": null,
+        "business_justification": null,
+        "deprovisioned_through_direct_integration": null,
+        "error_message": null,
+        "itsm_ticket_link": null,
+        "operation_trigger": null,
+        "permissions": null,
+        "reason_for_preapproval": null,
+        "success_message": null
+      },
+      "event_type": "ADMIN_UPDATED_APP_ADMINS",
+      "event_type_user_friendly": "Updated App Admins",
+      "outcome": "SUCCEEDED",
+      "targets": [
+        {
+          "target_data": {
+            "app_id": "trains.com",
+            "instance_id": "region/american-southwest",
+            "user_friendly_label": "Train Ticket"
+          },
+          "target_type": "ActivityTargetType.APP_INSTANCE"
+        },
+        {
+          "target_data": {
+            "external_id": "01op0j5njx6uqdw",
+            "name": "Coyotes"
+          },
+          "target_type": "ActivityTargetType.LUMOS_GROUP"
+        }
+      ]
+    }
+  },
+  "topic": "ADMIN_UPDATED_APP_ADMINS",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.lumos.com/integrations/webhooks-itsm-and-manual-tasks/siem-webhooks",
+    "retrieved": "2026-12-02",
+    "note": "The actor's email, given name and family name are replaced with placeholders; every other value is as printed."
+  }
+}

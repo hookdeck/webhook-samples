@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "chargebacktransitions": [
+      {
+        "token": "my_chargeback_transition_11",
+        "state": "PREARBITRATION",
+        "previous_state": "REPRESENTMENT",
+        "channel": "ISSUER",
+        "chargeback_token": "my_chargeback_09",
+        "reason": "Product not received",
+        "transaction_token": "710",
+        "created_time": "2023-10-06T23:07:18Z",
+        "last_modified_time": "2023-10-06T23:07:18Z",
+        "type": "prearbitration"
+      },
+      {
+        "token": "my_chargeback_transition_10",
+        "state": "REPRESENTMENT",
+        "previous_state": "INITIATED",
+        "channel": "ISSUER",
+        "chargeback_token": "my_chargeback_08",
+        "reason": "Product not received",
+        "transaction_token": "708",
+        "created_time": "2023-10-05T23:55:20Z",
+        "last_modified_time": "2023-10-05T23:55:20Z",
+        "type": "representment"
+      }
+    ]
+  },
+  "topic": "chargebacktransition.prearbitration",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://www.marqeta.com/docs/core-api/event-types",
+    "retrieved": "2026-12-02"
+  }
+}

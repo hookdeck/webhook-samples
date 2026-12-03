@@ -1,0 +1,89 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": "phone.caller_call_element_completed",
+    "payload": {
+      "account_id": "TQTvjT52Tmi_wrhASNNOEw",
+      "object": {
+        "call_elements": [
+          {
+            "call_element_id": "20231008-48c1dfd4-91ce-4df5-8495-7c9e33d10869",
+            "call_history_uuid": "20231008-1ac1df2a-912e-d125-8a15-1a1233d10f1a",
+            "call_id": "7018317023722949162",
+            "group_id": "_sj190JDFasa19321_adA7",
+            "connect_type": "internal",
+            "call_type": "general",
+            "direction": "inbound",
+            "hide_caller_id": true,
+            "end_to_end": false,
+            "caller_ext_id": "ATu63--9TjudZetpf4UuQg",
+            "caller_name": "Caller name",
+            "caller_email": "user1@example.com",
+            "caller_employee_id": "102911",
+            "caller_did_number": "+12025550100",
+            "caller_ext_number": "101229",
+            "caller_ext_type": "user",
+            "caller_number_type": "external_pstn",
+            "caller_device_private_ip": "10.0.0.1",
+            "caller_device_public_ip": "203.0.113.10",
+            "caller_device_type": "MAC_Client(6.0.2.33403)",
+            "caller_hardware_device_id": "06__wmlGRIGUnj-gOGT73A",
+            "caller_country_iso_code": "US",
+            "caller_country_code": "1",
+            "caller_site_id": "BpCTBMRARBefUrprildVqw",
+            "caller_department": "web-api1",
+            "caller_cost_center": "cost-center1",
+            "callee_ext_id": "ATu63--9TjudZetpf4UuQg",
+            "callee_name": "Callee name",
+            "callee_did_number": "+12025550100",
+            "callee_ext_number": "101229",
+            "callee_email": "user1@example.com",
+            "callee_employee_id": "102912",
+            "callee_ext_type": "user",
+            "callee_number_type": "external_pstn",
+            "callee_device_private_ip": "10.0.0.2",
+            "callee_device_public_ip": "203.0.113.11",
+            "callee_device_type": "MAC_Client(6.0.2.33403)",
+            "callee_hardware_device_id": "06__wmlGRIGUnj-gOGT73A",
+            "callee_country_iso_code": "US",
+            "callee_country_code": "1",
+            "callee_site_id": "BpCTBMRARBefUrprildVqw",
+            "callee_department": "web-api1",
+            "callee_cost_center": "cost-center1",
+            "start_time": "2023-10-08T16:12:04Z",
+            "answer_time": "2023-10-08T16:12:04Z",
+            "end_time": "2023-10-08T16:12:15Z",
+            "event": "outgoing",
+            "result": "answered",
+            "result_reason": "answered_by_other",
+            "operator_ext_number": "3456",
+            "operator_ext_id": "NN9rA4fZSsScB2YiCqw7Ig",
+            "operator_ext_type": "user",
+            "operator_name": "operator name",
+            "handler_ext_number": "2345",
+            "handler_ext_id": "1129rA4ZSsScB2Yi1as17Ig",
+            "handler_ext_type": "user",
+            "handler_name": "handler name",
+            "recording_id": "c71b360f6e774e3aa101453117b7e1a7",
+            "recording_type": "automatic",
+            "voicemail_id": "6cd2da01bcaa47f58e3250a575c5f2bf",
+            "talk_time": 31,
+            "hold_time": 20,
+            "wait_time": 20
+          }
+        ],
+        "user_id": "IqoQmDRqS-aIoXqV_FZ88w"
+      }
+    },
+    "event_ts": 1623218132807
+  },
+  "topic": "phone.caller_call_element_completed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.zoom.us/docs/api/phone/events/",
+    "retrieved": "2026-12-01",
+    "note": "personal data in the printed example replaced with placeholders: IP addresses, email addresses, phone numbers"
+  }
+}
