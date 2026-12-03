@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "wallet.delegation.revoked"
+  },
+  "body": {
+    "delegation_id": "delegation_af2937b0-9846-4fe7-bfe9-ccc22d935114",
+    "user_id": "user_12345",
+    "revoked_at": "2025-06-01T11:00:00Z"
+  },
+  "topic": "wallet.delegation.revoked",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-wallet-delegation-revoked",
+    "retrieved": "2026-12-03"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "acceptance.payment_session.capture_pending"
+  },
+  "body": {
+    "eventType": "acceptance.payment_session.capture_pending",
+    "eventId": "678j9012-j34g-67i8-f901-971169629555",
+    "timestamp": "2025-06-15T12:20:00Z",
+    "data": {
+      "paymentSession": {
+        "paymentSessionId": "paymentSession_82c879c1-84e1-44ed-a8c2-1ac239cf09ad",
+        "entityId": "entity_af2937b0-9846-4fe7-bfe9-ccc22d935114",
+        "amount": "1.00",
+        "asset": "usdc",
+        "source": {
+          "address": "0xAbC1234567890aBcDeF1234567890AbCdEf123456",
+          "network": "base",
+          "asset": "usdc"
+        },
+        "target": {
+          "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "network": "base"
+        },
+        "autoCapture": false,
+        "expiries": {
+          "authorizationExpiresAt": "2025-12-31T23:59:59.000Z",
+          "captureExpiresAt": "2026-01-15T23:59:59.000Z",
+          "refundExpiresAt": "2026-02-15T23:59:59.000Z"
+        },
+        "status": "capture_pending",
+        "balances": {
+          "capturable": "1.00",
+          "captured": "0",
+          "refundable": "0",
+          "refunded": "0"
+        },
+        "externalReferenceId": "merchant-order-abc123",
+        "metadata": {
+          "customer_id": "cust_12345",
+          "order_reference": "order-67890"
+        },
+        "createdAt": "2025-06-15T12:00:00.000Z",
+        "updatedAt": "2025-06-15T12:20:00.000Z"
+      },
+      "capture": {
+        "captureId": "capture_93d980d2-95f2-55fe-b9d3-2bd340cf10be",
+        "status": "pending",
+        "amount": "1.00",
+        "finalCapture": true,
+        "createdAt": "2025-06-15T12:20:00.000Z",
+        "updatedAt": "2025-06-15T12:20:00.000Z"
+      }
+    }
+  },
+  "topic": "acceptance.payment_session.capture_pending",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-acceptance-payment-session-capture-pending",
+    "retrieved": "2026-12-03"
+  }
+}

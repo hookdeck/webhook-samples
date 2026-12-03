@@ -1,0 +1,37 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "payments.transfers.travel_rule_incomplete"
+  },
+  "body": {
+    "eventID": "123e4567-e89b-12d3-a456-426614174000",
+    "eventType": "payments.transfers.travel_rule_incomplete",
+    "timestamp": "2026-01-01T00:05:00Z",
+    "data": {
+      "transferId": "transfer_af2937b0-9846-4fe7-bfe9-ccc22d935114",
+      "status": "completed",
+      "source": {
+        "accountId": "account_af2937b0-9846-4fe7-bfe9-ccc22d935114",
+        "asset": "usd"
+      },
+      "target": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "network": "base",
+        "asset": "usdc"
+      },
+      "sourceAmount": "103.50",
+      "sourceAsset": "usd",
+      "targetAmount": "100.00",
+      "targetAsset": "usdc",
+      "completedAt": "2025-01-01T00:05:00Z",
+      "createdAt": "2025-01-01T00:00:00Z",
+      "updatedAt": "2025-01-01T00:05:00Z"
+    }
+  },
+  "topic": "payments.transfers.travel_rule_incomplete",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-payments-transfers-travel-rule-incomplete",
+    "retrieved": "2026-12-03"
+  }
+}

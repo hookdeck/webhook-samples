@@ -1,0 +1,64 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "invoicing.invoice.paid"
+  },
+  "body": {
+    "id": "68f7a946db0529ea9b6d3a12",
+    "invoiceNumber": "INV-1234",
+    "contactName": "Example Contact",
+    "contactEmail": "user1@example.com",
+    "contactAddress": {
+      "addressLine1": "1 Example Street",
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "94103"
+    },
+    "dueDate": "2025-01-15T00:00:00Z",
+    "sendDate": "2025-01-01T09:00:00Z",
+    "invoiceDate": "2025-01-01T00:00:00Z",
+    "lineItems": [
+      {
+        "itemName": "Web Development Services",
+        "quantity": 10,
+        "unitPrice": {
+          "value": "100.00",
+          "currency": "USDC"
+        }
+      }
+    ],
+    "totalAmountDue": {
+      "value": "1000.00",
+      "currency": "USDC"
+    },
+    "status": "PAID",
+    "eventType": "invoicing.invoice.paid",
+    "createdAt": "2025-01-01T08:30:00Z",
+    "updatedAt": "2025-01-02T14:22:00Z",
+    "createdBy": "750a84dd-2460-504c-8bb9-f6fa731a2361",
+    "lastUpdatedBy": "750a84dd-2460-504c-8bb9-f6fa731a2361",
+    "entityName": "Acme Corporation",
+    "entityAddress": {
+      "addressLine1": "2 Example Street",
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "94105"
+    },
+    "paymentMethod": {
+      "crypto": {
+        "paymentLinkUrl": "https://pay.coinbase.com/pl_01h8441j23abcd1234567890ef",
+        "paymentLinkId": "68f7a946db0529ea9b6d3a12",
+        "transactionHash": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"
+      }
+    }
+  },
+  "topic": "invoicing.invoice.paid",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/coinbase-business/invoicing-api/webhooks",
+    "retrieved": "2026-12-03",
+    "note": "contactName, contactEmail and both addressLine1 values replaced with placeholders; every other value as printed"
+  }
+}

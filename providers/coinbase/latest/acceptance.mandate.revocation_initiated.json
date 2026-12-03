@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "acceptance.mandate.revocation_initiated"
+  },
+  "body": {
+    "eventId": "523e4567-e89b-12d3-a456-426614174004",
+    "timestamp": "2026-08-21T14:10:00Z",
+    "eventType": "acceptance.mandate.revocation_initiated",
+    "data": {
+      "mandate": {
+        "mandateId": "mandate_82c879c1-84e1-44ed-a8c2-1ac239cf09ad",
+        "asset": "usdc",
+        "source": {
+          "address": "0xAbC1234567890aBcDeF1234567890AbCdEf123456",
+          "network": "base",
+          "asset": "usdc"
+        },
+        "policy": {
+          "maxPerAuthorization": "50.00",
+          "maxPerPeriod": {
+            "amount": "500.00",
+            "period": "month"
+          }
+        },
+        "status": "revocation_pending",
+        "expiresAt": "2027-06-15T12:00:00.000Z",
+        "revocationUrl": "https://payments.coinbase.com/mandates/mandate_82c879c1-84e1-44ed-a8c2-1ac239cf09ad/revoke",
+        "approvedAt": "2025-06-15T12:05:00.000Z",
+        "createdAt": "2025-06-15T12:00:00.000Z",
+        "updatedAt": "2026-08-21T14:10:00.000Z"
+      },
+      "revocation": {
+        "revocationId": "revocation_1a7f2b93-4c5d-4e6f-8a9b-0c1d2e3f4a5b",
+        "mandateId": "mandate_82c879c1-84e1-44ed-a8c2-1ac239cf09ad",
+        "status": "pending",
+        "createdAt": "2026-08-21T14:10:00.000Z",
+        "updatedAt": "2026-08-21T14:10:00.000Z"
+      }
+    }
+  },
+  "topic": "acceptance.mandate.revocation_initiated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-acceptance-mandate-revocation-initiated",
+    "retrieved": "2026-12-03"
+  }
+}

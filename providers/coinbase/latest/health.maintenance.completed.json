@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "health.maintenance.completed"
+  },
+  "body": {
+    "eventType": "health.maintenance.completed",
+    "eventId": "9d3f2b1a-6e4c-4a8b-9f1d-2c7a5e8b4f60",
+    "timestamp": "2026-04-22T04:00:00.000Z",
+    "data": {
+      "service": "payments_acceptance",
+      "operation": "account_linking",
+      "startsAt": "2026-04-22T02:00:00.000Z",
+      "status": "completed",
+      "message": "Maintenance window has completed."
+    }
+  },
+  "topic": "health.maintenance.completed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-health-maintenance-completed",
+    "retrieved": "2026-12-03"
+  }
+}
