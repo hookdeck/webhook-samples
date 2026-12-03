@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "acceptance.top_up_link.funds_added"
+  },
+  "body": {
+    "eventType": "acceptance.top_up_link.funds_added",
+    "eventId": "223e4567-e89b-12d3-a456-426614174001",
+    "timestamp": "2026-09-11T20:08:42Z",
+    "data": {
+      "topUpLinkId": "topUpLink_6f2e9b41-c0f4-4bf8-a4b2-c105f9453a24",
+      "toppedUpAmount": "100.00",
+      "asset": "usdc"
+    }
+  },
+  "topic": "acceptance.top_up_link.funds_added",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-acceptance-top-up-link-funds-added",
+    "retrieved": "2026-12-03"
+  }
+}

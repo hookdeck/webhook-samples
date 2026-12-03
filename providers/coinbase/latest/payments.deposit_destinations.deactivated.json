@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "payments.deposit_destinations.deactivated"
+  },
+  "body": {
+    "eventId": "323e4567-e89b-42d3-a456-426614174002",
+    "eventType": "payments.deposit_destinations.deactivated",
+    "timestamp": "2026-01-01T00:05:00Z",
+    "data": {
+      "depositDestinationId": "depositDestination_cf4958d2-b068-6bf9-da01-eee44f157336"
+    }
+  },
+  "topic": "payments.deposit_destinations.deactivated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-payments-deposit-destinations-deactivated",
+    "retrieved": "2026-12-03"
+  }
+}

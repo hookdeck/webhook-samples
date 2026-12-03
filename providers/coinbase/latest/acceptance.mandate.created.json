@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "acceptance.mandate.created"
+  },
+  "body": {
+    "eventId": "123e4567-e89b-12d3-a456-426614174000",
+    "timestamp": "2025-06-15T12:00:00Z",
+    "eventType": "acceptance.mandate.created",
+    "data": {
+      "mandate": {
+        "mandateId": "mandate_82c879c1-84e1-44ed-a8c2-1ac239cf09ad",
+        "asset": "usdc",
+        "policy": {
+          "maxPerAuthorization": "50.00",
+          "maxPerPeriod": {
+            "amount": "500.00",
+            "period": "month"
+          }
+        },
+        "status": "created",
+        "expiresAt": "2027-06-15T12:00:00.000Z",
+        "url": "https://payments.coinbase.com/mandates/mandate_82c879c1-84e1-44ed-a8c2-1ac239cf09ad",
+        "createdAt": "2025-06-15T12:00:00.000Z",
+        "updatedAt": "2025-06-15T12:00:00.000Z"
+      }
+    }
+  },
+  "topic": "acceptance.mandate.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-acceptance-mandate-created",
+    "retrieved": "2026-12-03"
+  }
+}

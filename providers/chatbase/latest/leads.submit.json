@@ -23,6 +23,6 @@
     "type": "vendor-documentation",
     "url": "https://www.chatbase.co/docs/developer-guides/webhooks",
     "retrieved": "2026-11-17",
-    "note": "Syntax-only conversion: the page prints this body as a JS object literal inside a code comment; keys and strings are quoted, one // comment line and trailing commas are removed, and every value is kept as printed. The email, name, phone and ids are the page's own placeholders."
+    "note": "Syntax-only conversion: the page prints this body as a JS object literal inside a code comment; keys and strings are quoted, one // comment line and trailing commas are removed, and every value is kept as printed except customerEmail, whose placeholder on Chatbase's own domain is replaced with a reserved-domain address. The name, phone and ids are the page's own placeholders."
   }
 }

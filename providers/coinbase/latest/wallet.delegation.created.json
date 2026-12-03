@@ -1,0 +1,18 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "wallet.delegation.created"
+  },
+  "body": {
+    "delegation_id": "delegation_af2937b0-9846-4fe7-bfe9-ccc22d935114",
+    "user_id": "user_12345",
+    "expires_at": "2025-07-01T10:00:00Z",
+    "created_at": "2025-06-01T10:00:00Z"
+  },
+  "topic": "wallet.delegation.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-wallet-delegation-created",
+    "retrieved": "2026-12-03"
+  }
+}

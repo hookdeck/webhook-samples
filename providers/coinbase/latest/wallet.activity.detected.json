@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "wallet.activity.detected"
+  },
+  "body": {
+    "eventId": "123e4567-e89b-12d3-a456-426614174000",
+    "timestamp": "2025-06-01T12:00:00Z",
+    "data": {
+      "network": "base-mainnet",
+      "blockNumber": "12345678",
+      "blockTimestamp": "2025-06-01T11:59:55Z",
+      "transactionHash": "0xabc123def456789012345678901234567890abcdef1234567890abcdef123456",
+      "logIndex": "0",
+      "contractAddress": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "eventName": "Transfer"
+    },
+    "eventType": "wallet.activity.detected"
+  },
+  "topic": "wallet.activity.detected",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-wallet-activity-detected",
+    "retrieved": "2026-12-03"
+  }
+}

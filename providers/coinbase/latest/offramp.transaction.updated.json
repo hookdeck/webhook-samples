@@ -1,0 +1,55 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "offramp.transaction.updated"
+  },
+  "body": {
+    "eventType": "offramp.transaction.updated",
+    "transactionId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "status": "TRANSACTION_STATUS_STARTED",
+    "asset": "ETH",
+    "network": "ethereum",
+    "sellAmount": {
+      "currency": "USD",
+      "value": "5.00"
+    },
+    "total": {
+      "currency": "USD",
+      "value": "5.00"
+    },
+    "minimumTotal": {
+      "currency": "USD",
+      "value": "5.00"
+    },
+    "subtotal": {
+      "currency": "USD",
+      "value": "5.00"
+    },
+    "coinbaseFee": {
+      "currency": "USD",
+      "value": "5.00"
+    },
+    "exchangeRate": {
+      "currency": "USD",
+      "value": "5.00"
+    },
+    "unitPrice": {
+      "currency": "USD",
+      "value": "5.00"
+    },
+    "fromAddress": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+    "toAddress": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "createdAt": "2025-09-02T02:34:13Z",
+    "updatedAt": "2025-09-02T02:40:00Z",
+    "txHash": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890",
+    "redirectUrl": "https://partner.com/offramp/complete",
+    "paymentMethod": "ACH_BANK_ACCOUNT",
+    "partnerUserRef": "example_user_ref"
+  },
+  "topic": "offramp.transaction.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-offramp-transaction-updated",
+    "retrieved": "2026-12-03"
+  }
+}

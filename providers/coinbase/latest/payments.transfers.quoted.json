@@ -1,0 +1,36 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "payments.transfers.quoted"
+  },
+  "body": {
+    "eventID": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+    "eventType": "payments.transfers.quoted",
+    "timestamp": "2025-01-01T00:00:00Z",
+    "data": {
+      "transferId": "transfer_af2937b0-9846-4fe7-bfe9-ccc22d935114",
+      "status": "quoted",
+      "createdAt": "2025-01-01T00:00:00Z",
+      "expiresAt": "2025-01-01T00:15:00Z",
+      "source": {
+        "accountId": "account_af2937b0-9846-4fe7-bfe9-ccc22d935114",
+        "asset": "usd"
+      },
+      "sourceAmount": "103.50",
+      "sourceAsset": "usd",
+      "target": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "network": "base",
+        "asset": "usdc"
+      },
+      "targetAmount": "100.00",
+      "targetAsset": "usdc"
+    }
+  },
+  "topic": "payments.transfers.quoted",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-payments-transfers-quoted",
+    "retrieved": "2026-12-03"
+  }
+}

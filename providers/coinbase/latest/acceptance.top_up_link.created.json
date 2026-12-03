@@ -1,0 +1,32 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "acceptance.top_up_link.created"
+  },
+  "body": {
+    "eventType": "acceptance.top_up_link.created",
+    "eventId": "123e4567-e89b-12d3-a456-426614174000",
+    "timestamp": "2026-09-11T20:00:00Z",
+    "data": {
+      "topUpLink": {
+        "topUpLinkId": "topUpLink_6f2e9b41-c0f4-4bf8-a4b2-c105f9453a24",
+        "topUpAmount": "100.00",
+        "asset": "usdc",
+        "orderTotalAmount": "130.45",
+        "redirectUrl": "https://www.example-merchant.com/checkout/return?orderId=701-3358192-4471016&sig=8a3f",
+        "customerDisplay": {
+          "merchantName": "Example Merchant"
+        },
+        "topUpUrl": "https://pay.coinbase.com/top-up/topUpLink_6f2e9b41-c0f4-4bf8-a4b2-c105f9453a24",
+        "expiresAt": "2026-09-12T20:00:00Z",
+        "createdAt": "2026-09-11T20:00:00Z"
+      }
+    }
+  },
+  "topic": "acceptance.top_up_link.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-acceptance-top-up-link-created",
+    "retrieved": "2026-12-03"
+  }
+}

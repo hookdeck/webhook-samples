@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "health.maintenance.scheduled"
+  },
+  "body": {
+    "eventType": "health.maintenance.scheduled",
+    "eventId": "9d3f2b1a-6e4c-4a8b-9f1d-2c7a5e8b4f60",
+    "timestamp": "2026-04-21T14:32:00.000Z",
+    "data": {
+      "service": "payments_acceptance",
+      "operation": "account_linking",
+      "startsAt": "2026-04-22T02:00:00.000Z",
+      "expectedDurationSeconds": 7200,
+      "status": "scheduled",
+      "message": "Scheduled maintenance window."
+    }
+  },
+  "topic": "health.maintenance.scheduled",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-health-maintenance-scheduled",
+    "retrieved": "2026-12-03"
+  }
+}

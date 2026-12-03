@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "checkout.payment.failed"
+  },
+  "body": {
+    "id": "69163c762331ed43dc64a6ef",
+    "url": "https://payments.coinbase.com/payment-links/pl_01k9zdrbdeezj98vaqaxrfare0",
+    "amount": "100.00",
+    "currency": "USDC",
+    "network": "base",
+    "address": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+    "description": "Payment for order #12345",
+    "eventType": "checkout.payment.failed",
+    "expiresAt": "2026-12-31T23:59:59Z",
+    "failRedirectUrl": "https://example.com/failed",
+    "metadata": {
+      "customerId": "cust_abc123",
+      "orderId": "12345"
+    },
+    "status": "FAILED",
+    "createdAt": "2025-11-13T20:15:49.329Z",
+    "updatedAt": "2025-11-13T20:15:49.329Z"
+  },
+  "topic": "checkout.payment.failed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/coinbase-business/checkout-apis/webhooks",
+    "retrieved": "2026-12-03"
+  }
+}

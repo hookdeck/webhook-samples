@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "health.status.updated"
+  },
+  "body": {
+    "eventType": "health.status.updated",
+    "eventId": "9d3f2b1a-6e4c-4a8b-9f1d-2c7a5e8b4f60",
+    "timestamp": "2026-04-21T14:32:00.000Z",
+    "data": {
+      "service": "payments_acceptance",
+      "operation": "payment_session_capture",
+      "status": "major_outage",
+      "startedAt": "2026-04-21T14:30:00.000Z",
+      "message": "Elevated error rates observed."
+    }
+  },
+  "topic": "health.status.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-health-status-updated",
+    "retrieved": "2026-12-03"
+  }
+}

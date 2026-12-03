@@ -1,0 +1,44 @@
+{
+  "headers": {
+    "content-type": "application/json",
+    "x-event-type": "payments.transfers.completed"
+  },
+  "body": {
+    "eventID": "a1b2c3d4-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
+    "eventType": "payments.transfers.completed",
+    "timestamp": "2025-01-01T00:05:00Z",
+    "data": {
+      "transferId": "transfer_af2937b0-9846-4fe7-bfe9-ccc22d935114",
+      "status": "completed",
+      "createdAt": "2025-01-01T00:00:00Z",
+      "completedAt": "2025-01-01T00:05:00Z",
+      "source": {
+        "accountId": "account_af2937b0-9846-4fe7-bfe9-ccc22d935114",
+        "asset": "usd"
+      },
+      "sourceAmount": "103.50",
+      "sourceAsset": "usd",
+      "target": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "network": "base",
+        "asset": "usdc"
+      },
+      "targetAmount": "100.00",
+      "targetAsset": "usdc",
+      "details": {
+        "onchainTransactions": [
+          {
+            "transactionHash": "0x1d9006a308aebef4e7b22563ce4c8f2716f965a7c9ac6cdc2ce25ea4e75708d9",
+            "network": "base"
+          }
+        ]
+      }
+    }
+  },
+  "topic": "payments.transfers.completed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.cdp.coinbase.com/api-reference/v2/webhooks/webhook-payments-transfers-completed",
+    "retrieved": "2026-12-03"
+  }
+}
