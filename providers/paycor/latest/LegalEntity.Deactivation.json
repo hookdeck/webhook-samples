@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "LegalEntity.Deactivation",
+    "EventId": "d4e7cc8f-4f66-566b-9d38-fde8g73e1c509",
+    "TenantId": 939466,
+    "LegalEntityId": 282443,
+    "ExtendedProperties": {
+      "Status": "Completed"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "282443",
+      "Url": "/v1/legalEntities/282443"
+    }
+  },
+  "topic": "LegalEntity.Deactivation",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Distributed.Update",
+    "EventId": "cc9c3ef0-025e-4f20-82de-d646282d7522",
+    "LegalEntityId": 314087,
+    "ItemId": "3613c44f-a266-0000-0000-00004f1a0100",
+    "ExtendedProperties": {},
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "76a51786-9d6d-0000-0000-0000e7ca0400",
+      "Url": "/v1/Employees/76a51786-9d6d-0000-0000-0000e7ca0400/PreProcessedCheckData/5a9cd5ec-560f-0000-0000-0000e7ca0400"
+    }
+  },
+  "topic": "Employee.Distributed.Update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

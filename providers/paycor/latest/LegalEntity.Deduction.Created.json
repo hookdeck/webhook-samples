@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "LegalEntity.Deduction.Created",
+    "EventId": "cc9c3ef0-025e-4f20-82de-d646282d7522",
+    "LegalEntityId": 72271,
+    "ItemId": "3613c44f-a266-0000-0000-00004f1a0100",
+    "ExtendedProperties": {
+      "name": "xyz"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "72271",
+      "Url": "/v1/legalentities/72271/deductions"
+    }
+  },
+  "topic": "LegalEntity.Deduction.Created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

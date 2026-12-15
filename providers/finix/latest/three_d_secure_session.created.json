@@ -1,0 +1,41 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "event_CqEsCa65CkWZS985ZUc85b",
+    "system_generated_idempotency_id": "mK2NR11jPqwWUoNXAUnkyf",
+    "type": "created",
+    "entity": "three_d_secure_session",
+    "occurred_at": "2026-10-03T17:55:03.609628Z",
+    "_embedded": {
+      "three_d_secure_sessions": [
+        {
+          "id": "3d_secure_session_qqfEsTQDPhjb3htdDyabLB",
+          "created_at": "2026-10-03T17:55:01.592199Z",
+          "updated_at": "2026-10-03T17:55:01.592201Z",
+          "3d_secure_authentication": null,
+          "3d_secure_authentication_session_id": null,
+          "3d_secure_authentication_url": null,
+          "3d_secure_version": null,
+          "amount": 1000,
+          "authentication_type": null,
+          "currency": "USD",
+          "failure_code": null,
+          "failure_message": null,
+          "merchant_id": "MUxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "payment_instrument_id": null,
+          "redirect_url": "https://finix.com",
+          "state": "PENDING",
+          "tags": {}
+        }
+      ]
+    }
+  },
+  "topic": "three_d_secure_session.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

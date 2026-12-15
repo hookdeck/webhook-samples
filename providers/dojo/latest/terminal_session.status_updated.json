@@ -1,0 +1,32 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "evt_hnnHxIKR_Uy6bhZCusCltw",
+    "event": "terminal_session.status_updated",
+    "accountId": "acc_example",
+    "createdAt": "2026-06-08T13:07:41.8667859Z",
+    "data": {
+      "terminalSessionId": "ts_vpwd4ooAPEqyNAQe4z89WQ",
+      "state": "Authorized",
+      "terminalId": "tm_9b2c1d9b2c1d",
+      "createdAt": "2026-06-08T13:07:30.0000000Z",
+      "updatedAt": "2026-06-08T13:07:41.0000000Z",
+      "expireAt": "2026-06-08T13:12:30.0000000Z",
+      "sessionType": "Payment",
+      "paymentIntentId": "pi_vpwd4ooAPEqyNAQe4z89WQ",
+      "paymentDetails": {
+        "cardScheme": "Visa",
+        "maskedPan": "476173******0119",
+        "authCode": "123456"
+      }
+    }
+  },
+  "topic": "terminal_session.status_updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.dojo.tech/development-resources/webhooks",
+    "retrieved": "2026-12-15"
+  }
+}

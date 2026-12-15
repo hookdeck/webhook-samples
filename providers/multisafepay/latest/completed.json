@@ -1,0 +1,115 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "amount": 100,
+    "amount_refunded": 0,
+    "completed": "2026-09-04T11:46:33",
+    "costs": [
+      {
+        "amount": 0.6,
+        "description": "2.9 % For Visa CreditCards Transactions (min 0.6)",
+        "transaction_id": 13816765,
+        "type": "SYSTEM"
+      }
+    ],
+    "created": "2026-09-04T11:46:33",
+    "currency": "EUR",
+    "custom_info": {
+      "custom_1": null,
+      "custom_2": null,
+      "custom_3": null
+    },
+    "customer": {
+      "address1": "Neherkade",
+      "address2": null,
+      "city": "Gravenhage",
+      "cocnumber": null,
+      "company_name": null,
+      "country": "NL",
+      "country_name": "Netherlands",
+      "email": "user1@example.com",
+      "first_name": "Testperson-nl",
+      "house_number": "XI",
+      "last_name": "Approved",
+      "locale": "nl_NL",
+      "phone1": "0000000000",
+      "phone2": null,
+      "state": null,
+      "zip_code": "2521VA"
+    },
+    "description": "Test Order Description",
+    "fastcheckout": "NO",
+    "financial_status": "completed",
+    "items": null,
+    "modified": "2026-09-04T11:46:33",
+    "order_id": "apitool_144088240",
+    "payment_details": {
+      "account_holder_name": "sada",
+      "account_id": null,
+      "acquirer_reference_number": "24347496247000000326103",
+      "authorization_code": "007615",
+      "card_acceptor_id": "1001001",
+      "card_acceptor_location": "Brusell",
+      "card_acceptor_name": "Test; winkel Demoshop; me",
+      "card_additional_response_data": {
+        "address_verification_result": "N",
+        "cavv_results_code": "2"
+      },
+      "card_authentication_details": {
+        "flow": "non-3ds"
+      },
+      "card_authentication_result": {
+        "chargeback_liability": "UNKNOWN"
+      },
+      "card_entry_mode": "UNKNOWN",
+      "card_expiry_date": "4210",
+      "card_funding": "C",
+      "card_product": "MCS",
+      "card_product_type": 1,
+      "card_program": "MCC",
+      "card_verification_result": "M",
+      "external_transaction_id": "624709958958",
+      "issuer_bin": "411111",
+      "issuer_country_code": "US",
+      "last4": "1111",
+      "mcc": "5995",
+      "payment_account_reference": "V0010013822055663018841627710",
+      "recurring_flow": null,
+      "recurring_id": "998156387459303072",
+      "recurring_model": null,
+      "response_code": "00",
+      "scheme_reference_id": "0326090411463493",
+      "type": "VISA"
+    },
+    "payment_methods": [
+      {
+        "account_holder_name": "sada",
+        "amount": 100,
+        "card_expiry_date": "4210",
+        "currency": "EUR",
+        "description": "Test Order Description",
+        "external_transaction_id": "624709958958",
+        "payment_description": "Visa",
+        "status": "completed",
+        "type": "VISA"
+      }
+    ],
+    "reason": "Approval and completed successfully",
+    "reason_code": "1000",
+    "related_transactions": null,
+    "status": "completed",
+    "transaction_id": 1788515193100858,
+    "var1": null,
+    "var2": null,
+    "var3": null
+  },
+  "topic": "completed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.multisafepay.com/docs/webhook",
+    "retrieved": "2026-12-15",
+    "note": "Customer email and phone replaced with placeholders; every other value is as printed."
+  }
+}

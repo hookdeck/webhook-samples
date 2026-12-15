@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "LegalEntity.WorkLocation.Modified.V2",
+    "EventId": "ED7DB1F3-53D4-F011-8195-000D3ACFF334",
+    "TenantId": 895349,
+    "LegalEntityId": 200189,
+    "ItemId": "5f19f987-9202-47fb-822a-2479dc201f7a",
+    "ExtendedProperties": {},
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "5f19f987-9202-47fb-822a-2479dc201f7a",
+      "Url": "/v2/legalentities/200189/worklocations/5f19f987-9202-47fb-822a-2479dc201f7a"
+    }
+  },
+  "topic": "LegalEntity.WorkLocation.Modified.V2",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

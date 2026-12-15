@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "created",
+    "entity": "payout_profile",
+    "occurred_at": "2022-08-05T18:46:47.488477",
+    "_embedded": {
+      "payout_profiles": [
+        {
+          "updated_at": "2022-08-05T11:46:46.52Z",
+          "created_at": "2022-08-05T11:46:46.52Z",
+          "id": "POcH2wdvF4PeWrXGnbAJPSv",
+          "linked_type": "MERCHANT",
+          "type": "NET",
+          "net": {
+            "frequency": "DAILY",
+            "submission_delay_days": 0,
+            "payment_instrument_id": "PIpASJx8hRMFQBGNuio3rCtu",
+            "rail": "STANDARD"
+          },
+          "linked_id": "MUbhZFeuSc8jGY3xPZ79VPFg",
+          "tags": {}
+        }
+      ]
+    }
+  },
+  "topic": "payout_profile.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

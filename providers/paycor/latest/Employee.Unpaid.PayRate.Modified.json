@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Unpaid.PayRate.Modified",
+    "EventId": "9067c1f3-c12e-4c74-b54f-f203f23dff60",
+    "LegalEntityId": 297346,
+    "ItemId": "9e54aee6-bc66-0000-0000-00007f3a0100",
+    "ExtendedProperties": {
+      "name": "xyz"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "9e54aee6-bc66-0000-0000-00007f3a0100",
+      "Url": "/v1/employees/333fe96e-6579-0000-0000-000082890400/unpaidPayrates"
+    }
+  },
+  "topic": "Employee.Unpaid.PayRate.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

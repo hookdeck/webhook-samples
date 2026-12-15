@@ -1,0 +1,57 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "created",
+    "entity": "identity",
+    "occurred_at": "2020-04-29T20:31:03.097",
+    "_embedded": {
+      "identitys": [
+        {
+          "application": "APt9MknRZxiDMkeReFPMdr7R",
+          "updated_at": "2020-04-29T20:31:03.01Z",
+          "created_at": "2020-04-29T20:31:03.01Z",
+          "id": "IDppsgZn6k8WZxsYH4y7yTQJ",
+          "entity": {
+            "title": null,
+            "first_name": null,
+            "last_name": null,
+            "email": null,
+            "business_name": null,
+            "business_type": null,
+            "doing_business_as": null,
+            "phone": null,
+            "business_phone": null,
+            "personal_address": null,
+            "business_address": null,
+            "mcc": null,
+            "dob": null,
+            "max_transaction_amount": 0,
+            "amex_mid": null,
+            "discover_mid": null,
+            "url": null,
+            "annual_card_volume": 0,
+            "has_accepted_credit_cards_previously": false,
+            "incorporation_date": null,
+            "principal_percentage_ownership": null,
+            "short_business_name": null,
+            "ownership_type": null,
+            "tax_authority": null,
+            "tax_id_provided": false,
+            "business_tax_id_provided": false,
+            "default_statement_descriptor": null
+          },
+          "identity_roles": [],
+          "tags": {}
+        }
+      ]
+    }
+  },
+  "topic": "identity.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

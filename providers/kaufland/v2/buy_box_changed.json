@@ -1,0 +1,128 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event_name": "buy_box_changed",
+    "resource": "/buybox?id_product=362524873&condition=new",
+    "id_message": "b8f3d2e7a4c9b6f3a8d2c9e1b4a7f6d3",
+    "storefront": "de",
+    "payload": {
+      "buy_box_change": "won",
+      "id_product": 362524873,
+      "condition": "new",
+      "timestamp": "2026-07-02T16:27:14+02:00",
+      "eans": [
+        "0194252013212",
+        "194252013212"
+      ],
+      "winner_offer": {
+        "seller": {
+          "pseudonym": "My Shop"
+        },
+        "prices": {
+          "total_price": {
+            "amount": 90400,
+            "currency_code": "EUR"
+          },
+          "sales_price": {
+            "amount": 89900,
+            "currency_code": "EUR"
+          },
+          "shipping_cost": {
+            "amount": 500,
+            "currency_code": "EUR"
+          }
+        },
+        "delivery_time": {
+          "min": 1,
+          "max": 3
+        }
+      },
+      "seller_offer": {
+        "rank": 1,
+        "id_unit": 28374940,
+        "id_offer": "MY-SKU-12345",
+        "seller": {
+          "pseudonym": "My Shop"
+        },
+        "prices": {
+          "total_price": {
+            "amount": 90400,
+            "currency_code": "EUR"
+          },
+          "sales_price": {
+            "amount": 89900,
+            "currency_code": "EUR"
+          },
+          "shipping_cost": {
+            "amount": 500,
+            "currency_code": "EUR"
+          }
+        },
+        "delivery_time": {
+          "min": 1,
+          "max": 3
+        }
+      },
+      "offers": [
+        {
+          "rank": 1,
+          "id_unit": 28374940,
+          "id_offer": "MY-SKU-12345",
+          "seller": {
+            "pseudonym": "My Shop"
+          },
+          "prices": {
+            "total_price": {
+              "amount": 90400,
+              "currency_code": "EUR"
+            },
+            "sales_price": {
+              "amount": 89900,
+              "currency_code": "EUR"
+            },
+            "shipping_cost": {
+              "amount": 500,
+              "currency_code": "EUR"
+            }
+          },
+          "delivery_time": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        {
+          "rank": 2,
+          "seller": {
+            "pseudonym": "Competitor Shop"
+          },
+          "prices": {
+            "total_price": {
+              "amount": 90600,
+              "currency_code": "EUR"
+            },
+            "sales_price": {
+              "amount": 90000,
+              "currency_code": "EUR"
+            },
+            "shipping_cost": {
+              "amount": 600,
+              "currency_code": "EUR"
+            }
+          },
+          "delivery_time": {
+            "min": 2,
+            "max": 4
+          }
+        }
+      ]
+    }
+  },
+  "topic": "buy_box_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://sellerapi.kaufland.com/?page=push-notifications",
+    "retrieved": "2026-12-15"
+  }
+}

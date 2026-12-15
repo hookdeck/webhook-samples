@@ -1,0 +1,36 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "updated",
+    "entity": "file",
+    "occurred_at": "2022-05-23T17:46:42.19914",
+    "_embedded": {
+      "files": [
+        {
+          "updated_at": "2022-05-23T17:46:37.42Z",
+          "platform_id": "PLoMxXWbqwEMT5N1upSaNUbJ",
+          "created_at": "2022-05-23T17:46:37.42Z",
+          "id": "FILE_iJRMCzdVJhcNy7UrFbGfxS",
+          "linked_type": "MERCHANT",
+          "display_name": "Example Drivers License",
+          "type": "DRIVERS_LICENSE_FRONT",
+          "linked_to": "MUifDy2jYyjedn4Uqydoe3bt",
+          "application_id": "APt9MknRZxiDMkeReFPMdr7R",
+          "status": "UPLOADED",
+          "tags": {
+            "key_1": "value_1"
+          }
+        }
+      ]
+    }
+  },
+  "topic": "file.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15",
+    "note": "People's names, emails, phone numbers, street addresses and public IP addresses replaced with placeholders; every other value is as printed."
+  }
+}

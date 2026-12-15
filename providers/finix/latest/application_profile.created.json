@@ -1,0 +1,32 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "event_7eAz5GUWUGa9sGcToi1Xk3",
+    "system_generated_idempotency_id": "7eAz5GUWUGa9sGcToi1Xk3",
+    "type": "created",
+    "entity": "application_profile",
+    "occurred_at": "2025-12-05T15:27:40.285921482",
+    "_embedded": {
+      "application_profiles": [
+        {
+          "id": "PP8P6TKwhQFFTz7MMqskzTJn",
+          "created_at": "2025-12-05T15:27:39.86Z",
+          "updated_at": "2025-12-05T15:27:39.86Z",
+          "application": "APt9MknRZxiDMkeReFPMdr7R",
+          "card_present_fee_profile": null,
+          "fee_profile": null,
+          "risk_profile": "RPpCkzumM6AYti5pTHsV6xpp",
+          "tags": {}
+        }
+      ]
+    }
+  },
+  "topic": "application_profile.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/integrating-into-webhooks",
+    "retrieved": "2026-12-15"
+  }
+}

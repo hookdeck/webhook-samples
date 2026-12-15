@@ -1,0 +1,47 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "updated",
+    "entity": "compliance_form",
+    "occurred_at": "2020-04-26T22:58:30.584",
+    "_embedded": {
+      "compliance_form": [
+        {
+          "id": "cf_bnbTxfRrTSXqgJXzQRWLJg",
+          "type": "PCI_SAQ_A",
+          "state": "COMPLETED",
+          "created_at": "2021-08-15T18:26:56.15Z",
+          "updated_at": "2021-07-15T15:26:56.15Z",
+          "due_at": "2021-11-13T15:26:56.15Z",
+          "linked_to": "MUp9MoCwY8DfZimXT9MvHZQZ",
+          "linked_type": "MERCHANT",
+          "pci_saq_a": {
+            "name": "Jane Doe",
+            "signed_at": "2022-03-18T16:42:55Z",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_6)",
+            "ip_address": "203.0.113.113",
+            "is_accepted": true,
+            "title": "CTO"
+          },
+          "files": {
+            "unsigned_file": "FILE_bp7p9XbxjY5jAdeHoU4KNJ",
+            "signed_file": "FILE_iJRMCzdVJhcNy7UrFbGfxS"
+          },
+          "valid_from": "2022-03-18T18:26:56.15Z",
+          "valid_until": "2023-03-18T18:26:56.15Z",
+          "compliance_form_template": "cft_5LiJc2v8yooDdUeEKUYPGD",
+          "tags": {}
+        }
+      ]
+    }
+  },
+  "topic": "compliance_form.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15",
+    "note": "People's names, emails, phone numbers, street addresses and public IP addresses replaced with placeholders; every other value is as printed."
+  }
+}

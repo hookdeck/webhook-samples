@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event_name": "own_brand_rank_changed",
+    "resource": "/similar-products/groups/01a144d0-9791-702c-9f0f-8dfff1ba1d18",
+    "id_message": "c4d9e2f7a1b3c8d6e5f4a2b9c7d1e3f8",
+    "storefront": "de",
+    "payload": {
+      "event": "own_brand_rank_changed",
+      "group_id": "01a144d0-9791-702c-9f0f-8dfff1ba1d18",
+      "storefront": "de",
+      "rank_type": "price_rank",
+      "old_rank": 1,
+      "new_rank": 8,
+      "occurred_at": "2026-10-20T11:15:00Z"
+    }
+  },
+  "topic": "own_brand_rank_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://sellerapi.kaufland.com/?page=push-notifications",
+    "retrieved": "2026-12-15"
+  }
+}

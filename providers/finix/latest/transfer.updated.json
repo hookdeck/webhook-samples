@@ -1,0 +1,44 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "updated",
+    "entity": "transfer",
+    "occurred_at": "2020-04-29T20:31:30.669",
+    "_embedded": {
+      "transfers": [
+        {
+          "idempotency_id": null,
+          "amount": 1700,
+          "trace_id": "2ca70113-603e-4d53-ad7f-5e0b9dd9bf6c",
+          "fee": 10,
+          "destination": null,
+          "raw": null,
+          "created_at": "2020-04-29T20:31:25.22Z",
+          "source": "PIpq2hk6zckVC1K9wWDyXo9o",
+          "merchant": "MU8cK5f1oVNeYBDHAPzuGYDe",
+          "merchant_identity": "IDq8UsBpPsZuoJSnRu2rtobk",
+          "type": "DEBIT",
+          "tags": {},
+          "statement_descriptor": "FIN*FINIX",
+          "ready_to_settle_at": "2020-04-29T20:31:30.56Z",
+          "application": "APt9MknRZxiDMkeReFPMdr7R",
+          "updated_at": "2020-04-29T20:31:30.55Z",
+          "subtype": "API",
+          "messages": [],
+          "currency": "USD",
+          "id": "TR789pK8mWPhciw5ycSo8FP8",
+          "state": "SUCCEEDED",
+          "device": "DVjCQ7BnGSprL4wXFu1idmGR"
+        }
+      ]
+    }
+  },
+  "topic": "transfer.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

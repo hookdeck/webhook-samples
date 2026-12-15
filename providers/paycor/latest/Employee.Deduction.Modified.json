@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Deduction.Modified",
+    "EventId": "af6f02b1-bd21-495b-906a-b257d910809f",
+    "LegalEntityId": 200189,
+    "ItemId": "a88090e7-648b-0000-0000-0000fd0d0300",
+    "ExtendedProperties": {},
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "a88090e7-648b-0000-0000-0000fd0d0300",
+      "Url": "/v1/employees/b68853b4-95e1-0000-0000-0000fd0d0300/deductions/a88090e7-648b-0000-0000-0000fd0d0300"
+    }
+  },
+  "topic": "Employee.Deduction.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

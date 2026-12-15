@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "event_ZtxBEW1GkXyxEBkMe9u6FT",
+    "system_generated_idempotency_id": "pA6CRrhEMouVzk7tRCThMa",
+    "type": "updated",
+    "entity": "three_d_secure_session",
+    "occurred_at": "2026-10-03T17:55:38.423911Z",
+    "_embedded": {
+      "three_d_secure_sessions": [
+        {
+          "id": "3d_secure_session_qqfEsTQDPhjb3htdDyabLB",
+          "created_at": "2026-10-03T17:55:01.592199Z",
+          "updated_at": "2026-10-03T17:55:36.993541Z",
+          "3d_secure_authentication": {
+            "cardholder_authentication": "REDACTED",
+            "electronic_commerce_indicator": "AUTHENTICATED",
+            "transaction_id": "b146df97-b54a-478c-816f-4762b96b34cb"
+          },
+          "3d_secure_authentication_session_id": "tds_mastercard_8415025c557b",
+          "3d_secure_authentication_url": null,
+          "3d_secure_version": "2.2.0",
+          "amount": 1000,
+          "authentication_type": "FRICTIONLESS",
+          "currency": "USD",
+          "failure_code": null,
+          "failure_message": null,
+          "merchant_id": "MUxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "payment_instrument_id": null,
+          "redirect_url": "https://finix.com",
+          "state": "SUCCEEDED",
+          "tags": {}
+        }
+      ]
+    }
+  },
+  "topic": "three_d_secure_session.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

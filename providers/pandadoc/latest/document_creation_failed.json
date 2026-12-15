@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": [
+    {
+      "event": "document_creation_failed",
+      "data": {
+        "id": "ptSNky6J4Q8yDh3QKwa7fZ",
+        "error": {
+          "type": "validation_error",
+          "detail": "Role for form field with name='userName' is not provided in payload"
+        }
+      }
+    }
+  ],
+  "topic": "document_creation_failed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.pandadoc.com/reference/webhooks-overview",
+    "retrieved": "2026-12-15"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "id": "event_example_001",
+      "type": "cardPayment.settled",
+      "attributes": {
+        "createdAt": "2026-09-18T10:30:00"
+      },
+      "relationships": {
+        "cardPayment": {
+          "data": {
+            "id": "payment_example_001",
+            "type": "CardPayment"
+          }
+        }
+      }
+    },
+    "included": [
+      {
+        "id": "payment_example_001",
+        "type": "CardPayment",
+        "attributes": {
+          "currency": "USD",
+          "amounts": {
+            "authorized": 10000,
+            "settled": 10000,
+            "adjusted": 0,
+            "reversed": 0,
+            "refundAuthorized": 0,
+            "refunded": 0
+          }
+        }
+      }
+    ]
+  },
+  "topic": "cardPayment.settled",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.getanchor.co/docs/card-payment-events",
+    "retrieved": "2026-12-15"
+  }
+}

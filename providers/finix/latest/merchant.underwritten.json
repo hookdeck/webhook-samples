@@ -1,0 +1,46 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "underwritten",
+    "entity": "merchant",
+    "occurred_at": "2020-04-26T21:55:06.626",
+    "_embedded": {
+      "merchants": [
+        {
+          "card_expiration_date_required": false,
+          "settlement_enabled": false,
+          "mid": null,
+          "merchant_name": "Finix Flowers",
+          "created_at": "2020-04-26T21:54:59.43Z",
+          "processing_enabled": false,
+          "mcc": "4900",
+          "processor": "DUMMY_V1",
+          "creating_transfer_from_report_enabled": false,
+          "merchant_profile": "MPqeLbCjQ6VZ8mKTX95UM6WC",
+          "tags": {
+            "key_2": "value_2"
+          },
+          "card_cvv_required": false,
+          "application": "APt9MknRZxiDMkeReFPMdr7R",
+          "updated_at": "2020-04-26T21:55:01.90Z",
+          "identity": "ID6TZEVtE3TGH9ZDwb8iUhsE",
+          "processor_details": {
+            "api_key": "secretValue"
+          },
+          "id": "MU8dkjSmic4f91v8Xo34s5bf",
+          "onboarding_state": "APPROVED",
+          "verification": "VI9zYAozYep9xjookT7ZEtw7",
+          "gross_settlement_enabled": false
+        }
+      ]
+    }
+  },
+  "topic": "merchant.underwritten",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

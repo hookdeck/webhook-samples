@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "LegalEntity.Activation",
+    "EventId": "cba6bb7e-3e55-455a-8c27-ecd9e7c2b498",
+    "TenantId": 939466,
+    "LegalEntityId": 282443,
+    "ExtendedProperties": {
+      "Status": "Completed"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "282443",
+      "Url": "/v1/legalEntities/282443"
+    }
+  },
+  "topic": "LegalEntity.Activation",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

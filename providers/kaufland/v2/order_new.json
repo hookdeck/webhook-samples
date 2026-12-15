@@ -1,0 +1,18 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event_name": "order_new",
+    "resource": "/orders/123456789/",
+    "id_message": "393b6341da2bbeb7bdb27c579fe4b4eb",
+    "storefront": "de",
+    "payload": []
+  },
+  "topic": "order_new",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://sellerapi.kaufland.com/?page=push-notifications",
+    "retrieved": "2026-12-15"
+  }
+}

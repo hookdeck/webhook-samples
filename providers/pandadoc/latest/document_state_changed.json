@@ -1,0 +1,79 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": [
+    {
+      "event": "document_state_changed",
+      "data": {
+        "id": "eHCjisfzWydzJnbqnBbvAj",
+        "name": "My document for webhooks testing",
+        "date_created": "2024-03-18T15:55:03.090372Z",
+        "date_modified": "2024-03-18T16:26:46.286951Z",
+        "expiration_date": "2024-05-17T16:26:45.583270Z",
+        "autonumbering_sequence_name": null,
+        "created_by": {
+          "id": "uHfzrB4Goai39ZkxDRLpMo",
+          "email": "user1@example.com",
+          "first_name": "Test",
+          "last_name": "Test",
+          "avatar": null,
+          "membership_id": "vk5aRcJG4RTd2J83wNGFT5"
+        },
+        "metadata": {},
+        "tokens": [],
+        "fields": [],
+        "products": [],
+        "pricing": {
+          "tables": [],
+          "quotes": [],
+          "merge_rules": []
+        },
+        "total": "130",
+        "tags": [],
+        "status": "document.completed",
+        "recipients": [
+          {
+            "id": "8KAZvGRL3W4u44a4fyDoeH",
+            "first_name": "John",
+            "last_name": "Doe",
+            "email": "john.doe@example.com",
+            "recipient_type": "signer",
+            "has_completed": true,
+            "role": "Client",
+            "roles": [
+              "Client"
+            ],
+            "type": "recipient",
+            "shared_link": "https://app.pandadoc.com/document/15d4b481384b652a298530ddc7023bfc07a67d59"
+          }
+        ],
+        "sent_by": {
+          "id": "uHfzrB4Goai39ZkxDRLpMo",
+          "email": "user1@example.com",
+          "first_name": "Test",
+          "last_name": "Test",
+          "avatar": null,
+          "membership_id": "vk5aRcJG4RTd2J83wNGFT5"
+        },
+        "grand_total": {
+          "amount": "130.00",
+          "currency": "USD"
+        },
+        "template": {
+          "id": "A9VkDBdjqn3HvRx7zyME3n",
+          "name": "My template for webhooks testing"
+        },
+        "version": "2",
+        "linked_objects": []
+      }
+    }
+  ],
+  "topic": "document_state_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.pandadoc.com/reference/webhooks-overview",
+    "retrieved": "2026-12-15",
+    "note": "The PandaDoc address in created_by/sent_by is replaced with user1@example.com; every other value is as printed."
+  }
+}

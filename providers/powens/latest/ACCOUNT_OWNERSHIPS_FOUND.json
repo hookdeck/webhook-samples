@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id_account": 12345,
+    "id_connection": 1234,
+    "id_user": 123,
+    "id_connector_source": 1234,
+    "name": "Compte ch\u00e8que",
+    "bank_name": "Bank",
+    "multiple_holders": true,
+    "calculated": [],
+    "usage": "PRIV",
+    "parties": [
+      {
+        "role": "holder",
+        "identity": {
+          "is_user": true,
+          "full_name": "DOE John"
+        }
+      },
+      {
+        "role": "co_holder",
+        "identity": {
+          "is_user": false,
+          "full_name": "DOE Jane"
+        }
+      }
+    ],
+    "identifications": [
+      {
+        "scheme_name": "iban",
+        "identification": "FR7600000000000000000000000"
+      }
+    ],
+    "id_webhook_data": 19038
+  },
+  "topic": "ACCOUNT_OWNERSHIPS_FOUND",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.powens.com/api-reference/products/data-aggregation/account-ownerships",
+    "retrieved": "2026-12-15"
+  }
+}

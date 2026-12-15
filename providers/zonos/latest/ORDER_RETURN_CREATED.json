@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "eventType": "ORDER_RETURN_CREATED",
+    "orderReturnId": "order_return_[ID]"
+  },
+  "topic": "ORDER_RETURN_CREATED",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://zonos.com/docs/supply-chain/webhooks/event-types",
+    "retrieved": "2026-12-15"
+  }
+}

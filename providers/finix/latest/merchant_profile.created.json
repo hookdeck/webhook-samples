@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "created",
+    "entity": "merchant_profile",
+    "occurred_at": "2020-04-26T21:54:59.692",
+    "_embedded": {
+      "merchant_profiles": [
+        {
+          "application": "APt9MknRZxiDMkeReFPMdr7R",
+          "updated_at": "2020-04-26T21:54:59.42Z",
+          "fee_profile": null,
+          "risk_profile": "RPdj5gVcv959LkmXK1tZ6gYW",
+          "created_at": "2020-04-26T21:54:59.42Z",
+          "id": "MPqeLbCjQ6VZ8mKTX95UM6WC",
+          "tags": {}
+        }
+      ]
+    }
+  },
+  "topic": "merchant_profile.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

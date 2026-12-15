@@ -1,0 +1,165 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "order_[ID]",
+    "mode": "LIVE",
+    "type": "CHECKOUT",
+    "accountOrderNumber": "[ACCOUNT_ORDER_NUMBER]",
+    "status": "CANCELED",
+    "trackingNumbers": [
+      "[TRACKING_NUMBER]"
+    ],
+    "zonosOrderId": "100001",
+    "amountSubtotals": {
+      "items": 199.98,
+      "shipping": 22.71,
+      "duties": 12.5,
+      "taxes": 8.4,
+      "fees": 2,
+      "variance": 0
+    },
+    "createdAt": 1721751537.104,
+    "currencyCode": "USD",
+    "root": {
+      "id": "root_[ID]",
+      "exchangeRates": [
+        {
+          "rate": 1,
+          "sourceCurrencyCode": "USD",
+          "targetCurrencyCode": "USD",
+          "type": "GUARANTEED",
+          "expiresAt": 1721837937.104
+        }
+      ]
+    },
+    "items": [
+      {
+        "id": "item_[ID]",
+        "sku": "SKU-1",
+        "productId": "product_1",
+        "amount": 199.98,
+        "quantity": 1,
+        "name": "Product 1",
+        "metadata": [
+          {
+            "key": "color",
+            "value": "black"
+          }
+        ]
+      }
+    ],
+    "parties": [
+      {
+        "id": "party_[ID]",
+        "type": "DESTINATION",
+        "person": {
+          "companyName": "[COMPANY_NAME]",
+          "firstName": "[FIRST_NAME]",
+          "lastName": "[LAST_NAME]",
+          "email": "[EMAIL]",
+          "phone": "[PHONE]"
+        },
+        "location": {
+          "line1": "[ADDRESS_LINE1]",
+          "line2": "[ADDRESS_LINE2]",
+          "line3": null,
+          "locality": "[LOCALITY]",
+          "administrativeArea": "[ADMINISTRATIVE_AREA]",
+          "administrativeAreaCode": "NY",
+          "postalCode": "[POSTAL_CODE]",
+          "countryCode": "US"
+        }
+      }
+    ],
+    "landedCosts": [
+      {
+        "id": "landed_cost_[ID]",
+        "appliedAdjustments": [
+          {
+            "amount": -5,
+            "type": "ITEM",
+            "adjustment": {
+              "amount": -5,
+              "name": "Promo",
+              "type": "PROMO_CODE"
+            }
+          }
+        ],
+        "currencyCode": "USD",
+        "duties": [
+          {
+            "amount": 12.5,
+            "currencyCode": "USD",
+            "description": "Duty",
+            "formula": "10%",
+            "item": {
+              "productId": "product_1",
+              "id": "item_[ID]"
+            },
+            "note": null,
+            "payee": {
+              "id": "party_[ID]"
+            },
+            "payor": {
+              "id": "party_[ID]"
+            },
+            "type": "DUTY"
+          }
+        ],
+        "fees": [],
+        "landedCostGuaranteeCode": "ZONOS",
+        "method": "DDP",
+        "amountSubtotals": {
+          "discounts": 5
+        },
+        "shipmentRating": {
+          "amount": 22.71,
+          "displayName": "UPS Worldwide Economy",
+          "serviceLevelCode": "ups.worldwide_economy"
+        },
+        "taxes": [
+          {
+            "amount": 8.4,
+            "currencyCode": "USD",
+            "description": "Tax",
+            "formula": "8%",
+            "item": {
+              "productId": "product_1",
+              "id": "item_[ID]"
+            },
+            "note": null,
+            "payee": {
+              "id": "party_[ID]"
+            },
+            "payor": {
+              "id": "party_[ID]"
+            },
+            "type": "ITEM"
+          }
+        ]
+      }
+    ],
+    "metadata": [
+      {
+        "key": "source",
+        "value": "checkout"
+      }
+    ],
+    "references": [
+      {
+        "key": "referenceId",
+        "value": "[REFERENCE_ID]"
+      }
+    ],
+    "orderId": "12345-100001",
+    "orderStatus": "IGLOBAL_ORDER_CANCELLED"
+  },
+  "topic": "ORDER_CANCELED",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://zonos.com/docs/supply-chain/webhooks/event-types",
+    "retrieved": "2026-12-15"
+  }
+}

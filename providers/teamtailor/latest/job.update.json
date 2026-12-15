@@ -1,0 +1,36 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "payload": {
+      "event_name": "job.update",
+      "data": {
+        "id": "2",
+        "type": "jobs",
+        "attributes": {
+          "title": "IT Designer 1",
+          "body": "<p>Job description...</p>",
+          "company-name": "Teamtailor",
+          "cover-letter-requirement": "cover_letter_optional",
+          "created-at": "2023-02-08T10:10:13.611+01:00",
+          "employment-level": "none",
+          "employment-type": "none",
+          "human-status": "archived",
+          "internal": false,
+          "remote-status": "none",
+          "status": "archived",
+          "tags": [],
+          "updated-at": "2023-02-22T22:10:48.705+01:00"
+        }
+      }
+    },
+    "signature": "YzU1N2FhOTUwMjlkNTFiMGM5NjIxNTEyODc5NGY5ZjgxZWNkMmNkZTZhNmIxYmI2YmM3NmVmYmQ1ZGZiMDg0Zg=="
+  },
+  "topic": "job.update",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://partner.teamtailor.com/company_webhooks/",
+    "retrieved": "2026-12-15"
+  }
+}

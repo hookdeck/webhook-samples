@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Created",
+    "EventId": "e8cc9552-0a79-4c44-8358-fcdd8cf9c741",
+    "TenantId": 851966,
+    "LegalEntityId": 770137,
+    "ItemId": "5441d21d-4ef7-4530-b77f-99ac0a281065",
+    "ExtendedProperties": {},
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "5441d21d-4ef7-4530-b77f-99ac0a281065",
+      "Url": "/v2/employees/5441d21d-4ef7-4530-b77f-99ac0a281065"
+    }
+  },
+  "topic": "Employee.Created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

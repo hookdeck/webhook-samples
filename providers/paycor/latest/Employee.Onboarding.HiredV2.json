@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Onboarding.HiredV2",
+    "EventId": "539c35b5-6b6e-4f97-8963-1e1faaf4f589",
+    "LegalEntityId": 314171,
+    "ItemId": "b886a5b4-1cfd-4535-aefa-a04fce897835",
+    "ExtendedProperties": {},
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "b886a5b4-1cfd-4535-aefa-a04fce897835",
+      "Url": "/v1/newHire/b886a5b4-1cfd-4535-aefa-a04fce897835/newHireDetails"
+    }
+  },
+  "topic": "Employee.Onboarding.HiredV2",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

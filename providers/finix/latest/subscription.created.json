@@ -1,0 +1,60 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "_embedded": {
+      "subscriptions": [
+        {
+          "id": "subscription_copEkMmqfLWCWKmeeYMHS",
+          "amount": 10000,
+          "billing_interval": "MONTHLY",
+          "buyer_details": {
+            "identity_id": "ID6amvTdNjRdURDbCTTyxEx5",
+            "instrument_id": "PIjnnsBNnCajSooZ9rXveJPy",
+            "requested_delivery_methods": []
+          },
+          "canceled_via": null,
+          "created_at": "2025-05-23T15:00:30.64Z",
+          "currency": "USD",
+          "expires_at": null,
+          "first_charge_at": "2025-05-23T15:00:30.00Z",
+          "linked_to": "MUvqJqiS4LFnpXFNLZ61XyWY",
+          "linked_type": "MERCHANT",
+          "next_billing_date": {
+            "day": 23,
+            "month": 5,
+            "year": 2025
+          },
+          "nickname": "My awesome subscription",
+          "start_subscription_at": "2025-05-23T00:00:00.000Z",
+          "state": "ACTIVE",
+          "subscription_details": {
+            "collection_method": "BILL_AUTOMATICALLY",
+            "discount_phase_details": null,
+            "send_invoice": false,
+            "send_receipt": false,
+            "trial_details": null
+          },
+          "subscription_link_id": null,
+          "subscription_phase": "EVERGREEN",
+          "subscription_plan_id": "subscription_plan_cH2u4Dz6nY4hCMTWAGNyd",
+          "tags": {},
+          "total_billing_intervals": null,
+          "updated_at": "2025-05-23T15:00:44.43Z"
+        }
+      ]
+    },
+    "entity": "subscription",
+    "id": "event_hYHpCmi19T9pmcc65vrtYg",
+    "occurred_at": "2025-05-23T15:01:11.134482181",
+    "system_generated_idempotency_id": "4K9BCzgFetumnw4JGat7r5",
+    "type": "created"
+  },
+  "topic": "subscription.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

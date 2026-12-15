@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Schedule.Created",
+    "EventId": "d4b83a0a-d682-45cd-8fed-047ad64077f3",
+    "LegalEntityId": 200189,
+    "ItemId": "1a2cfb61-8528-ef11-9141-0050569f27b8",
+    "ExtendedProperties": {
+      "StartDateTime": "6/12/2024 6:31:26 AM",
+      "EndDateTime": "6/12/2024 6:31:26 AM",
+      "BeforeStartTimeInMinutes": "60",
+      "AfterEndTimeInMinutes": "60"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "1a2cfb61-8528-ef11-9141-0050569f27b8",
+      "Url": "/v1/employees/b68853b4-95e1-0000-0000-0000fd0d0300/schedules&startDate=06-12-2024&endDate=06-12-2024"
+    }
+  },
+  "topic": "Employee.Schedule.Created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

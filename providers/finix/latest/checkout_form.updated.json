@@ -1,0 +1,80 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "_embedded": {
+      "checkout_forms": [
+        {
+          "additional_details": {
+            "cart_return_url": "https://www.store.com/return",
+            "collect_billing_address": false,
+            "collect_email": true,
+            "collect_name": true,
+            "collect_phone": false,
+            "collect_shipping_address": false,
+            "expiration_in_minutes": 5,
+            "expired_session_url": "https://store.com/expired",
+            "receipt_requested_delivery_methods": [
+              {
+                "destinations": [
+                  "2348765431"
+                ],
+                "type": "SMS"
+              }
+            ],
+            "send_receipt": false,
+            "success_return_url": "https://www.store.com/success",
+            "terms_of_service_url": "https://store.com/tos"
+          },
+          "allowed_payment_methods": [
+            "PAYMENT_CARD",
+            "BANK_ACCOUNT"
+          ],
+          "amount_details": {
+            "amount_breakdown": null,
+            "amount_type": "FIXED",
+            "currency": "USD",
+            "max_amount": null,
+            "min_amount": null,
+            "total_amount": 100
+          },
+          "application_id": "APt9MknRZxiDMkeReFPMdr7R",
+          "attempt_level_two_level_three_payment": false,
+          "branding": {
+            "accent_color": "#FF0000",
+            "brand_color": "#FF0000",
+            "button_font_color": null,
+            "icon": "https://imgur.com/icon",
+            "logo": "https://imgur.com/logo",
+            "logo_alternative_text": "logo alternative text checkout forms"
+          },
+          "buyer_details": null,
+          "created_at": "2025-05-28T15:09:38.033578Z",
+          "id": "checkout_form_cH1DJQBurc6rQuLoeNo5T",
+          "items": [],
+          "link_expires_at": "2025-05-28T15:14:37.989286Z",
+          "link_url": "https://link.qa-payments-checkout.com/at7e0I",
+          "merchant_id": "MUgYWVgcdD9k3Yn4LXzVfSrp",
+          "nickname": "My first checkout form",
+          "payment_frequency": "ONE_TIME",
+          "split_transfers": [],
+          "state": "ACTIVE",
+          "tags": {},
+          "updated_at": "2025-05-29T15:09:38.033578Z"
+        }
+      ]
+    },
+    "entity": "checkout_form",
+    "id": "event_qkCAR4nF8QERmgAaR3J6XN",
+    "occurred_at": "2025-05-28T15:09:38.869384444",
+    "system_generated_idempotency_id": "2oqqVoCWLuV9oVFxcVxwB1",
+    "type": "updated"
+  },
+  "topic": "checkout_form.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}
