@@ -1,0 +1,57 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "event_FnJWFomvbQ7yRw8insj1Cj",
+    "system_generated_idempotency_id": "7849EPiVUN9dknfmPoctE6",
+    "type": "updated",
+    "entity": "instrument",
+    "occurred_at": "2023-03-03T17:31:01.465843",
+    "_embedded": {
+      "instruments": [
+        {
+          "bin": "558958",
+          "created_at": "2023-03-03T17:30:59.89Z",
+          "instrument_type": "PAYMENT_CARD",
+          "type": "PAYMENT_CARD",
+          "enabled": true,
+          "issuer_country": "USA",
+          "updated_at": "2023-03-03T17:30:59.89Z",
+          "last_four": "0770",
+          "identity": "IDgunZo34JyNvTS9reKioqsy",
+          "fingerprint": "FPR8ZBEUoxa9M1QsAXcaus21E",
+          "expiration_month": 9,
+          "currency": "USD",
+          "id": "PI6k4Agaeh8rSCaruVosqttY",
+          "brand": "VISA",
+          "disabled_code": null,
+          "address": {
+            "line1": "123 Example St",
+            "line2": null,
+            "city": "San Francisco",
+            "region": "CA",
+            "postal_code": "94105",
+            "country": null
+          },
+          "address_verification": "POSTAL_CODE_AND_STREET_MATCH",
+          "created_via": "API",
+          "security_code_verification": "MATCHED",
+          "disabled_message": null,
+          "card_type": "CREDIT",
+          "tags": {},
+          "expiration_year": 2027,
+          "application": "APt9MknRZxiDMkeReFPMdr7R",
+          "name": "Jane Doe"
+        }
+      ]
+    }
+  },
+  "topic": "instrument.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15",
+    "note": "People's names, emails, phone numbers, street addresses and public IP addresses replaced with placeholders; every other value is as printed."
+  }
+}

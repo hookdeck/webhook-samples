@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.HSAAccount.Modified",
+    "EventId": "f48aefe8-4091-40f3-b3d0-bf7eb0607697",
+    "LegalEntityId": 23426,
+    "ItemId": "67f24511-2355-0000-0000-0000825b0000",
+    "ExtendedProperties": {
+      "name": "xyz"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "67f24511-2355-0000-0000-0000825b0000",
+      "Url": "/v1/employees/743f42cd-ac1f-0000-0000-0000825b0000/HSAaccounts"
+    }
+  },
+  "topic": "Employee.HSAAccount.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

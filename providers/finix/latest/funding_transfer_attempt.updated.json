@@ -1,0 +1,37 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "event_UmJfdGa2EPhcGiDdvmUTyf",
+    "system_generated_idempotency_id": "tWshA2ni3ypPgsEfA38UQb",
+    "type": "updated",
+    "entity": "funding_transfer_attempt",
+    "occurred_at": "2025-01-27T22:08:58.270890776",
+    "_embedded": {
+      "funding_transfer_attempts": [
+        {
+          "amount": 1000,
+          "failure_code": null,
+          "settlement_id": "STcGZxCTCbYNH3k37tCYS8K",
+          "created_at": "2025-01-27T22:07:39.33Z",
+          "failure_message": null,
+          "merchant_id": "MU7BWj3Cd6jcnVZyAy7CvHAE",
+          "application_id": "APt9MknRZxiDMkeReFPMdr7R",
+          "instrument_id": "PIbqJ7wCitPGJbXTcWLn9n8",
+          "updated_at": "2025-01-27T22:07:41.11Z",
+          "funding_transfer_id": null,
+          "currency": "USD",
+          "id": "funding_transfer_attempt_pgELRUBhr54VssqcGCNbsx",
+          "state": "PENDING"
+        }
+      ]
+    }
+  },
+  "topic": "funding_transfer_attempt.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

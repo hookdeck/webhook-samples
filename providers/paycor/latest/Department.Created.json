@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Department.Created",
+    "EventId": "6a99435d-ba4c-46d4-8d58-e4b6876ec085",
+    "TenantId": 930909,
+    "LegalEntityId": 255896,
+    "ItemId": "df766f03-0163-0000-0000-000098e70300",
+    "ExtendedProperties": {},
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "df766f03-0163-0000-0000-000098e70300",
+      "Url": "/v1/legalentities/255896/departments/df766f03-0163-0000-0000-000098e70300"
+    }
+  },
+  "topic": "Department.Created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

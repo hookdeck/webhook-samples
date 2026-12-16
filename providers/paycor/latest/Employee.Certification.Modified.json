@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Certification.Modified",
+    "EventId": "8c3d5a12-4e7b-4f9a-b0c1-2d3e4f5a6b7c",
+    "TenantId": 895349,
+    "LegalEntityId": 200189,
+    "ItemId": "df766f03-0163-0000-0000-000098e70300",
+    "ExtendedProperties": {
+      "PersonCertificationId": "6a5b4c3d-2e1f-4a0b-9c8d-7e6f5a4b3c2d",
+      "PersonId": "1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
+      "EmployeeId": "df766f03-0163-0000-0000-000098e70300"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "df766f03-0163-0000-0000-000098e70300",
+      "Url": "/v1/employees/df766f03-0163-0000-0000-000098e70300/certifications"
+    }
+  },
+  "topic": "Employee.Certification.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

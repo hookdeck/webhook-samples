@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "evt_hnnHxIKR_Uy6bhZCusCltw",
+    "event": "payment_intent.created",
+    "accountId": "acc_test",
+    "createdAt": "2022-02-01T13:07:41.8667859Z",
+    "data": {
+      "paymentIntentId": "pi_vpwd4ooAPEqyNAQe4z89WQ",
+      "paymentStatus": "Created",
+      "captureMode": "Auto"
+    }
+  },
+  "topic": "payment_intent.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.dojo.tech/development-resources/webhooks",
+    "retrieved": "2026-12-15"
+  }
+}

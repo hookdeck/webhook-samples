@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "eventType": "ORDER_MODIFICATION_CREATED",
+    "orderModificationId": "om_[ID]"
+  },
+  "topic": "ORDER_MODIFICATION_CREATED",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://zonos.com/docs/supply-chain/webhooks/event-types",
+    "retrieved": "2026-12-15"
+  }
+}

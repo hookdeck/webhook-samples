@@ -1,0 +1,32 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "created",
+    "entity": "instrument",
+    "occurred_at": "2020-04-29T20:31:03.284",
+    "_embedded": {
+      "instruments": [
+        {
+          "application": "APt9MknRZxiDMkeReFPMdr7R",
+          "updated_at": "2020-04-29T20:31:03.23Z",
+          "identity": "IDppsgZn6k8WZxsYH4y7yTQJ",
+          "fingerprint": "FPR4UmuSAWe7G2GcFiG1kpS5v",
+          "created_at": "2020-04-29T20:31:03.23Z",
+          "currency": "USD",
+          "id": "PIpq2hk6zckVC1K9wWDyXo9o",
+          "instrument_type": "PAYMENT_CARD_PRESENT",
+          "type": "PAYMENT_CARD_PRESENT",
+          "tags": {}
+        }
+      ]
+    }
+  },
+  "topic": "instrument.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

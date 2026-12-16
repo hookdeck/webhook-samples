@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Payroll.LegalEntity.Suspension.Modified",
+    "EventId": "404948c5-38dd-4f42-b9ee-c662345060d2",
+    "LegalEntityId": 304095,
+    "ExtendedProperties": {
+      "LockClient": "Locked",
+      "ReasonId": "4",
+      "TenantId": "24aea7fc-b393-4adb-9d5e-25d0ac2beef4"
+    },
+    "ChangedFields": []
+  },
+  "topic": "Payroll.LegalEntity.Suspension.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

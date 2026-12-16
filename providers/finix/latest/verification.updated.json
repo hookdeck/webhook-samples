@@ -1,0 +1,37 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "updated",
+    "entity": "verification",
+    "occurred_at": "2020-04-26T21:55:07.337",
+    "_embedded": {
+      "verifications": [
+        {
+          "trace_id": "2456e6d0-f2b1-4626-8936-28728e7c2a0d",
+          "payment_instrument": null,
+          "raw": "RawDummyMerchantUnderwriteResult",
+          "created_at": "2020-04-26T21:54:59.46Z",
+          "merchant": "MU8dkjSmic4f91v8Xo34s5bf",
+          "processor": "DUMMY_V1",
+          "tags": {
+            "key_2": "value_2"
+          },
+          "application": "APt9MknRZxiDMkeReFPMdr7R",
+          "updated_at": "2020-04-26T21:55:06.72Z",
+          "identity": null,
+          "messages": [],
+          "id": "VI9zYAozYep9xjookT7ZEtw7",
+          "state": "SUCCEEDED"
+        }
+      ]
+    }
+  },
+  "topic": "verification.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

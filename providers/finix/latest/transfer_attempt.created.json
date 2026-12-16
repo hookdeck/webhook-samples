@@ -1,0 +1,69 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "created",
+    "entity": "transfer_attempt",
+    "occurred_at": "2020-04-29T20:31:32.348",
+    "_embedded": {
+      "transfer_attempts": [
+        {
+          "id": "transfer_attempt_cH1qW25z3FAwNYPpQvuoh",
+          "created_at": "2024-12-27T05:52:07.44Z",
+          "updated_at": "2024-12-27T05:52:07.44Z",
+          "merchant_id": "MUgYWVgcdD9k3Yn4LXzVfSrp",
+          "application_id": "APt9MknRZxiDMkeReFPMdr7R",
+          "amount": 200,
+          "currency": "USD",
+          "state": "SUCCEEDED",
+          "payment_frequency": "ONE_TIME",
+          "transfer_id": "TRvfGyX3asYnePHc8pjvEiCC",
+          "payment_instrument_id": "PItQ765kN4P7NU6tGWAU3LpM",
+          "entity_id": "payment_link_cH1qP8Wo9Jisrxu9Tagsa",
+          "entity_type": "PAYMENT_LINK",
+          "buyer_details": {
+            "first_name": "",
+            "last_name": "",
+            "email": "user3@example.com",
+            "identity_id": "IDmgG9ZrDubR2XPrJVSaYfH9",
+            "phone": null,
+            "billing_address": null,
+            "shipping_address": {
+              "city": null,
+              "country": "USA",
+              "line1": null,
+              "line2": null,
+              "postal_code": null,
+              "region": null
+            }
+          },
+          "failure_code": null,
+          "failure_message": null,
+          "tags": {},
+          "recipient_details": null,
+          "operation_key": "SALE",
+          "type": "DEBIT",
+          "recipient_merchant_id": null,
+          "receipt_requested_delivery_methods": [
+            {
+              "type": "EMAIL",
+              "destinations": [
+                "user3@example.com"
+              ]
+            }
+          ],
+          "additional_buyer_charges": null,
+          "amount_requested": 200
+        }
+      ]
+    }
+  },
+  "topic": "transfer_attempt.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15",
+    "note": "People's names, emails, phone numbers, street addresses and public IP addresses replaced with placeholders; every other value is as printed."
+  }
+}

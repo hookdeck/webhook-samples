@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Deactivation",
+    "EventId": "d4e5f6a7-b8c9-4012-defa-123456789012",
+    "TenantId": 939466,
+    "LegalEntityId": 282443,
+    "ItemId": "966369ce-196c-0000-0000-00007d2a0300",
+    "ExtendedProperties": {
+      "Status": "Completed"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "966369ce-196c-0000-0000-00007d2a0300",
+      "Url": "/v1/employees/966369ce-196c-0000-0000-00007d2a0300"
+    }
+  },
+  "topic": "Employee.Deactivation",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

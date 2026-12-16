@@ -1,0 +1,32 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "created",
+    "entity": "evidence",
+    "occurred_at": "2022-08-10T21:05:16.417563",
+    "_embedded": {
+      "evidences": [
+        {
+          "dispute": "DIu3CDvj1AFBvtzDEt1uhvA",
+          "updated_at": "2022-08-10T21:05:11.99Z",
+          "created_at": "2022-08-10T21:05:11.99Z",
+          "id": "DFNyDH2LUYTKd8oXDrAVzcx3",
+          "state": "PENDING",
+          "tags": {
+            "file-extension": ".png",
+            "content-type": "image/png",
+            "file-name": "evidence.png"
+          }
+        }
+      ]
+    }
+  },
+  "topic": "evidence.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

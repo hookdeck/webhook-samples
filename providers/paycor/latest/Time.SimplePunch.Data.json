@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Time.SimplePunch.Data",
+    "EventId": "9b741851-z0a7-4f5b-a7d1-f05f528b2a0e",
+    "LegalEntityId": 88618,
+    "ExtendedProperties": {
+      "EmployeeId": "c90239e4-32e8-0000-0000-000014e00100",
+      "EmployeeName": "abc",
+      "EmployeeNumber": "990107",
+      "PunchDateTime": "2024-07-17T07:40:00",
+      "Latitude": "null",
+      "Longitude": "null",
+      "Accuracy": "null",
+      "Source": "ESS"
+    },
+    "ChangedFields": []
+  },
+  "topic": "Time.SimplePunch.Data",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "shipment_[ID]",
+    "createdAt": 1758753664.363,
+    "createdBy": "organization_[ID]",
+    "parties": [
+      {
+        "id": "party_[ID]",
+        "type": "ORIGIN",
+        "person": {
+          "firstName": "[FIRST_NAME]",
+          "lastName": "[LAST_NAME]",
+          "email": "[EMAIL]"
+        },
+        "location": {
+          "line1": "[ADDRESS_LINE1]",
+          "line2": "",
+          "locality": "[LOCALITY]",
+          "postalCode": "[POSTAL_CODE]",
+          "countryCode": "US"
+        }
+      },
+      {
+        "id": "party_[ID]",
+        "type": "DESTINATION",
+        "person": {
+          "firstName": "[FIRST_NAME]",
+          "lastName": "[LAST_NAME]",
+          "email": "[EMAIL]"
+        },
+        "location": {
+          "line1": "[ADDRESS_LINE1]",
+          "line2": "",
+          "locality": "[LOCALITY]",
+          "postalCode": "[POSTAL_CODE]",
+          "countryCode": "CA"
+        }
+      }
+    ],
+    "serviceLevel": {
+      "id": "service_level_[ID]",
+      "name": "Worldwide Economy DDP",
+      "carrier": {
+        "name": "UPS",
+        "code": "ups"
+      }
+    },
+    "tracking": {
+      "id": "tracking_[ID]",
+      "number": "[TRACKING_NUMBER]",
+      "url": "[URL]"
+    },
+    "trackingDetails": [
+      {
+        "id": "tracking_[ID]",
+        "number": "[TRACKING_NUMBER]"
+      }
+    ],
+    "shipmentCartons": [
+      {
+        "shipmentOrderItems": [
+          {
+            "originalOrderItemId": "item_[ID]",
+            "quantity": 1
+          }
+        ],
+        "label": {
+          "id": "label_[ID]",
+          "url": "[URL]",
+          "labelAmounts": [
+            {
+              "amount": 22.71,
+              "amountType": "QUOTE"
+            }
+          ],
+          "trackingNumber": "[TRACKING_NUMBER]"
+        },
+        "tracking": {
+          "id": "tracking_[ID]",
+          "number": "[TRACKING_NUMBER]",
+          "url": "[URL]"
+        }
+      }
+    ],
+    "customsDocuments": [
+      {
+        "id": "customs_document_[ID]",
+        "documentType": "COMMERCIAL_INVOICE",
+        "fileType": "PDF",
+        "fileUrl": "[URL]"
+      }
+    ],
+    "order": {
+      "items": [
+        {
+          "id": "item_[ID]",
+          "sku": "SKU-1"
+        }
+      ],
+      "id": "order_[ID]",
+      "zonosOrderId": "100001",
+      "organization": "organization_[ID]",
+      "mode": "LIVE",
+      "accountOrderNumber": "[ACCOUNT_ORDER_NUMBER]",
+      "references": [
+        {
+          "key": "referenceId",
+          "value": "[REFERENCE_ID]"
+        }
+      ]
+    },
+    "eventType": "SHIPMENT_CANCELED"
+  },
+  "topic": "SHIPMENT_CANCELED",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://zonos.com/docs/supply-chain/webhooks/event-types",
+    "retrieved": "2026-12-15"
+  }
+}

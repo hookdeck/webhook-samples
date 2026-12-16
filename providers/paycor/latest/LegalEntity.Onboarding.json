@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "LegalEntity.Onboarding",
+    "EventId": "a1b2c3d4-e5f6-4789-abcd-ef0123456789",
+    "TenantId": 939466,
+    "LegalEntityId": 282443,
+    "ItemId": "11111111-2222-3333-4444-555555555555",
+    "ExtendedProperties": {
+      "Status": "PendingConnection"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "282443",
+      "Url": "/v1/legalEntities/282443"
+    }
+  },
+  "topic": "LegalEntity.Onboarding",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

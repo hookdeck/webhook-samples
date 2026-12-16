@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Person.Modified",
+    "EventId": "f556487f-2757-4aa6-be91-1247f62c76c2",
+    "TenantId": 895349,
+    "ItemId": "4ef4e095-0567-4638-9400-17197eaadfd3",
+    "ExtendedProperties": {},
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "4ef4e095-0567-4638-9400-17197eaadfd3",
+      "Url": "/v1/tenants/895349/persons/4ef4e095-0567-4638-9400-17197eaadfd3"
+    }
+  },
+  "topic": "Person.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

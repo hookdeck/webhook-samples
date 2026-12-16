@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id_connection": 123,
+    "method": "GET",
+    "url": "/users/456/connections/123/certificate"
+  },
+  "topic": "CONNECTION_CERTIFICATE_AVAILABLE",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.powens.com/api-reference/products/data-aggregation/account-ownership-certificate",
+    "retrieved": "2026-12-15",
+    "note": "As printed on the certificate page; the example has no id_webhook_data, which the webhooks guide says every JSON body carries."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "created",
+    "entity": "instrument_history",
+    "occurred_at": "2020-04-26T22:58 :30.584",
+    "_embedded": {
+      "instrument_histories": [
+        {
+          "id": "instrument_history_xxxxx",
+          "created_at": "2022-10-11T01:42:22.32Z",
+          "type": "NUMBER_AND_EXPIRATION_UPDATED",
+          "application_id": "APt9MknRZxiDMkeReFPMdr7R",
+          "payment_instrument_id": "PIxxx",
+          "payment_instrument_type": "PAYMENT_CARD",
+          "old_instrument_details": {
+            "bin": "411111",
+            "brand": "VISA",
+            "expiration_month": "11",
+            "expiration_year": "2029",
+            "last_four": "4111",
+            "fingerprint": "FPR8RAHfXm1BMYYVJyHWHhw4J"
+          },
+          "new_instrument_details": {
+            "bin": "411111",
+            "brand": "VISA",
+            "expiration_month": "10",
+            "expiration_year": "2030",
+            "last_four": "4112",
+            "fingerprint": "FPRxpMNPZbZqVQfcHzRUJnzkR"
+          }
+        }
+      ]
+    }
+  },
+  "topic": "instrument_history.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "updated",
+    "entity": "external_link",
+    "occurred_at": "2022-05-23T18:21:44.726992",
+    "_embedded": {
+      "external_links": [
+        {
+          "expires_at": "2022-05-23T18:31:39.62Z",
+          "expired": false,
+          "user_id": "US6RE3TRcse4wjkgDCkaLckN",
+          "file_id": "FILE_iJRMCzdVJhcNy7UrFbGfxS",
+          "created_at": "2022-05-23T18:21:39.62Z",
+          "id": "EL_iJWyX794ibX6xw2MzRig6r",
+          "type": "UPLOAD",
+          "url": "https://finix-file-quarantine-sb.s3.us-east-2.amazonaws.com/REDACTED?X-Amz-REDACTED",
+          "tags": {
+            "key": "value"
+          }
+        }
+      ]
+    }
+  },
+  "topic": "external_link.updated",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

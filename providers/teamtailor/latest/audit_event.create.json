@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "payload": {
+      "event_name": "audit_event.create",
+      "id": 143,
+      "action": "update",
+      "actor_id": 1,
+      "actor_label": "Jane Doe",
+      "actor_type": "user",
+      "changes": [
+        {
+          "field": "title",
+          "label": "Title",
+          "visible": true,
+          "old_and_new": true,
+          "from": "Developer",
+          "to": "Senior developer"
+        },
+        {
+          "field": "body",
+          "label": "Body",
+          "visible": false,
+          "old_and_new": true,
+          "from": null,
+          "to": null
+        }
+      ],
+      "company_uuid": "OF71skEUFrs",
+      "description": null,
+      "entry_client": "web_app",
+      "ip_address": "203.0.113.7",
+      "source_id": 42,
+      "source_label": "Senior developer",
+      "source_type": "job",
+      "timestamp": "2026-11-21T15:47:46.573+01:00",
+      "teamtailor_host": "teamtailor.com"
+    },
+    "signature": "NjJmOGIyYTYyNmNmNzVlYjEyZDk4ZmYxODQzYTFhZTlkZDUzNzljM2NlZDEyNzBiNjgwMmFkNDkyOGQ4MmU0YQ=="
+  },
+  "topic": "audit_event.create",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://partner.teamtailor.com/company_webhooks/",
+    "retrieved": "2026-12-15"
+  }
+}

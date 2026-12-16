@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.PayRate.Modified",
+    "EventId": "13913be4-11bd-4e7d-8e4a-683ac22fa381",
+    "LegalEntityId": 80511,
+    "ItemId": "9e54aee6-bc66-0000-0000-00007f3a0100",
+    "ExtendedProperties": {
+      "name": "xyz"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "9e54aee6-bc66-0000-0000-00007f3a0100",
+      "Url": "/v1/employees/4768d500-9eeb-0000-0000-00007f3a0100/payRates"
+    }
+  },
+  "topic": "Employee.PayRate.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

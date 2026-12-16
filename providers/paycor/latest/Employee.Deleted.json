@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Deleted",
+    "EventId": "a00951a4-cfa8-44d2-a8b9-adb6c3ed57e2",
+    "TenantId": 933114,
+    "LegalEntityId": 258149,
+    "ItemId": "8993028b-d2f5-0000-0000-000065f00300",
+    "ExtendedProperties": {},
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "8993028b-d2f5-0000-0000-000065f00300",
+      "Url": "/v2/employees/8993028b-d2f5-0000-0000-000065f00300"
+    }
+  },
+  "topic": "Employee.Deleted",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

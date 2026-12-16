@@ -1,0 +1,25 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.DirectDeposit.Modified",
+    "EventId": "d542a1c5-ebb2-4281-a5fd-dac15da7cbd5",
+    "LegalEntityId": 278834,
+    "ItemId": "94b7960d-37dc-0000-0000-000032410400",
+    "ExtendedProperties": {
+      "name": "xyz"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "94b7960d-37dc-0000-0000-000032410400",
+      "Url": "/v1/employees/ee63386c-0672-0000-0000-000032410400/directdeposits/94b7960d-37dc-0000-0000-000032410400"
+    }
+  },
+  "topic": "Employee.DirectDeposit.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

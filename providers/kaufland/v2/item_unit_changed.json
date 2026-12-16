@@ -1,0 +1,61 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event_name": "item_unit_changed",
+    "resource": "/units/123456789/",
+    "id_message": "393b6341da2bbeb7bdb27c579fe4b4eb",
+    "storefront": "de",
+    "payload": {
+      "id_unit": 123456789,
+      "id_item": 123456,
+      "condition": "new",
+      "location": "DE",
+      "warehouse": "Main Warehouse",
+      "amount": 1,
+      "price": 123,
+      "delivery_time": "b",
+      "delivery_time_min": 2,
+      "delivery_time_max": 3,
+      "shipping_group": "Shipping Group",
+      "note": "",
+      "reference_price": 0,
+      "seller": {
+        "pseudonym": "test"
+      },
+      "shipping_rate": 0,
+      "date_inserted": "2024-12-11T10:44:21Z",
+      "date_lastchange": "2025-06-23T09:14:12Z",
+      "listing_price": 123,
+      "minimum_price": 123,
+      "id_offer": "test",
+      "item": {
+        "id_item": 123456,
+        "title": "Apple iPhone 12 mini 64GB Schwarz",
+        "eans": [
+          "0194252013212",
+          "194252013212",
+          "0194252012925"
+        ],
+        "id_category": 34401,
+        "main_picture": "https://media.cdn.kaufland.de/product-images/2048x2048/7ddfbf37e8c5d3137179e1361c432246.jpg",
+        "manufacturer": "Apple",
+        "url": "https://www.kaufland.de/product/362524873/",
+        "real_mgb_article_number": "",
+        "age_rating": 0,
+        "is_valid": true,
+        "dangerous_goods_li_shipping": null,
+        "danger_label_9A": null
+      },
+      "manufacturer_guarantee_years": 2,
+      "is_live": true
+    }
+  },
+  "topic": "item_unit_changed",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://sellerapi.kaufland.com/?page=push-notifications",
+    "retrieved": "2026-12-15"
+  }
+}

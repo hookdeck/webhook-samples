@@ -1,0 +1,27 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Transferred",
+    "EventId": "e8cc9552-0a79-4c44-8358-fcdd8cf9c741",
+    "TenantId": 916361,
+    "LegalEntityId": 209594,
+    "ItemId": "5441d21d-4ef7-4530-b77f-99ac0a281065",
+    "ExtendedProperties": {
+      "SourceEmployeeId": "b8a85a19-b7ec-0000-0000-0000ba320300",
+      "DestinationEmployeeId": "9ac5d71b-f9c9-0000-0000-0000f5330300"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "5441d21d-4ef7-4530-b77f-99ac0a281065",
+      "Url": "/v2/employees/9ac5d71b-f9c9-0000-0000-0000f5330300"
+    }
+  },
+  "topic": "Employee.Transferred",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Tax.W2C.Published",
+    "EventId": "cd93ac09-e08f-45b8-946c-bc00b7bbd7fb",
+    "LegalEntityId": 315175,
+    "ItemId": "eb96aaf9-81a2-0000-0000-0000550d0300",
+    "ExtendedProperties": {
+      "Year": "2024",
+      "EmployeeId": "582de073-b56a-0000-0000-000027cf0400",
+      "Status": "Published",
+      "ReportType": "W2C"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "582de073-b56a-0000-0000-000027cf0400",
+      "Url": "/v1/employees/582de073-b56a-0000-0000-000027cf0400/taxDocuments"
+    }
+  },
+  "topic": "Tax.W2C.Published",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

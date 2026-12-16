@@ -1,0 +1,28 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "id": "17314910010651037850-anc_py_et",
+      "type": "payin.received",
+      "attributes": {
+        "createdAt": "2024-11-13T09:43:21.065172119"
+      },
+      "relationships": {
+        "payIn": {
+          "data": {
+            "id": "17314909327443804742-anc_py",
+            "type": "PayIn"
+          }
+        }
+      }
+    }
+  },
+  "topic": "payin.received",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.getanchor.co/docs/webhooks-overview",
+    "retrieved": "2026-12-15"
+  }
+}

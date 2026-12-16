@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.WorkersCompensation.Modified",
+    "EventId": "2c76cfc8-b26e-4948-9253-15ddb541c31d",
+    "LegalEntityId": 310795,
+    "ItemId": "c83e945a-17ab-0000-0000-00000bbe0400",
+    "ExtendedProperties": {},
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "c83e945a-17ab-0000-0000-00000bbe0400"
+    }
+  },
+  "topic": "Employee.WorkersCompensation.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

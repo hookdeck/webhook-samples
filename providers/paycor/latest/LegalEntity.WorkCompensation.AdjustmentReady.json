@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "LegalEntity.WorkCompensation.AdjustmentReady",
+    "EventId": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+    "LegalEntityId": 314169,
+    "ItemId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "ExtendedProperties": {},
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "Url": "/v1/legalEntities/314169/Transactions/a1b2c3d4-e5f6-7890-abcd-ef1234567890/wcAdjustments?checkDate=2025-01-15T00:00:00"
+    }
+  },
+  "topic": "LegalEntity.WorkCompensation.AdjustmentReady",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.TimeOffRequest.Modified",
+    "EventId": "af473575-f5e9-4cc5-ade3-cb64e03bf625",
+    "LegalEntityId": 153285,
+    "ItemId": "cba6bb7e-3e55-455a-8c27-ecd9e7c2b498",
+    "ExtendedProperties": {
+      "EmployeeId": "d4b83a0a-d682-45cd-8fed-047ad64077f3",
+      "Status": "Canceled"
+    },
+    "ChangedFields": [],
+    "Resource": {
+      "Id": "cba6bb7e-3e55-455a-8c27-ecd9e7c2b498",
+      "Url": "/v1/legalentities/152285/timeoffrequests/cba6bb7e-3e55-455a-8c27-ecd9e7c2b498"
+    }
+  },
+  "topic": "Employee.TimeOffRequest.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}

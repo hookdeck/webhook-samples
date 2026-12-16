@@ -1,0 +1,43 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "created",
+    "entity": "authorization",
+    "occurred_at": "2020-04-29T20:31:17.059",
+    "_embedded": {
+      "authorizations": [
+        {
+          "idempotency_id": null,
+          "amount": 1000,
+          "trace_id": "2ca70113-603e-4d53-ad7f-5e0b9dd9bf6c",
+          "raw": null,
+          "created_at": "2020-04-29T20:31:03.39Z",
+          "source": "PIpq2hk6zckVC1K9wWDyXo9o",
+          "merchant": "MUfUoWEk3MBJ9m5cCnggfKMf",
+          "merchant_identity": "IDppsgZn6k8WZxsYH4y7yTQJ",
+          "tags": {},
+          "3ds_redirect_url": null,
+          "void_state": "UNATTEMPTED",
+          "transfer": null,
+          "expires_at": "2020-05-06T20:31:03.39Z",
+          "application": "APt9MknRZxiDMkeReFPMdr7R",
+          "updated_at": "2020-04-29T20:31:16.99Z",
+          "is_void": false,
+          "messages": [],
+          "currency": "USD",
+          "id": "AUoRgCJYH1Xw7GrVSwfYddRf",
+          "state": "SUCCEEDED",
+          "device": "DVjCQ7BnGSprL4wXFu1idmGR"
+        }
+      ]
+    }
+  },
+  "topic": "authorization.created",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

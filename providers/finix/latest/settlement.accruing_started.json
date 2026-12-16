@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "type": "accruing_started",
+    "entity": "settlement",
+    "occurred_at": "2018-03-06T20:41:34.277",
+    "_embedded": {
+      "settlements": [
+        {
+          "id": "STcH2i7mSND7eqru54SQk4H",
+          "application": "APt9MknRZxiDMkeReFPMdr7R",
+          "tags": {},
+          "identity": "ID2JwCGz51xCDqbqZtgULhdz",
+          "currency": "USD",
+          "merchant_id": "MUuqYkusCdHQCA3wJs93tG4e",
+          "created_at": "2022-08-18T19:00:00.93Z",
+          "updated_at": "2022-08-18T19:00:00.93Z",
+          "processor": "DUMMY_V1",
+          "type": "MERCHANT_REVENUE",
+          "funds_flow": null,
+          "payment_type": null,
+          "total_amount": 662154,
+          "total_fees": 19232,
+          "total_fee": 19232,
+          "net_amount": 642922,
+          "destination": null,
+          "status": "PENDING"
+        }
+      ]
+    }
+  },
+  "topic": "settlement.accruing_started",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://docs.finix.com/additional-resources/developers/webhooks/webhook-events",
+    "retrieved": "2026-12-15"
+  }
+}

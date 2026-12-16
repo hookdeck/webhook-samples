@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "EventType": "Employee.Schedule.Modified",
+    "EventId": "ee32d8d5-aac0-4de3-a00f-06f1564ce492",
+    "LegalEntityId": 200189,
+    "ItemId": "3bb093aa-4f13-ef11-9141-0050569f27b8",
+    "ExtendedProperties": {
+      "StartDateTime": "5/16/2024 6:44:01 AM",
+      "EndDateTime": "5/16/2024 6:44:01 AM",
+      "BeforeStartTimeInMinutes": "60",
+      "AfterEndTimeInMinutes": "60"
+    },
+    "ChangedFields": []
+  },
+  "topic": "Employee.Schedule.Modified",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://developers.paycor.com/event-notification",
+    "retrieved": "2026-12-15"
+  }
+}
