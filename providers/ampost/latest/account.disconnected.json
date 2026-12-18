@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "id": "4a9e2c7b-3d1f-4b8a-9c6e-1f5d3b7a9e28",
+    "type": "account.disconnected",
+    "createdAt": "2026-10-06T12:20:00.000Z",
+    "data": {
+      "account": {
+        "id": "c41d8e2f-6a3b-4f9c-b1e5-7d2a9c4e6f80",
+        "platform": "instagram",
+        "platformSetId": "0b6e4d2a-9c3f-4e1b-8a7d-5f2c1e9b3d40",
+        "platformAccountId": "17841400000000000",
+        "username": "ampost.io",
+        "avatarUrl": null,
+        "status": "revoked",
+        "scopes": [],
+        "tokenExpiresAt": null,
+        "tokenHealth": "inactive",
+        "health": {
+          "canPost": false,
+          "needsReconnect": true,
+          "issues": [
+            {
+              "code": "ACCOUNT_REVOKED",
+              "severity": "error",
+              "message": "The account is disconnected. Reconnect it with accounts_connect and its accountId."
+            }
+          ]
+        },
+        "platformMetadata": {
+          "displayName": "Ampost",
+          "accountType": "BUSINESS"
+        },
+        "createdAt": "2026-10-06T09:00:00.000Z",
+        "updatedAt": "2026-10-06T12:20:00.000Z",
+        "lastUsedAt": "2026-10-06T09:00:04.000Z"
+      }
+    }
+  },
+  "topic": "account.disconnected",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://ampost.io/docs/webhooks",
+    "retrieved": "2026-12-17"
+  }
+}
