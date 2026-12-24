@@ -1,0 +1,29 @@
+{
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "event": {
+      "event": "$pageview",
+      "distinct_id": "1234",
+      "timestamp": "2024-01-01T12:00:00",
+      "properties": {
+        "$current_url": "https://posthog.com"
+      }
+    },
+    "person": {
+      "name": "max@example.com",
+      "properties": {
+        "email": "max@example.com",
+        "first_name": "Max",
+        "last_name": "the Hedgehog"
+      }
+    }
+  },
+  "topic": "$pageview",
+  "source": {
+    "type": "vendor-documentation",
+    "url": "https://posthog.com/docs/data-pipelines/destinations/customizing-destinations#customizing-payload",
+    "retrieved": "2026-12-24"
+  }
+}
